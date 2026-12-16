@@ -112,7 +112,7 @@ end
 --(1)
 --"to the hand or Extra Deck": IsAbleToHandAsCost is false for every Extra Deck monster, so a Synchro/Fusion
 --"Ink Shader" monster is checked with IsAbleToExtraAsCost; SendtoHand sends it to the Extra Deck
---(cf. Harpie's Pet Chained Dragon)
+--(cf. Kuzuha the Hex Ashtra)
 function s.rthfilter(c)
 	return c:IsFaceup() and c:IsSetCard(0x960) and (c:IsAbleToHandAsCost() or c:IsAbleToExtraAsCost())
 end
