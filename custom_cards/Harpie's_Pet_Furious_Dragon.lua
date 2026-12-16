@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-12-16T00:00:00
+-- Generated: 2026-12-16T19:07:35
 -- Card: Harpie's Pet Furious Dragon  (ID: 99810050)
 -- Type: Monster / Effect / Fusion
 -- Attribute: WIND
@@ -20,7 +20,8 @@
 --Harpie's Pet Furious Dragon
 local s,id,o=GetID()
 function s.initial_effect(c)
-	--the text names "Harpie Lady" (Harpie Lady 1's alias, 76812113)
+	--the text names "Harpie Lady" (76812113, the Normal Monster; Harpie Lady 1/2/3 and Cyber Harpie Lady carry it
+	--as their alias)
 	aux.AddCodeList(c,76812113)
 	--fusion material: 1 "Harpie Lady" monster (0x1064) + 1 WIND monster
 	--no summoning condition in the text, so no EFFECT_SPSUMMON_CONDITION (cf. Invoked Sorath, Amazoness Swordmaster)
@@ -58,8 +59,9 @@ function s.initial_effect(c)
 	c:RegisterEffect(e3)
 end
 --(1)
---"Harpie Lady" is the card name: IsCode also matches the alias cards and, on the field or in the GY, the cards
---whose name becomes "Harpie Lady". "You control" counts any face-up card so named, not only monsters
+--"Harpie Lady" is the card name: IsCode also matches the alias cards (in any location) and, in the Monster Zone
+--or the GY, the cards whose name becomes "Harpie Lady". "You control" counts any face-up card so named, not
+--only monsters
 --(cf. Harpie's Pet Dragon, Harpie & Amazoness Rakshasa Formation)
 function s.atkfilter(c)
 	return c:IsFaceupEx() and c:IsCode(76812113)

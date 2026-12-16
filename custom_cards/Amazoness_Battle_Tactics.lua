@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-12-16T00:00:00
+-- Generated: 2026-12-16T19:07:35
 -- Card: Amazoness Battle Tactics  (ID: 99810060)
 -- Type: Spell
 -- Setcode: 0x4
@@ -16,10 +16,11 @@
 --Amazoness Battle Tactics
 local s,id,o=GetID()
 function s.initial_effect(c)
-	--the text names "Harpie Lady" (Harpie Lady 1's alias, 76812113)
+	--the text names "Harpie Lady" (76812113, the Normal Monster; Harpie Lady 1/2/3 and Cyber Harpie Lady carry it
+	--as their alias)
 	aux.AddCodeList(c,76812113)
 	--(1) Fusion Summon 1 EARTH or WIND Fusion Monster, by shuffling its materials from your hand and/or field into
-	--the Deck; if an "Amazoness" monster is in your field or GY, monsters in your GY can also be shuffled as material
+	--the Deck; "If an "Amazoness" monster is in field or GY", monsters in your GY can also be shuffled as material
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(id,0))
 	e1:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_FUSION_SUMMON+CATEGORY_TODECK)
@@ -49,13 +50,14 @@ end
 function s.filter1(c,e)
 	return c:IsLocation(LOCATION_HAND+LOCATION_ONFIELD) and c:IsAbleToDeck() and not c:IsImmuneToEffect(e)
 end
---"If an "Amazoness" monster is in [your] field or GY": face-up on your field, or in your GY
---(cf. Ashtra's Howl, Wonko, Noble Knight of the Forest; the IMPH Amazoness conditions all check your side)
+--"If an "Amazoness" monster is in field or GY": the text writes "your" for every other place it names, and not
+--here, so either player's field and GY count, face-up on the field (cf. Return of the Duelist, The Dragon that
+--Devours the Dogma, whose "on the field or in either GY" is scripted the same way)
 function s.excfilter(c)
 	return c:IsFaceupEx() and c:IsSetCard(0x4) and c:IsType(TYPE_MONSTER)
 end
 function s.excon(tp)
-	return Duel.IsExistingMatchingCard(s.excfilter,tp,LOCATION_MZONE+LOCATION_GRAVE,0,1,nil)
+	return Duel.IsExistingMatchingCard(s.excfilter,tp,LOCATION_MZONE+LOCATION_GRAVE,LOCATION_MZONE+LOCATION_GRAVE,1,nil)
 end
 --"...you can also shuffle monsters from your GY into the Deck as material" (cf. Mementotlan Fusion)
 function s.exfilter(c,e)
@@ -86,12 +88,11 @@ function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 		end
 		return res
 	end
-	--the GY is declared only when GY materials are possible (cf. Zenna's Deceiving Doll Maidens);
-	--never LOCATION_GRAVE alone with a count, which Necrovalley would negate
-	local loc=LOCATION_HAND+LOCATION_MZONE
-	if s.excon(tp) then loc=loc+LOCATION_GRAVE end
+	--the GY is always declared: the condition can come true later in the chain (cf. Destiny HERO - Destro-Dogma;
+	--Mementotlan Fusion declares its conditional GY the same way). Never LOCATION_GRAVE alone with a count,
+	--which Necrovalley would negate
 	Duel.SetOperationInfo(0,CATEGORY_SPECIAL_SUMMON,nil,1,tp,LOCATION_EXTRA)
-	Duel.SetOperationInfo(0,CATEGORY_TODECK,nil,1,tp,loc)
+	Duel.SetOperationInfo(0,CATEGORY_TODECK,nil,1,tp,LOCATION_HAND+LOCATION_MZONE+LOCATION_GRAVE)
 end
 --materials the opponent cannot see are revealed, public ones highlighted, before they are shuffled
 --(cf. Destiny HERO - Destro-Dogma, Magnet Bonding)
@@ -151,10 +152,10 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 --(2)
---"Harpie Lady" is the card name, counted in your GY at resolution as in Harpie Lady Sisters - Triangle Ecstasy;
---the gain is a fixed value with no stated duration (cf. Power Patron Portal Plugging -Sword of Mutual Destruction-,
---Amazoness Swordmaster). With no "Harpie Lady" in the GY it would change nothing, so it cannot be activated
---(cf. Heroic Call, Concours de Cuisine)
+--"Harpie Lady" by name in your GY (the IsCode(76812113) count of Harpie Lady Sisters - Triangle Ecstasy), counted
+--once at resolution (cf. Heroic Call, Concours de Cuisine); a fixed gain with no stated duration (cf. Power Patron
+--Portal Plugging -Sword of Mutual Destruction-, Amazoness Swordmaster). With no "Harpie Lady" in the GY it would
+--change nothing, so it cannot be activated (cf. Heroic Call, Concours de Cuisine)
 function s.atkfilter(c)
 	return c:IsFaceup() and c:IsSetCard(0x4)
 end
