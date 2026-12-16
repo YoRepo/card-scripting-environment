@@ -1,23 +1,20 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Cubic Defense  (ID: 100272007)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Cubic Defense  (ID: 4661345)
 -- Type: Trap / Counter
 -- Setcode: 0xe3
 -- Scope: OCG
 --
 -- Effect Text:
 -- When an opponent's monster declares an attack: Negate that attack, then you can Special Summon up to
--- 2 "Cubic" monsters from your hand and/or Deck, ignoring their Summoning conditions. You can banish
--- this card from your GY, then target 1 "Cubic" card you control; this turn, negate any card or effect
--- activated by your opponent that targeted that card.
+-- 2 "Cubic" monsters from your hand and/or Deck, ignoring their Summoning conditions.
+-- You can banish this card from your GY, then target 1 "Cubic" card you control; this turn, negate any
+-- card or effect activated by your opponent that targeted that card.
 --[[ __CARD_HEADER_END__ ]]
 
 --方界防陣
 local s,id,o=GetID()
-if not CATEGORY_DECK_SPSUMMON then
-	CATEGORY_DECK_SPSUMMON=0x800000000
-end
 function s.initial_effect(c)
 	--Activate
 	local e1=Effect.CreateEffect(c)
@@ -26,7 +23,6 @@ function s.initial_effect(c)
 	e1:SetType(EFFECT_TYPE_ACTIVATE)
 	e1:SetCode(EVENT_ATTACK_ANNOUNCE)
 	e1:SetCondition(s.condition)
-	e1:SetTarget(s.target)
 	e1:SetOperation(s.activate)
 	c:RegisterEffect(e1)
 	--disable
@@ -37,7 +33,6 @@ function s.initial_effect(c)
 	e2:SetRange(LOCATION_GRAVE)
 	e2:SetCode(EVENT_FREE_CHAIN)
 	e2:SetProperty(EFFECT_FLAG_CARD_TARGET)
-	e2:SetCountLimit(1)
 	e2:SetCost(aux.bfgcost)
 	e2:SetTarget(s.detg)
 	e2:SetOperation(s.deop)
@@ -45,9 +40,6 @@ function s.initial_effect(c)
 end
 function s.condition(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.GetAttacker():IsControler(1-tp)
-end
-function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
-	if chk==0 then return true end
 end
 function s.spfilter(c,e,tp)
 	return c:IsSetCard(0xe3) and c:IsType(TYPE_MONSTER) and c:IsCanBeSpecialSummoned(e,0,tp,true,false)
@@ -97,5 +89,8 @@ function s.disop(e,tp,eg,ep,ev,re,r,rp)
 	if ep==tp or not Duel.IsChainDisablable(ev) then return end
 	if not re:IsHasProperty(EFFECT_FLAG_CARD_TARGET) then return end
 	local g=Duel.GetChainInfo(ev,CHAININFO_TARGET_CARDS)
-	if g and g:IsExists(s.disfilter,1,nil,e,tp) then Duel.NegateEffect(ev,true) end
+	if g and g:IsExists(s.disfilter,1,nil,e,tp) then
+		Duel.Hint(HINT_CARD,0,id)
+		Duel.NegateEffect(ev)
+	end
 end

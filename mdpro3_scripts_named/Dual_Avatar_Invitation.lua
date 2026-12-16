@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Dual Avatar Invitation  (ID: 87669904)
 -- Type: Spell
@@ -127,7 +127,7 @@ function c87669904.activate(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function c87669904.desop(e,tp,eg,ep,ev,re,r,rp)
-	local tg=Duel.GetMatchingGroup(Card.IsType,tp,LOCATION_MZONE,0,nil,TYPE_TOKEN)
+	local tg=Duel.GetMatchingGroup(Card.IsType,tp,LOCATION_ONFIELD,0,nil,TYPE_TOKEN)
 	Duel.Destroy(tg,REASON_EFFECT)
 end
 function c87669904.splimit(e,c)

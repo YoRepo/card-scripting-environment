@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Awakening of the Crystal Ultimates  (ID: 12877076)
 -- Type: Spell / Quick-Play
@@ -91,7 +91,7 @@ function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 		e:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH+CATEGORY_TOGRAVE+CATEGORY_DECKDES)
 	end
 	if op&2>0 then
-		e:SetCategory(e:GetCategory()|CATEGORY_SPECIAL_SUMMON)
+		e:SetCategory(e:GetCategory()|CATEGORY_SPECIAL_SUMMON|CATEGORY_DECK_SPSUMMON)
 		Duel.SetOperationInfo(0,CATEGORY_SPECIAL_SUMMON,nil,1,tp,LOCATION_DECK+LOCATION_HAND+LOCATION_GRAVE+LOCATION_SZONE)
 	end
 end

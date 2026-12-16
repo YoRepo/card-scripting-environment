@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Relinquished the Wicked Eye of Illusion  (ID: 100268006)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Relinquished the Wicked Eye of Illusion  (ID: 63250533)
 -- Type: Monster / Effect / Ritual
 -- Attribute: DARK
 -- Race: Illusion
@@ -11,13 +11,14 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- You can Ritual Summon this card with "Relinquished the Wicked Eye of Illusion". Your opponent takes
--- any battle damage you would have taken from battles involving this card. You can only use each of
--- the following effects of "Relinquished the Wicked Eye of Illusion" once per turn. If this card is in
--- your hand: You can Tribute 2 monsters; Special Summon this card (this is treated as a Ritual
--- Summon). During the Main Phase (Quick Effect): You can target 1 Effect Monster your opponent
--- controls; negate its effects, and if you do, equip it to this card as an Equip Spell that gives it
--- 2000 ATK.
+-- You can Ritual Summon this card with "Relinquished the Wicked Eye of Illusion".
+-- Your opponent takes any battle damage you would have taken from battles involving this card.
+-- You can only use each of the following effects of "Relinquished the Wicked Eye of Illusion" once per
+-- turn.
+-- If this card is in your hand: You can Tribute 2 monsters; Special Summon this card (this is treated
+-- as a Ritual Summon).
+-- During the Main Phase (Quick Effect): You can target 1 Effect Monster your opponent controls; negate
+-- its effects, and if you do, equip it to this card as an Equip Spell that gives it 2000 ATK.
 --[[ __CARD_HEADER_END__ ]]
 
 --幻想の邪眼－サクリファイス

@@ -1,14 +1,15 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Super Critical  (ID: 100268015)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Super Critical  (ID: 51193716)
 -- Type: Spell / Continuous
 -- Scope: OCG
 --
 -- Effect Text:
 -- When this card is activated: You can add 1 card with an effect that requires a die roll from your
--- Deck to your hand. Once per Chain per player, if either player rolls a 1 for a card effect's die
--- roll (except during the Damage Step): They can activate 1 of these effects;
+-- Deck to your hand.
+-- Once per Chain per player, if either player rolls a 1 for a card effect's die roll (except during
+-- the Damage Step): They can activate 1 of these effects;
 -- ● They destroy up to 3 monsters their opponent controls.
 -- ● They destroy 1 monster their opponent controls, and if they do, they negate the effects of 1
 -- monster their opponent controls.

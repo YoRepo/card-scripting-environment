@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:53
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Parasitic Ticky  (ID: 87978805)
 -- Type: Monster / Effect
@@ -28,5 +28,5 @@ function c87978805.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 function c87978805.val(e,c)
-	return Duel.GetMatchingGroupCount(Card.IsType,c:GetControler(),LOCATION_MZONE,LOCATION_MZONE,nil,TYPE_TOKEN)*500
+	return Duel.GetMatchingGroupCount(Card.IsType,c:GetControler(),LOCATION_ONFIELD,LOCATION_ONFIELD,nil,TYPE_TOKEN)*500
 end

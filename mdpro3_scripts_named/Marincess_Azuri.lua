@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Marincess Azuri  (ID: 100272026)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Marincess Azuri  (ID: 30656940)
 -- Type: Monster / Effect
 -- Attribute: WATER
 -- Race: Cyberse
@@ -13,9 +13,11 @@
 -- Effect Text:
 -- If this card is Normal or Special Summoned: You can Special Summon 1 WATER Cyberse monster with 1000
 -- or less ATK from your Deck, also you cannot Special Summon for the rest of this turn, except WATER
--- monsters. If you Link Summon a "Marincess" Link Monster(s), while this card is in your GY: You can
--- banish this card; equip 1 "Marincess" monster from your GY to 1 of those Link Monsters as an Equip
--- Spell that gives it 600 ATK. You can only use each effect of "Marincess Azuri" once per turn.
+-- monsters.
+-- If you Link Summon a "Marincess" Link Monster(s), while this card is in your GY: You can banish this
+-- card; equip 1 "Marincess" monster from your GY to 1 of those Link Monsters as an Equip Spell that
+-- gives it 600 ATK.
+-- You can only use each effect of "Marincess Azuri" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --海晶乙女アズリー
@@ -106,8 +108,9 @@ function s.eqtg(e,tp,eg,ep,ev,re,r,rp,chk)
 end
 function s.eqop(e,tp,eg,ep,ev,re,r,rp)
 	local tc=Duel.GetFirstTarget()
-	if not tc:IsRelateToChain() or Duel.GetLocationCount(tp,LOCATION_SZONE)<=0 then return end
-	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_FACEUP)
+	if not tc:IsRelateToChain() or tc:IsFacedown() or not tc:IsLocation(LOCATION_MZONE)
+		or Duel.GetLocationCount(tp,LOCATION_SZONE)<=0 then return end
+	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_EQUIP)
 	local ec=Duel.SelectMatchingCard(tp,aux.NecroValleyFilter(s.eqfilter),tp,LOCATION_GRAVE,0,1,1,nil):GetFirst()
 	if not ec then return end
 	if not Duel.Equip(tp,ec,tc) then return end

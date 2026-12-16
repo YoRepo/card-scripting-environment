@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Harpie & Amazoness Rakshasa Formation  (ID: 101307054)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Harpie & Amazoness Rakshasa Formation  (ID: 57283005)
 -- Type: Spell / Quick-Play
 -- Setcode: 0x64, 0x4
 -- Scope: OCG
@@ -18,7 +18,7 @@
 --ハーピィ＆アマゾネス －羅刹の陣－
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,76812113,101307075)
+	aux.AddCodeList(c,76812113,42443968)
 	--Activate
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(id,0))
@@ -46,7 +46,7 @@ function s.cfilter(c)
 	return c:IsFaceup() and (c:IsCode(76812113) or c:IsSetCard(0x4) and c:IsType(TYPE_MONSTER))
 end
 function s.setfilter(c)
-	return c:IsCode(101307075) and not c:IsForbidden()
+	return c:IsCode(42443968) and not c:IsForbidden()
 end
 function s.tgfilter(c)
 	return c:IsControlerCanBeChanged()

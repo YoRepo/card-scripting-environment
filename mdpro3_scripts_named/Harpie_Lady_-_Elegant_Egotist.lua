@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Harpie Lady - Elegant Egotist  (ID: 100268003)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Harpie Lady - Elegant Egotist  (ID: 64972181)
 -- Type: Monster / Effect
 -- Attribute: WIND
 -- Race: Winged Beast
@@ -11,11 +11,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- This card's name becomes "Harpie Lady" while on the field or in the GY. You can only use each of the
--- following effects of "Harpie Lady - Elegant Egotist" once per turn. If this card is in your hand and
--- you control a WIND or EARTH monster: You can Special Summon this card. If this card is Special
--- Summoned: You can Special Summon up to 2 Level 5 "Harpie" monsters from your hand, Deck, and/or GY,
--- also you cannot Special Summon for the rest of this turn, except WIND or EARTH monsters.
+-- This card's name becomes "Harpie Lady" while on the field or in the GY.
+-- You can only use each of the following effects of "Harpie Lady - Elegant Egotist" once per turn.
+-- If this card is in your hand and you control a WIND or EARTH monster: You can Special Summon this
+-- card.
+-- If this card is Special Summoned: You can Special Summon up to 2 Level 5 "Harpie" monsters from your
+-- hand, Deck, and/or GY, also you cannot Special Summon for the rest of this turn, except WIND or
+-- EARTH monsters.
 --[[ __CARD_HEADER_END__ ]]
 
 --ハーピィ・レディ－華麗なる分身－

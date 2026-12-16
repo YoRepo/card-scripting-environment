@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Lethargisaurus  (ID: 101307040)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Lethargisaurus  (ID: 58683667)
 -- Type: Monster / Effect / Synchro
 -- Attribute: WATER
 -- Race: Sea Serpent
@@ -11,8 +11,8 @@
 --
 -- Effect Text:
 -- 1 Defense Position Tuner + 1+ Defense Position non-Tuners
--- If this card is Special Summoned in Attack Position: Change it to Defense Position. This Defense
--- Position card gains these effects.
+-- If this card is Special Summoned in Attack Position: Change it to Defense Position.
+-- This Defense Position card gains these effects.
 -- ● Change all face-up monsters on the field to Defense Position.
 -- ● Neither player can activate cards or effects in response to the activation of their own cards or
 -- effects.

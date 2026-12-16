@@ -1,16 +1,17 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Angelechy Brilliant Move  (ID: 101306093)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Angelechy Brilliant Move  (ID: 59062857)
 -- Type: Spell
 -- Setcode: 0x1e2
 -- Scope: TCG
 --
 -- Effect Text:
 -- Return 1 "Angelechy" Monster Card you own from your Spell & Trap Zone to the Extra Deck, then you
--- can Special Summon it. You can banish this card from your GY, then send 1 "Angelechy" card from your
--- hand or face-up field to the GY; Special Summon 1 "Angelechy" monster from your Extra Deck. You can
--- only use each effect of "Angelechy Brilliant Move" once per turn.
+-- can Special Summon it.
+-- You can banish this card from your GY, then send 1 "Angelechy" card from your hand or face-up field
+-- to the GY; Special Summon 1 "Angelechy" monster from your Extra Deck.
+-- You can only use each effect of "Angelechy Brilliant Move" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Angelechy Brilliant Move

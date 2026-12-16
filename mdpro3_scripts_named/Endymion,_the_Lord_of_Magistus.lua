@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: test-release.cdb
 -- Card: Endymion, the Lord of Magistus  (ID: 100274003)
 -- Type: Monster / Effect / Pendulum / Special Summon
@@ -96,6 +96,7 @@ function s.initial_effect(c)
 	e7:SetOperation(s.atop)
 	c:RegisterEffect(e7)
 end
+s.counter_add_list={0x1}
 s.mentioned_counter={
 	[0x1]=true,
 }
@@ -122,7 +123,7 @@ function s.thop(e,tp,eg,ep,ev,re,r,rp)
 	Duel.ConfirmCards(1-tp,g)
 end
 function s.rmfilter(c,tp,ec)
-	return c:IsFaceup() and c:IsAbleToRemoveAsCost() and c:IsType(TYPE_SPELL)
+	return c:IsFaceup() and c:IsAbleToRemoveAsCost() and c:IsType(TYPE_SPELL) and c:IsAbleToRemove(tp,POS_FACEUP,REASON_SPSUMMON)
 		and ((ec:IsLocation(LOCATION_HAND) and Duel.GetLocationCount(tp,LOCATION_MZONE)>0) or
 		(ec:IsLocation(LOCATION_EXTRA) and Duel.GetLocationCountFromEx(tp,tp,c,ec)>0))
 end

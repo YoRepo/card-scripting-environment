@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ars Magna DoomZ  (ID: 101307046)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ars Magna DoomZ  (ID: 96749437)
 -- Type: Monster / Effect / Link
 -- Attribute: LIGHT
 -- Race: Dragon
@@ -13,10 +13,11 @@
 --
 -- Effect Text:
 -- 2 monsters, including an "Ars Magna" or "DoomZ" monster
--- Any monster destroyed by battle with your linked monster is banished. You can only use each of the
--- following effects of "Ars Magna DoomZ" once per turn. During your Main Phase: You can destroy, or
--- banish, 1 card you control, then you can shuffle up to 2 cards from any GY(s) into the Deck. You can
--- banish this card from your GY; Special Summon 1 "DoomZ" monster from your hand.
+-- Any monster destroyed by battle with your linked monster is banished.
+-- You can only use each of the following effects of "Ars Magna DoomZ" once per turn.
+-- During your Main Phase: You can destroy, or banish, 1 card you control, then you can shuffle up to 2
+-- cards from any GY(s) into the Deck.
+-- You can banish this card from your GY; Special Summon 1 "DoomZ" monster from your hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --無垢なる血盟 ドゥームズ

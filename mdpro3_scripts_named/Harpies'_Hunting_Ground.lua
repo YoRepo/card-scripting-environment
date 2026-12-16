@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:51
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Harpies' Hunting Ground  (ID: 75782277)
 -- Type: Spell / Field
@@ -14,7 +14,7 @@
 
 --ハーピィの狩場
 function c75782277.initial_effect(c)
-	aux.AddCodeList(c,12206212)
+	aux.AddCodeList(c,76812113,12206212)
 	--Activate
 	local e1=Effect.CreateEffect(c)
 	e1:SetType(EFFECT_TYPE_ACTIVATE)

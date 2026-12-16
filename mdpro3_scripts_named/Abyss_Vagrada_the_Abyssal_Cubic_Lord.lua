@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Abyss Vagrada the Abyssal Cubic Lord  (ID: 100272003)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Abyss Vagrada the Abyssal Cubic Lord  (ID: 28395288)
 -- Type: Monster / Effect / Fusion
 -- Attribute: WATER
 -- Race: Fiend
@@ -13,11 +13,11 @@
 -- Effect Text:
 -- 3 "Cubic" monsters
 -- Gains 1000 ATK for each "Vijam the Cubic Seed" in your GY, also unaffected by the activated effects
--- of monsters with ATK less than this card. (Quick Effect): You can return this card to the Extra
--- Deck, and if you do, Special Summon 3 "Cubic" monsters from your GY, and if you do that, add 1
--- "Cubic" card from your Deck to your hand. You can only use this effect of "Abyss Vagrada the Abyssal
--- Cubic Lord" once per turn, also you cannot Special Summon from the Extra Deck the turn you activate
--- this effect, except Fusion Monsters.
+-- of monsters with ATK less than this card.
+-- (Quick Effect): You can return this card to the Extra Deck, and if you do, Special Summon 3 "Cubic"
+-- monsters from your GY, and if you do that, add 1 "Cubic" card from your Deck to your hand.
+-- You can only use this effect of "Abyss Vagrada the Abyssal Cubic Lord" once per turn, also you
+-- cannot Special Summon from the Extra Deck the turn you activate this effect, except Fusion Monsters.
 --[[ __CARD_HEADER_END__ ]]
 
 --溟淵方界神アビス・ヴァグラーダ
@@ -45,7 +45,7 @@ function s.initial_effect(c)
 	--special summon
 	local e3=Effect.CreateEffect(c)
 	e3:SetDescription(aux.Stringid(id,1))
-	e3:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_SEARCH+CATEGORY_TOHAND)
+	e3:SetCategory(CATEGORY_TOEXTRA+CATEGORY_SPECIAL_SUMMON+CATEGORY_SEARCH+CATEGORY_TOHAND+CATEGORY_GRAVE_SPSUMMON)
 	e3:SetType(EFFECT_TYPE_QUICK_O)
 	e3:SetCode(EVENT_FREE_CHAIN)
 	e3:SetRange(LOCATION_MZONE)
@@ -81,8 +81,20 @@ function s.atkval(e,c)
 	return Duel.GetMatchingGroupCount(Card.IsCode,c:GetControler(),LOCATION_GRAVE,0,nil,15610297)*1000
 end
 function s.immval(e,te)
-	return te:GetOwner()~=e:GetHandler() and te:IsActiveType(TYPE_MONSTER) and te:IsActivated()
-		and te:GetOwner():GetAttack()<e:GetHandler():GetAttack()
+	if not te:IsActiveType(TYPE_MONSTER) or not te:IsActivated() then return false end
+	local catk=e:GetHandler():GetAttack()
+	local tc=te:GetHandler()
+	local atk=tc:GetTextAttack()
+	local ct=Duel.GetCurrentChain()
+	for ev=1,ct do
+		local ce=Duel.GetChainInfo(ev,CHAININFO_TRIGGERING_EFFECT)
+		if ce==te then
+			if tc:IsRelateToChain(ev) and not tc:IsFacedown() then
+				atk=tc:GetAttack()
+			end
+		end
+	end
+	return atk>=0 and atk<catk
 end
 function s.spfilter(c,e,tp)
 	return c:IsSetCard(0xe3) and c:IsType(TYPE_MONSTER) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)

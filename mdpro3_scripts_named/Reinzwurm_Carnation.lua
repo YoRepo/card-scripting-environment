@@ -1,17 +1,18 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Carnation  (ID: 101307056)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Carnation  (ID: 10177359)
 -- Type: Spell / Field
--- Setcode: 0x2f1
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- While you control a "Reindsurm" monster whose original Level is 8 or higher or your opponent has a
--- Dragon monster in their field or GY, the activated effects of your "Reindsurm" monsters cannot be
--- negated. Once per turn: You can send 1 "Reindsurm" monster or Dragon monster from your hand or
--- face-up field to the GY; add 1 Insect monster from your Deck to your hand with the same original
--- Level, but a different original name.
+-- While you control a "Reinzwurm" monster whose original Level is 8 or higher or your opponent has a
+-- Dragon monster in their field or GY, the activated effects of your "Reinzwurm" monsters cannot be
+-- negated.
+-- Once per turn: You can send 1 "Reinzwurm" monster or Dragon monster from your hand or face-up field
+-- to the GY; add 1 Insect monster from your Deck to your hand with the same original Level, but a
+-- different original name.
 --[[ __CARD_HEADER_END__ ]]
 
 --無死なる竜の鼓動
@@ -43,7 +44,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e3)
 end
 function s.cfilter1(c)
-	return c:IsFaceup() and c:GetOriginalLevel()>=8 and c:IsSetCard(0x2f1)
+	return c:IsFaceup() and c:GetOriginalLevel()>=8 and c:IsSetCard(0x1f3)
 end
 function s.cfilter2(c)
 	return c:IsFaceupEx() and c:IsRace(RACE_DRAGON)
@@ -56,11 +57,11 @@ function s.effectfilter(e,ct)
 	local p=e:GetHandlerPlayer()
 	local te,tp=Duel.GetChainInfo(ct,CHAININFO_TRIGGERING_EFFECT,CHAININFO_TRIGGERING_PLAYER)
 	local tc=te:GetHandler()
-	return tc:IsSetCard(0x2f1) and te:IsActiveType(TYPE_MONSTER) and p==tp
+	return tc:IsSetCard(0x1f3) and te:IsActiveType(TYPE_MONSTER) and p==tp
 end
 function s.cfilter(c,tp)
 	return c:IsFaceupEx() and c:IsType(TYPE_MONSTER) and c:IsAbleToGraveAsCost()
-		and (c:IsSetCard(0x2f1) or c:IsRace(RACE_DRAGON))
+		and (c:IsSetCard(0x1f3) or c:IsRace(RACE_DRAGON))
 		and Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,1,nil,c:GetOriginalCodeRule(),c:GetOriginalLevel())
 end
 function s.thfilter(c,code,lv)

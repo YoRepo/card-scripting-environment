@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Codaedalus  (ID: 101307049)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Codaedalus  (ID: 95627840)
 -- Type: Monster / Effect / Link
 -- Attribute: WATER
 -- Race: Sea Serpent
@@ -13,11 +13,13 @@
 --
 -- Effect Text:
 -- 2 WATER monsters
--- You can only Special Summon "Codaedalus(s)" once per turn. This card's name becomes "Umi" while on
--- the field. If this card is Link Summoned: You can activate this effect; during the End Phase of this
--- turn, add 1 card from your GY to your hand that mentions "Atlantis, City of the Sea Dragon", except
--- "Codaedalus". Once per turn: You can send 1 face-up "Umi" you control to the GY; send up to 2
--- Spells/Traps on the field to the GY.
+-- You can only Special Summon "Codaedalus(s)" once per turn.
+-- This card's name becomes "Umi" while on the field.
+-- If this card is Link Summoned: You can activate this effect; during the End Phase of this turn, add
+-- 1 card from your GY to your hand that mentions "Atlantis, City of the Sea Dragon", except
+-- "Codaedalus".
+-- Once per turn: You can send 1 face-up "Umi" you control to the GY; send up to 2 Spells/Traps on the
+-- field to the GY.
 --[[ __CARD_HEADER_END__ ]]
 
 --コダイダロス

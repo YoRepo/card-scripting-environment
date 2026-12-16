@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Dark Necrofear, the Ruler of Demise  (ID: 100268007)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Dark Necrofear, the Ruler of Demise  (ID: 90249148)
 -- Type: Monster / Effect / Special Summon
 -- Attribute: DARK
 -- Race: Fiend
@@ -10,11 +10,14 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be Normal Summoned/Set. Must be Special Summoned by card effect. If you have 3 or more Fiend
--- and/or Zombie monsters in your GY: You can Special Summon this card from your hand. If this card on
--- the field is destroyed: You can add this card to your hand, and if you do, take control of 1 monster
--- your opponent controls (until the End Phase), then you can inflict damage to your opponent equal to
--- half its ATK. You can only use each effect of "Dark Necrofear, the Ruler of Demise" once per turn.
+-- Cannot be Normal Summoned/Set.
+-- Must be Special Summoned by card effect.
+-- If you have 3 or more Fiend and/or Zombie monsters in your GY: You can Special Summon this card from
+-- your hand.
+-- If this card on the field is destroyed: You can add this card to your hand, and if you do, take
+-- control of 1 monster your opponent controls (until the End Phase), then you can inflict damage to
+-- your opponent equal to half its ATK.
+-- You can only use each effect of "Dark Necrofear, the Ruler of Demise" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --死の世界の支配者－ダーク・ネクロフィア

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Number 96: Dark Manipulator  (ID: 101307043)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Number 96: Dark Manipulator  (ID: 57961015)
 -- Type: Monster / Effect / Xyz
 -- Attribute: DARK
 -- Race: Fiend
@@ -13,10 +13,11 @@
 -- Effect Text:
 -- 3 Level 2 DARK monsters
 -- You can detach 1 material from this card; this card gains ATK equal to the total original ATK of all
--- monsters your opponent currently controls. When your opponent activates a card or effect (Quick
--- Effect): You can send this card with material to the GY; Special Summon "Umbral Horror" and/or
--- "Malicevorous" monsters from your GY up to the number of materials this card had. You can only use
--- each effect of "Number 96: Dark Manipulator" once per turn.
+-- monsters your opponent currently controls.
+-- When your opponent activates a card or effect (Quick Effect): You can send this card with material
+-- to the GY; Special Summon "Umbral Horror" and/or "Malicevorous" monsters from your GY up to the
+-- number of materials this card had.
+-- You can only use each effect of "Number 96: Dark Manipulator" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --No.96 ブラック・マリオネッター

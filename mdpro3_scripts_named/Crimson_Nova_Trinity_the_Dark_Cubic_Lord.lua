@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:51
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Crimson Nova Trinity the Dark Cubic Lord  (ID: 72664875)
 -- Type: Monster / Effect / Fusion
@@ -12,8 +12,7 @@
 --
 -- Effect Text:
 -- 3 x "Crimson Nova the Dark Cubic Lord"
--- Must be Fusion Summoned with the above Fusion Materials and cannot be Special Summoned by other
--- ways.
+-- Must be Fusion Summoned with the above Fusion Materials.
 -- Cannot be targeted, or destroyed by, your opponent's card effects.
 -- When this card declares an attack: Halve your opponent's LP.
 -- When this card destroys a monster by battle: You can activate this effect; this card can make a

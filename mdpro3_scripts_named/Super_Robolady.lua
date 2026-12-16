@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:51
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Super Robolady  (ID: 75923050)
 -- Type: Monster / Effect / Fusion
@@ -19,6 +19,7 @@
 
 --レアメタル・ヴァルキリー
 function c75923050.initial_effect(c)
+	aux.AddCodeList(c,1412158)
 	--fusion material
 	c:EnableReviveLimit()
 	aux.AddFusionProcCode2(c,92421852,38916461,true,true)

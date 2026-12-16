@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Chaos Barian's Change  (ID: 101307065)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Chaos Barian's Change  (ID: 18016631)
 -- Type: Spell
 -- Setcode: 0xcf, 0x176, 0xa5
 -- Scope: OCG
@@ -9,10 +9,10 @@
 -- Effect Text:
 -- Target 1 "Masquerade" Xyz Monster you control; Special Summon from your Extra Deck, 1 "Number"
 -- monster that is 1 Rank higher or 2 Ranks lower than that monster you control, by using it as
--- material (this is treated as an Xyz Summon, transfer its materials). You can banish this card from
--- your GY, then target 3 "Umbral Horror" monsters and/or "Masquerade" Xyz Monsters in your GY; place
--- them on the bottom of the Deck in any order, then draw 1 card. You can only use 1 "Chaos Barian's
--- Change" effect per turn, and only once that turn.
+-- material (this is treated as an Xyz Summon, transfer its materials).
+-- You can banish this card from your GY, then target 3 "Umbral Horror" monsters and/or "Masquerade"
+-- Xyz Monsters in your GY; place them on the bottom of the Deck in any order, then draw 1 card.
+-- You can only use 1 "Chaos Barian's Change" effect per turn, and only once that turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --カオス・バリアンズ・チェンジ

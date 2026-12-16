@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Alditia Hell Blaze the Burning Cubic Lord  (ID: 100272002)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Alditia Hell Blaze the Burning Cubic Lord  (ID: 92990170)
 -- Type: Monster / Effect / Fusion
 -- Attribute: FIRE
 -- Race: Fiend
@@ -13,11 +13,12 @@
 -- Effect Text:
 -- 1 "Cubic" monster + "Vijam the Cubic Seed"
 -- Must be Special Summoned (from your Extra Deck) by sending the above cards from your hand and/or
--- field to the GY. Gains 800 ATK for each "Vijam the Cubic Seed" in your GY. (Quick Effect): You can
--- return this card to the Extra Deck, and if you do, Special Summon 2 "Cubic" monsters from your GY,
--- and if you do that, add 1 "Cubic" card from your Deck to your hand. You can only use this effect of
--- "Alditia Hell Blaze the Burning Cubic Lord" once per turn, also you cannot Special Summon from the
--- Extra Deck the turn you activate this effect, except Fusion Monsters.
+-- field to the GY.
+-- Gains 800 ATK for each "Vijam the Cubic Seed" in your GY.
+-- (Quick Effect): You can return this card to the Extra Deck, and if you do, Special Summon 2 "Cubic"
+-- monsters from your GY, and if you do that, add 1 "Cubic" card from your Deck to your hand.
+-- You can only use this effect of "Alditia Hell Blaze the Burning Cubic Lord" once per turn, also you
+-- cannot Special Summon from the Extra Deck the turn you activate this effect, except Fusion Monsters.
 --[[ __CARD_HEADER_END__ ]]
 
 --燎炎方界神アルディティア・ヘル・ブレイズ
@@ -44,7 +45,7 @@ function s.initial_effect(c)
 	--special summon
 	local e2=Effect.CreateEffect(c)
 	e2:SetDescription(aux.Stringid(id,1))
-	e2:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_SEARCH+CATEGORY_TOHAND+CATEGORY_GRAVE_SPSUMMON)
+	e2:SetCategory(CATEGORY_TOEXTRA+CATEGORY_SPECIAL_SUMMON+CATEGORY_SEARCH+CATEGORY_TOHAND+CATEGORY_GRAVE_SPSUMMON)
 	e2:SetType(EFFECT_TYPE_QUICK_O)
 	e2:SetCode(EVENT_FREE_CHAIN)
 	e2:SetRange(LOCATION_MZONE)
@@ -110,10 +111,10 @@ function s.spop(e,tp,eg,ep,ev,re,r,rp)
 		local g=Duel.SelectMatchingCard(tp,aux.NecroValleyFilter(s.spfilter),tp,LOCATION_GRAVE,0,2,2,nil,e,tp)
 		if Duel.SpecialSummon(g,0,tp,tp,false,false,POS_FACEUP)==2 then
 			Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_ATOHAND)
-			local g=Duel.SelectMatchingCard(tp,s.thfilter,tp,LOCATION_DECK,0,1,1,nil)
-			if g:GetCount()>0 then
-				Duel.SendtoHand(g,nil,REASON_EFFECT)
-				Duel.ConfirmCards(1-tp,g)
+			local sg=Duel.SelectMatchingCard(tp,s.thfilter,tp,LOCATION_DECK,0,1,1,nil)
+			if sg:GetCount()>0 then
+				Duel.SendtoHand(sg,nil,REASON_EFFECT)
+				Duel.ConfirmCards(1-tp,sg)
 			end
 		end
 	end

@@ -1,9 +1,9 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Sun God Domination  (ID: 101307072)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Sun God Domination  (ID: 43266500)
 -- Type: Trap
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
@@ -11,7 +11,8 @@
 -- ● Special Summon 1 monster from each GY to your field.
 -- ● If "The Winged Dragon of Ra" is on the field, take control of all monsters your opponent controls.
 -- You can banish this card from your GY and Tribute 1 "The Winged Dragon of Ra" monster; gain LP equal
--- to the ATK it had on the field. You can only use each effect of "Sun God Domination" once per turn.
+-- to the ATK it had on the field.
+-- You can only use each effect of "Sun God Domination" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --太陽神の支配
@@ -44,7 +45,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 function s.cfilter(c)
-	return c:IsFaceup() and c:IsSetCard(0x2f0)
+	return c:IsFaceup() and c:IsSetCard(0x1f0)
 end
 function s.condition(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.IsExistingMatchingCard(s.cfilter,tp,LOCATION_MZONE,LOCATION_MZONE,1,nil)
@@ -101,7 +102,7 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.recfilter(c)
-	return c:IsSetCard(0x2f0) and c:GetAttack()>0
+	return c:IsSetCard(0x1f0) and c:GetAttack()>0
 end
 function s.reccost(e,tp,eg,ep,ev,re,r,rp,chk)
 	e:SetLabel(100,0)

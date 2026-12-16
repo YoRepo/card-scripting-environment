@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:44
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Zexal Alliance  (ID: 31712840)
 -- Type: Trap
@@ -84,7 +84,6 @@ function c31712840.spop(e,tp,eg,ep,ev,re,r,rp)
 		if tc2 then
 			Duel.ShuffleDeck(tp)
 			Duel.MoveSequence(tc2,SEQ_DECKTOP)
-			Duel.ConfirmDecktop(tp,1)
 		end
 	end
 end

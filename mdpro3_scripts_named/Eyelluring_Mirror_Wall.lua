@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Eyelluring Mirror Wall  (ID: 101307075)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Eyelluring Mirror Wall  (ID: 42443968)
 -- Type: Trap / Continuous
 -- Scope: OCG
 --

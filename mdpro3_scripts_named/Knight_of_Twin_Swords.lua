@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Knight of Twin Swords  (ID: 100268020)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Knight of Twin Swords  (ID: 13450581)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Warrior
@@ -10,12 +10,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- Can make up to 2 attacks on monsters during each Battle Phase. You can only use each of the
--- following effects of "Knight of Twin Swords" once per turn. If this card is in your hand and you
--- control a card with an effect that requires a die roll: You can Special Summon this card. During
--- your Main Phase: You can roll a six-sided die 3 times, and if you do, this card gains ATK equal to
--- the total x 350 (until the end of this turn), then if 2 or more of the results were the same, you
--- can Special Summon 1 monster from your hand.
+-- Can make up to 2 attacks on monsters during each Battle Phase.
+-- You can only use each of the following effects of "Knight of Twin Swords" once per turn.
+-- If this card is in your hand and you control a card with an effect that requires a die roll: You can
+-- Special Summon this card.
+-- During your Main Phase: You can roll a six-sided die 3 times, and if you do, this card gains ATK
+-- equal to the total x 350 (until the end of this turn), then if 2 or more of the results were the
+-- same, you can Special Summon 1 monster from your hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --デューカー・ツイン・ソード

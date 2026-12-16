@@ -289,6 +289,7 @@ c2047519.lua,2047519,Hidden Soldiers,written,mdpro3_scripts_named/Hidden_Soldier
 c2055403.lua,2055403,Time-Space Trap Hole,written,mdpro3_scripts_named/Time-Space_Trap_Hole.lua,cards.cdb
 c2061963.lua,2061963,Number 104: Masquerade,written,mdpro3_scripts_named/Number_104_Masquerade.lua,cards.cdb
 c2067935.lua,2067935,Gladiator Beast Lanista,written,mdpro3_scripts_named/Gladiator_Beast_Lanista.lua,cards.cdb
+c2083229.lua,2083229,Reinzwurm Carcasas,written,mdpro3_scripts_named/Reinzwurm_Carcasas.lua,cards.cdb
 c2084239.lua,2084239,Wetlands,written,mdpro3_scripts_named/Wetlands.lua,cards.cdb
 c2088870.lua,2088870,Worm Victory,written,mdpro3_scripts_named/Worm_Victory.lua,cards.cdb
 c2089016.lua,2089016,Chronomaly Tuspa Rocket,written,mdpro3_scripts_named/Chronomaly_Tuspa_Rocket.lua,cards.cdb
@@ -447,6 +448,7 @@ c3084730.lua,3084730,Bio-Insect Armor,written,mdpro3_scripts_named/Bio-Insect_Ar
 c3096468.lua,3096468,Tatsunecro,written,mdpro3_scripts_named/Tatsunecro.lua,cards.cdb
 c3103067.lua,3103067,Attack Guidance Armor,written,mdpro3_scripts_named/Attack_Guidance_Armor.lua,cards.cdb
 c3105404.lua,3105404,Brilliant Spark,written,mdpro3_scripts_named/Brilliant_Spark.lua,cards.cdb
+c3106767.lua,3106767,The Secret Crane Princess Who Returns A Favor,written,mdpro3_scripts_named/The_Secret_Crane_Princess_Who_Returns_A_Favor.lua,cards.cdb
 c3111207.lua,3111207,Lappis Dragon,written,mdpro3_scripts_named/Lappis_Dragon.lua,cards.cdb
 c3113667.lua,3113667,Heavy Metal Raiders,written,mdpro3_scripts_named/Heavy_Metal_Raiders.lua,cards.cdb
 c3113836.lua,3113836,Gem-Knight Seraphinite,written,mdpro3_scripts_named/Gem-Knight_Seraphinite.lua,cards.cdb
@@ -579,6 +581,7 @@ c4019153.lua,4019153,Number 4: Numeron Gate Catvari,written,mdpro3_scripts_named
 c4022819.lua,4022819,Hieratic Dragon of Eset,written,mdpro3_scripts_named/Hieratic_Dragon_of_Eset.lua,cards.cdb
 c4026187.lua,4026187,Teller of Fairy Tails,written,mdpro3_scripts_named/Teller_of_Fairy_Tails.lua,cards.cdb
 c4031928.lua,4031928,Change of Heart,written,mdpro3_scripts_named/Change_of_Heart.lua,cards.cdb
+c4040906.lua,4040906,Invincible Rocket Warrior,written,mdpro3_scripts_named/Invincible_Rocket_Warrior.lua,cards.cdb
 c4041838.lua,4041838,Ninja Grandmaster Sasuke,written,mdpro3_scripts_named/Ninja_Grandmaster_Sasuke.lua,cards.cdb
 c4055337.lua,4055337,Orcust Knightmare,written,mdpro3_scripts_named/Orcust_Knightmare.lua,cards.cdb
 c4058065.lua,4058065,Evilswarm Salamandra,written,mdpro3_scripts_named/Evilswarm_Salamandra.lua,cards.cdb
@@ -593,6 +596,7 @@ c4081094.lua,4081094,The Second Sarcophagus,written,mdpro3_scripts_named/The_Sec
 c4081665.lua,4081665,Performage Stilts Launcher,written,mdpro3_scripts_named/Performage_Stilts_Launcher.lua,cards.cdb
 c4081825.lua,4081825,Chaos Infinity,written,mdpro3_scripts_named/Chaos_Infinity.lua,cards.cdb
 c4103668.lua,4103668,"Tengu, the Winged Mayakashi",written,"mdpro3_scripts_named/Tengu,_the_Winged_Mayakashi.lua",cards.cdb
+c4104784.lua,4104784,Bunnillin Soft,written,mdpro3_scripts_named/Bunnillin_Soft.lua,cards.cdb
 c4130270.lua,4130270,G.B. Hunter,written,mdpro3_scripts_named/G.B._Hunter.lua,cards.cdb
 c4141820.lua,4141820,Djinn Prognosticator of Rituals,written,mdpro3_scripts_named/Djinn_Prognosticator_of_Rituals.lua,cards.cdb
 c4145852.lua,4145852,Zoodiac Ramram,written,mdpro3_scripts_named/Zoodiac_Ramram.lua,cards.cdb
@@ -618,6 +622,7 @@ c4266839.lua,4266839,Kiseitai,written,mdpro3_scripts_named/Kiseitai.lua,cards.cd
 c4271596.lua,4271596,King of the Ashened City,written,mdpro3_scripts_named/King_of_the_Ashened_City.lua,cards.cdb
 c4280258.lua,4280258,"Apollousa, Bow of the Goddess",written,"mdpro3_scripts_named/Apollousa,_Bow_of_the_Goddess.lua",cards.cdb
 c4290468.lua,4290468,Splendid Rose,written,mdpro3_scripts_named/Splendid_Rose.lua,cards.cdb
+c4328355.lua,4328355,Bunnillin: Mocha MOD,written,mdpro3_scripts_named/Bunnillin_Mocha_MOD.lua,cards.cdb
 c4333086.lua,4333086,Shiranui Style Swallow's Slash,written,mdpro3_scripts_named/Shiranui_Style_Swallow's_Slash.lua,cards.cdb
 c4334811.lua,4334811,Scrap Recycler,written,mdpro3_scripts_named/Scrap_Recycler.lua,cards.cdb
 c4335427.lua,4335427,"Sophia, Goddess of Rebirth",written,"mdpro3_scripts_named/Sophia,_Goddess_of_Rebirth.lua",cards.cdb
@@ -661,6 +666,7 @@ c4628897.lua,4628897,Imperion Magnum the Superconductive Battlebot,written,mdpro
 c4632019.lua,4632019,Yamatako Orochi,written,mdpro3_scripts_named/Yamatako_Orochi.lua,cards.cdb
 c4638410.lua,4638410,Tyrant's Temper,written,mdpro3_scripts_named/Tyrant's_Temper.lua,cards.cdb
 c4647954.lua,4647954,ZS - Ascended Sage,written,mdpro3_scripts_named/ZS_-_Ascended_Sage.lua,cards.cdb
+c4661345.lua,4661345,Cubic Defense,written,mdpro3_scripts_named/Cubic_Defense.lua,cards.cdb
 c4663194.lua,4663194,Dark City at Midnight,written,mdpro3_scripts_named/Dark_City_at_Midnight.lua,cards.cdb
 c4682617.lua,4682617,Abyss Actors' Curtain Call,written,mdpro3_scripts_named/Abyss_Actors'_Curtain_Call.lua,cards.cdb
 c4688231.lua,4688231,Metalfoes Mithrilium,written,mdpro3_scripts_named/Metalfoes_Mithrilium.lua,cards.cdb
@@ -719,6 +725,7 @@ c5041348.lua,5041348,Draco Berserker of the Tenyi,written,mdpro3_scripts_named/D
 c5043010.lua,5043010,Firewall Dragon,written,mdpro3_scripts_named/Firewall_Dragon.lua,cards.cdb
 c5050644.lua,5050644,Aroma Garden,written,mdpro3_scripts_named/Aroma_Garden.lua,cards.cdb
 c5052212.lua,5052212,Battle Tuned,written,mdpro3_scripts_named/Battle_Tuned.lua,cards.cdb
+c5059914.lua,5059914,Amazoness Dramatic Rescue,written,mdpro3_scripts_named/Amazoness_Dramatic_Rescue.lua,cards.cdb
 c5063379.lua,5063379,Flavian - Colosseum of the Gladiator Beasts,written,mdpro3_scripts_named/Flavian_-_Colosseum_of_the_Gladiator_Beasts.lua,cards.cdb
 c5067884.lua,5067884,Dinomist Spinos,written,mdpro3_scripts_named/Dinomist_Spinos.lua,cards.cdb
 c5068132.lua,5068132,Dream Cicada,written,mdpro3_scripts_named/Dream_Cicada.lua,cards.cdb
@@ -750,6 +757,7 @@ c5253985.lua,5253985,Soul Crossing,written,mdpro3_scripts_named/Soul_Crossing.lu
 c5255013.lua,5255013,Zefra Path,written,mdpro3_scripts_named/Zefra_Path.lua,cards.cdb
 c5257687.lua,5257687,Jowls of Dark Demise,written,mdpro3_scripts_named/Jowls_of_Dark_Demise.lua,cards.cdb
 c5259518.lua,5259518,Predaplant Heliamphorhynchus,written,mdpro3_scripts_named/Predaplant_Heliamphorhynchus.lua,cards.cdb
+c5266584.lua,5266584,Salamangreat Bastella,written,mdpro3_scripts_named/Salamangreat_Bastella.lua,cards.cdb
 c5267507.lua,5267507,Earthbound Immortal Red Nova,written,mdpro3_scripts_named/Earthbound_Immortal_Red_Nova.lua,cards.cdb
 c5284653.lua,5284653,Evilswarm Obliviwisp,written,mdpro3_scripts_named/Evilswarm_Obliviwisp.lua,cards.cdb
 c5285665.lua,5285665,Elemental HERO Neo Bubbleman,written,mdpro3_scripts_named/Elemental_HERO_Neo_Bubbleman.lua,cards.cdb
@@ -771,6 +779,7 @@ c5371656.lua,5371656,Sword of the Soul-Eater,written,mdpro3_scripts_named/Sword_
 c5373478.lua,5373478,Cyber Dragon Zwei,written,mdpro3_scripts_named/Cyber_Dragon_Zwei.lua,cards.cdb
 c5376159.lua,5376159,Red Reign,written,mdpro3_scripts_named/Red_Reign.lua,cards.cdb
 c5380979.lua,5380979,Welcome Labrynth,written,mdpro3_scripts_named/Welcome_Labrynth.lua,cards.cdb
+c5383983.lua,5383983,Divine Anima Infinity the Omnific Cubic Supreme Lord,written,mdpro3_scripts_named/Divine_Anima_Infinity_the_Omnific_Cubic_Supreme_Lord.lua,cards.cdb
 c5399521.lua,5399521,Symphonic Warrior Miccs,written,mdpro3_scripts_named/Symphonic_Warrior_Miccs.lua,cards.cdb
 c5402805.lua,5402805,Berserker of the Tenyi,written,mdpro3_scripts_named/Berserker_of_the_Tenyi.lua,cards.cdb
 c5405694.lua,5405694,Black Luster Soldier,written,mdpro3_scripts_named/Black_Luster_Soldier.lua,cards.cdb
@@ -828,6 +837,7 @@ c5829717.lua,5829717,Dark Magician the Knight of Dragon Magic,written,mdpro3_scr
 c5832914.lua,5832914,Toon Briefcase,written,mdpro3_scripts_named/Toon_Briefcase.lua,cards.cdb
 c5833312.lua,5833312,Duel Academy,written,mdpro3_scripts_named/Duel_Academy.lua,cards.cdb
 c5833929.lua,5833929,Melffy Godmommy,written,mdpro3_scripts_named/Melffy_Godmommy.lua,cards.cdb
+c5837376.lua,5837376,Splendor of the Winter Raven Witch,written,mdpro3_scripts_named/Splendor_of_the_Winter_Raven_Witch.lua,cards.cdb
 c5846183.lua,5846183,Appliancer Breakerbuncle,written,mdpro3_scripts_named/Appliancer_Breakerbuncle.lua,cards.cdb
 c5848934.lua,5848934,Serene Psychic Sorceress,written,mdpro3_scripts_named/Serene_Psychic_Sorceress.lua,cards.cdb
 c5851097.lua,5851097,Vanity's Emptiness,written,mdpro3_scripts_named/Vanity's_Emptiness.lua,cards.cdb
@@ -956,6 +966,7 @@ c6763530.lua,6763530,Branded Banishment,written,mdpro3_scripts_named/Branded_Ban
 c6764709.lua,6764709,F.A. Dark Dragster,written,mdpro3_scripts_named/F.A._Dark_Dragster.lua,cards.cdb
 c6766208.lua,6766208,D/D/D Gust High King Alexander,written,mdpro3_scripts_named/DDD_Gust_High_King_Alexander.lua,cards.cdb
 c6767771.lua,6767771,Tearlaments Scream,written,mdpro3_scripts_named/Tearlaments_Scream.lua,cards.cdb
+c6771402.lua,6771402,Autumn,written,mdpro3_scripts_named/Autumn.lua,cards.cdb
 c6772168.lua,6772168,Invoked Oceanus,written,mdpro3_scripts_named/Invoked_Oceanus.lua,cards.cdb
 c6783559.lua,6783559,Self-Destruct Ant,written,mdpro3_scripts_named/Self-Destruct_Ant.lua,cards.cdb
 c6795211.lua,6795211,Teleport,written,mdpro3_scripts_named/Teleport.lua,cards.cdb
@@ -1408,6 +1419,7 @@ c10000030.lua,10000030,Magi Magi ☆ Magician Gal,written,mdpro3_scripts_named/M
 c10000040.lua,10000040,Holactie the Creator of Light,written,mdpro3_scripts_named/Holactie_the_Creator_of_Light.lua,cards.cdb
 c10000080.lua,10000080,The Winged Dragon of Ra - Sphere Mode,written,mdpro3_scripts_named/The_Winged_Dragon_of_Ra_-_Sphere_Mode.lua,cards.cdb
 c10000090.lua,10000090,The Winged Dragon of Ra - Immortal Phoenix,written,mdpro3_scripts_named/The_Winged_Dragon_of_Ra_-_Immortal_Phoenix.lua,cards.cdb
+c10000100.lua,10000100,"The Winged Dragon of Ra, Sun God of Darkness",written,"mdpro3_scripts_named/The_Winged_Dragon_of_Ra,_Sun_God_of_Darkness.lua",cards.cdb
 c10002346.lua,10002346,Gachi Gachi Gantetsu,written,mdpro3_scripts_named/Gachi_Gachi_Gantetsu.lua,cards.cdb
 c10004783.lua,10004783,Crystal Release,written,mdpro3_scripts_named/Crystal_Release.lua,cards.cdb
 c10007434.lua,10007434,Zenet Revelator Amenhotep,written,mdpro3_scripts_named/Zenet_Revelator_Amenhotep.lua,cards.cdb
@@ -1438,6 +1450,7 @@ c10136446.lua,10136446,Darklord Eveningstar,written,mdpro3_scripts_named/Darklor
 c10140443.lua,10140443,Salamangreat Burst Gryphon,written,mdpro3_scripts_named/Salamangreat_Burst_Gryphon.lua,cards.cdb
 c10158145.lua,10158145,Knightmare Corruptor Iblee,written,mdpro3_scripts_named/Knightmare_Corruptor_Iblee.lua,cards.cdb
 c10163855.lua,10163855,Shell Knight,written,mdpro3_scripts_named/Shell_Knight.lua,cards.cdb
+c10177359.lua,10177359,Reinzwurm Carnation,written,mdpro3_scripts_named/Reinzwurm_Carnation.lua,cards.cdb
 c10178757.lua,10178757,R-Genex Oracle,written,mdpro3_scripts_named/R-Genex_Oracle.lua,cards.cdb
 c10182251.lua,10182251,Lyrilusc - Beryl Canary,written,mdpro3_scripts_named/Lyrilusc_-_Beryl_Canary.lua,cards.cdb
 c10186633.lua,10186633,EN Shuffle,written,mdpro3_scripts_named/EN_Shuffle.lua,cards.cdb
@@ -1780,6 +1793,7 @@ c12686296.lua,12686296,Arcana Force EX - The Chaos Ruler,written,mdpro3_scripts_
 c12694768.lua,12694768,Abaki,written,mdpro3_scripts_named/Abaki.lua,cards.cdb
 c12697630.lua,12697630,Artifact Beagalltach,written,mdpro3_scripts_named/Artifact_Beagalltach.lua,cards.cdb
 c12735388.lua,12735388,Rainbow Veil,written,mdpro3_scripts_named/Rainbow_Veil.lua,cards.cdb
+c12738990.lua,12738990,Gearfried the Steel Knight,written,mdpro3_scripts_named/Gearfried_the_Steel_Knight.lua,cards.cdb
 c12743620.lua,12743620,Uni-Song Tuning,written,mdpro3_scripts_named/Uni-Song_Tuning.lua,cards.cdb
 c12744567.lua,12744567,Number C101: Silent Honor DARK,written,mdpro3_scripts_named/Number_C101_Silent_Honor_DARK.lua,cards.cdb
 c12755462.lua,12755462,Goblin Pothole Squad,written,mdpro3_scripts_named/Goblin_Pothole_Squad.lua,cards.cdb
@@ -1792,6 +1806,7 @@ c12804701.lua,12804701,Aroma Healing,written,mdpro3_scripts_named/Aroma_Healing.
 c12817939.lua,12817939,Dark Lucius LV6,written,mdpro3_scripts_named/Dark_Lucius_LV6.lua,cards.cdb
 c12822541.lua,12822541,D/D Lilith,written,mdpro3_scripts_named/DD_Lilith.lua,cards.cdb
 c12836042.lua,12836042,Missing Force,written,mdpro3_scripts_named/Missing_Force.lua,cards.cdb
+c12845564.lua,12845564,Angelechy Endgame Problem,written,mdpro3_scripts_named/Angelechy_Endgame_Problem.lua,cards.cdb
 c12863633.lua,12863633,Curse of the Circle,written,mdpro3_scripts_named/Curse_of_the_Circle.lua,cards.cdb
 c12877076.lua,12877076,Awakening of the Crystal Ultimates,written,mdpro3_scripts_named/Awakening_of_the_Crystal_Ultimates.lua,cards.cdb
 c12888461.lua,12888461,Aspischool,written,mdpro3_scripts_named/Aspischool.lua,cards.cdb
@@ -1824,6 +1839,7 @@ c13032689.lua,13032689,Xyz Unit,written,mdpro3_scripts_named/Xyz_Unit.lua,cards.
 c13035077.lua,13035077,Dragonic Diagram,written,mdpro3_scripts_named/Dragonic_Diagram.lua,cards.cdb
 c13046291.lua,13046291,Evoltile Megachirella,written,mdpro3_scripts_named/Evoltile_Megachirella.lua,cards.cdb
 c13048472.lua,13048472,Pre-Preparation of Rites,written,mdpro3_scripts_named/Pre-Preparation_of_Rites.lua,cards.cdb
+c13068112.lua,13068112,Angelechy Strategy Score,written,mdpro3_scripts_named/Angelechy_Strategy_Score.lua,cards.cdb
 c13070280.lua,13070280,Play of the Tistina,written,mdpro3_scripts_named/Play_of_the_Tistina.lua,cards.cdb
 c13073850.lua,13073850,Qliphort Stealth,written,mdpro3_scripts_named/Qliphort_Stealth.lua,cards.cdb
 c13076804.lua,13076804,Chaos Archfiend,written,mdpro3_scripts_named/Chaos_Archfiend.lua,cards.cdb
@@ -1874,6 +1890,7 @@ c13391185.lua,13391185,Noble Knight Gwalchavad,written,mdpro3_scripts_named/Nobl
 c13408726.lua,13408726,Nekroz of Metaltron,written,mdpro3_scripts_named/Nekroz_of_Metaltron.lua,cards.cdb
 c13409151.lua,13409151,Desertapir,written,mdpro3_scripts_named/Desertapir.lua,cards.cdb
 c13438207.lua,13438207,Blossom Bombardment,written,mdpro3_scripts_named/Blossom_Bombardment.lua,cards.cdb
+c13450581.lua,13450581,Knight of Twin Swords,written,mdpro3_scripts_named/Knight_of_Twin_Swords.lua,cards.cdb
 c13452889.lua,13452889,Vector Scare Archfiend,written,mdpro3_scripts_named/Vector_Scare_Archfiend.lua,cards.cdb
 c13455674.lua,13455674,Crystron Quariongandrax,written,mdpro3_scripts_named/Crystron_Quariongandrax.lua,cards.cdb
 c13455953.lua,13455953,Dverg of the Nordic Alfar,written,mdpro3_scripts_named/Dverg_of_the_Nordic_Alfar.lua,cards.cdb
@@ -2267,6 +2284,7 @@ c16360142.lua,16360142,Mathmech Subtraction,written,mdpro3_scripts_named/Mathmec
 c16366810.lua,16366810,Yellow Duston,written,mdpro3_scripts_named/Yellow_Duston.lua,cards.cdb
 c16366944.lua,16366944,Moonlit Papillon,written,mdpro3_scripts_named/Moonlit_Papillon.lua,cards.cdb
 c16387555.lua,16387555,Kewl Tune Cue,written,mdpro3_scripts_named/Kewl_Tune_Cue.lua,cards.cdb
+c16389132.lua,16389132,"Anu, Knight of the Winter Raven",written,"mdpro3_scripts_named/Anu,_Knight_of_the_Winter_Raven.lua",cards.cdb
 c16392422.lua,16392422,Toon Masked Sorcerer,written,mdpro3_scripts_named/Toon_Masked_Sorcerer.lua,cards.cdb
 c16404809.lua,16404809,Kuribandit,written,mdpro3_scripts_named/Kuribandit.lua,cards.cdb
 c16428514.lua,16428514,Subterror Guru,written,mdpro3_scripts_named/Subterror_Guru.lua,cards.cdb
@@ -2362,6 +2380,7 @@ c17078030.lua,17078030,Wall of Revealing Light,written,mdpro3_scripts_named/Wall
 c17080584.lua,17080584,"Abyssrhine, the Atlantean Spirit",written,"mdpro3_scripts_named/Abyssrhine,_the_Atlantean_Spirit.lua",cards.cdb
 c17086528.lua,17086528,Xiangsheng Magician,written,mdpro3_scripts_named/Xiangsheng_Magician.lua,cards.cdb
 c17092736.lua,17092736,Ancient Telescope,written,mdpro3_scripts_named/Ancient_Telescope.lua,cards.cdb
+c17101624.lua,17101624,Harpie Lady - Alluring Dance,written,mdpro3_scripts_named/Harpie_Lady_-_Alluring_Dance.lua,cards.cdb
 c17129783.lua,17129783,Constellar Leonis,written,mdpro3_scripts_named/Constellar_Leonis.lua,cards.cdb
 c17132130.lua,17132130,Destiny HERO - Dogma,written,mdpro3_scripts_named/Destiny_HERO_-_Dogma.lua,cards.cdb
 c17141718.lua,17141718,Flower Cardian Zebra Grass,written,mdpro3_scripts_named/Flower_Cardian_Zebra_Grass.lua,cards.cdb
@@ -2380,6 +2399,7 @@ c17201951.lua,17201951,Full-Speed Warrior,written,mdpro3_scripts_named/Full-Spee
 c17209452.lua,17209452,Kewl Tune Rotary,written,mdpro3_scripts_named/Kewl_Tune_Rotary.lua,cards.cdb
 c17214465.lua,17214465,Maiden of the Aqua,written,mdpro3_scripts_named/Maiden_of_the_Aqua.lua,cards.cdb
 c17217034.lua,17217034,Combined Maneuver - Engage Zero!,written,mdpro3_scripts_named/Combined_Maneuver_-_Engage_Zero!.lua,cards.cdb
+c17223202.lua,17223202,Amazoness Chain Master - Brink of Death Chain Dance,written,mdpro3_scripts_named/Amazoness_Chain_Master_-_Brink_of_Death_Chain_Dance.lua,cards.cdb
 c17228908.lua,17228908,Lost World,written,mdpro3_scripts_named/Lost_World.lua,cards.cdb
 c17236839.lua,17236839,Flash Fusion,written,mdpro3_scripts_named/Flash_Fusion.lua,cards.cdb
 c17241370.lua,17241370,Gishki Natalia,written,mdpro3_scripts_named/Gishki_Natalia.lua,cards.cdb
@@ -2487,9 +2507,11 @@ c17956906.lua,17956906,Final Light,written,mdpro3_scripts_named/Final_Light.lua,
 c17979378.lua,17979378,D/D Proud Chevalier,written,mdpro3_scripts_named/DD_Proud_Chevalier.lua,cards.cdb
 c17985575.lua,17985575,Lord of D.,written,mdpro3_scripts_named/Lord_of_D.lua,cards.cdb
 c17988746.lua,17988746,Parry Knights,written,mdpro3_scripts_named/Parry_Knights.lua,cards.cdb
+c17993053.lua,17993053,The Pyramid of Kepher,written,mdpro3_scripts_named/The_Pyramid_of_Kepher.lua,cards.cdb
 c17994645.lua,17994645,Assault Blackwing - Sayo the Rain Hider,written,mdpro3_scripts_named/Assault_Blackwing_-_Sayo_the_Rain_Hider.lua,cards.cdb
 c18000338.lua,18000338,Re: EX,written,mdpro3_scripts_named/Re_EX.lua,cards.cdb
 c18013090.lua,18013090,Nitro Warrior,written,mdpro3_scripts_named/Nitro_Warrior.lua,cards.cdb
+c18016631.lua,18016631,Chaos Barian's Change,written,mdpro3_scripts_named/Chaos_Barian's_Change.lua,cards.cdb
 c18027138.lua,18027138,Hippo Carnival,written,mdpro3_scripts_named/Hippo_Carnival.lua,cards.cdb
 c18036057.lua,18036057,Airknight Parshath,written,mdpro3_scripts_named/Airknight_Parshath.lua,cards.cdb
 c18046862.lua,18046862,Grief Tablet,written,mdpro3_scripts_named/Grief_Tablet.lua,cards.cdb
@@ -2543,6 +2565,7 @@ c18438874.lua,18438874,Evil Mind,written,mdpro3_scripts_named/Evil_Mind.lua,card
 c18444733.lua,18444733,Thunder Dragon Discharge,written,mdpro3_scripts_named/Thunder_Dragon_Discharge.lua,cards.cdb
 c18444902.lua,18444902,Tatakawa Knight,written,mdpro3_scripts_named/Tatakawa_Knight.lua,cards.cdb
 c18446701.lua,18446701,Gagagashield,written,mdpro3_scripts_named/Gagagashield.lua,cards.cdb
+c18446859.lua,18446859,"Makyura, Destructor of the Sun God",written,"mdpro3_scripts_named/Makyura,_Destructor_of_the_Sun_God.lua",cards.cdb
 c18458255.lua,18458255,Dream Tower of Princess Nemleria,written,mdpro3_scripts_named/Dream_Tower_of_Princess_Nemleria.lua,cards.cdb
 c18474999.lua,18474999,Impcantation Bookstone,written,mdpro3_scripts_named/Impcantation_Bookstone.lua,cards.cdb
 c18478530.lua,18478530,Loge's Flame,written,mdpro3_scripts_named/Loge's_Flame.lua,cards.cdb
@@ -2743,6 +2766,7 @@ c19808608.lua,19808608,D/D Berfomet,written,mdpro3_scripts_named/DD_Berfomet.lua
 c19814508.lua,19814508,U.A. Stadium,written,mdpro3_scripts_named/U.A._Stadium.lua,cards.cdb
 c19827717.lua,19827717,Return of the Doomed,written,mdpro3_scripts_named/Return_of_the_Doomed.lua,cards.cdb
 c19828680.lua,19828680,Contract with the Void,written,mdpro3_scripts_named/Contract_with_the_Void.lua,cards.cdb
+c19832229.lua,19832229,Salamangreat Shrine,written,mdpro3_scripts_named/Salamangreat_Shrine.lua,cards.cdb
 c19844995.lua,19844995,Power Filter,written,mdpro3_scripts_named/Power_Filter.lua,cards.cdb
 c19847532.lua,19847532,Infernal Flame Emperor,written,mdpro3_scripts_named/Infernal_Flame_Emperor.lua,cards.cdb
 c19870120.lua,19870120,March of the Monarchs,written,mdpro3_scripts_named/March_of_the_Monarchs.lua,cards.cdb
@@ -2756,6 +2780,7 @@ c19932396.lua,19932396,First Step Towards Infestation,written,mdpro3_scripts_nam
 c19942835.lua,19942835,Zombie Reborn,written,mdpro3_scripts_named/Zombie_Reborn.lua,cards.cdb
 c19943114.lua,19943114,Cynet Regression,written,mdpro3_scripts_named/Cynet_Regression.lua,cards.cdb
 c19951423.lua,19951423,S-Force Signify,written,mdpro3_scripts_named/S-Force_Signify.lua,cards.cdb
+c19954877.lua,19954877,Deep Forest of the Winter Raven,written,mdpro3_scripts_named/Deep_Forest_of_the_Winter_Raven.lua,cards.cdb
 c19959563.lua,19959563,Punishment Dragon,written,mdpro3_scripts_named/Punishment_Dragon.lua,cards.cdb
 c19959742.lua,19959742,Gishki Mollusk,written,mdpro3_scripts_named/Gishki_Mollusk.lua,cards.cdb
 c19963185.lua,19963185,Advanced Crystal Beast Amethyst Cat,written,mdpro3_scripts_named/Advanced_Crystal_Beast_Amethyst_Cat.lua,cards.cdb
@@ -2834,6 +2859,7 @@ c20455229.lua,20455229,Firewall Defenser,written,mdpro3_scripts_named/Firewall_D
 c20457551.lua,20457551,Iron Core Armor,written,mdpro3_scripts_named/Iron_Core_Armor.lua,cards.cdb
 c20470500.lua,20470500,Armed Sea Hunter,written,mdpro3_scripts_named/Armed_Sea_Hunter.lua,cards.cdb
 c20474741.lua,20474741,Trident Warrior,written,mdpro3_scripts_named/Trident_Warrior.lua,cards.cdb
+c20477370.lua,20477370,Rikka Sacred Queen Strenna,written,mdpro3_scripts_named/Rikka_Sacred_Queen_Strenna.lua,cards.cdb
 c20501450.lua,20501450,Concentrating Current,written,mdpro3_scripts_named/Concentrating_Current.lua,cards.cdb
 c20508881.lua,20508881,Radiant Typhoon Vision,written,mdpro3_scripts_named/Radiant_Typhoon_Vision.lua,cards.cdb
 c20513882.lua,20513882,Painful Escape,written,mdpro3_scripts_named/Painful_Escape.lua,cards.cdb
@@ -2943,6 +2969,7 @@ c21293424.lua,21293424,Gunkan Suship Shirauo-class Carrier,written,mdpro3_script
 c21296383.lua,21296383,Unibird,written,mdpro3_scripts_named/Unibird.lua,cards.cdb
 c21296502.lua,21296502,Toon Dark Magician,written,mdpro3_scripts_named/Toon_Dark_Magician.lua,cards.cdb
 c21297224.lua,21297224,Hysteric Fairy,written,mdpro3_scripts_named/Hysteric_Fairy.lua,cards.cdb
+c21299968.lua,21299968,Ashtrama Yoami,written,mdpro3_scripts_named/Ashtrama_Yoami.lua,cards.cdb
 c21313376.lua,21313376,Number 14: Greedy Sarameya,written,mdpro3_scripts_named/Number_14_Greedy_Sarameya.lua,cards.cdb
 c21323861.lua,21323861,Acid Rain,written,mdpro3_scripts_named/Acid_Rain.lua,cards.cdb
 c21340051.lua,21340051,Boar Soldier,written,mdpro3_scripts_named/Boar_Soldier.lua,cards.cdb
@@ -3029,6 +3056,7 @@ c21887175.lua,21887175,Mekk-Knight Crusadia Avramax,written,mdpro3_scripts_named
 c21887179.lua,21887179,Getsu Fuhma,written,mdpro3_scripts_named/Getsu_Fuhma.lua,cards.cdb
 c21888494.lua,21888494,Chosen One,written,mdpro3_scripts_named/Chosen_One.lua,cards.cdb
 c21893603.lua,21893603,Lee the World Chalice Fairy,written,mdpro3_scripts_named/Lee_the_World_Chalice_Fairy.lua,cards.cdb
+c21899906.lua,21899906,Elegant Tri-Mirror,written,mdpro3_scripts_named/Elegant_Tri-Mirror.lua,cards.cdb
 c21900719.lua,21900719,Twin Swords of Flashing Light - Tryce,written,mdpro3_scripts_named/Twin_Swords_of_Flashing_Light_-_Tryce.lua,cards.cdb
 c21903613.lua,21903613,Sylvan Dancepione,written,mdpro3_scripts_named/Sylvan_Dancepione.lua,cards.cdb
 c21908319.lua,21908319,Kozaky's Self-Destruct Button,written,mdpro3_scripts_named/Kozaky's_Self-Destruct_Button.lua,cards.cdb
@@ -3045,6 +3073,7 @@ c21985407.lua,21985407,Starry Knight Arrival,written,mdpro3_scripts_named/Starry
 c21999001.lua,21999001,Cipher Twin Raptor,written,mdpro3_scripts_named/Cipher_Twin_Raptor.lua,cards.cdb
 c22007085.lua,22007085,Starry Knight Balefire,written,mdpro3_scripts_named/Starry_Knight_Balefire.lua,cards.cdb
 c22009013.lua,22009013,Steelswarm Moth,written,mdpro3_scripts_named/Steelswarm_Moth.lua,cards.cdb
+c22011594.lua,22011594,Necromancer of Dragon Magic,written,mdpro3_scripts_named/Necromancer_of_Dragon_Magic.lua,cards.cdb
 c22011689.lua,22011689,Predaplant Moray Nepenthes,written,mdpro3_scripts_named/Predaplant_Moray_Nepenthes.lua,cards.cdb
 c22020907.lua,22020907,Hero Signal,written,mdpro3_scripts_named/Hero_Signal.lua,cards.cdb
 c22024279.lua,22024279,Altergeist Revitalization,written,mdpro3_scripts_named/Altergeist_Revitalization.lua,cards.cdb
@@ -3194,6 +3223,7 @@ c23099524.lua,23099524,Pharaonic Advent,written,mdpro3_scripts_named/Pharaonic_A
 c23116808.lua,23116808,"Goka, the Pyre of Malice",written,"mdpro3_scripts_named/Goka,_the_Pyre_of_Malice.lua",cards.cdb
 c23118924.lua,23118924,Element Doom,written,mdpro3_scripts_named/Element_Doom.lua,cards.cdb
 c23122036.lua,23122036,Intrigue Shield,written,mdpro3_scripts_named/Intrigue_Shield.lua,cards.cdb
+c23133136.lua,23133136,Ars Magna Elfnote,written,mdpro3_scripts_named/Ars_Magna_Elfnote.lua,cards.cdb
 c23147658.lua,23147658,Weathering Soldier,written,mdpro3_scripts_named/Weathering_Soldier.lua,cards.cdb
 c23151193.lua,23151193,Diabellstar Vengeance,written,mdpro3_scripts_named/Diabellstar_Vengeance.lua,cards.cdb
 c23153227.lua,23153227,Seventh Ascension,written,mdpro3_scripts_named/Seventh_Ascension.lua,cards.cdb
@@ -3318,6 +3348,7 @@ c23927567.lua,23927567,An Owl of Luck,written,mdpro3_scripts_named/An_Owl_of_Luc
 c23931679.lua,23931679,Ocean Dragon Lord - Kairyu-Shin,written,mdpro3_scripts_named/Ocean_Dragon_Lord_-_Kairyu-Shin.lua,cards.cdb
 c23935886.lua,23935886,Draco Masters of the Tenyi,written,mdpro3_scripts_named/Draco_Masters_of_the_Tenyi.lua,cards.cdb
 c23950192.lua,23950192,Cryomancer of the Ice Barrier,written,mdpro3_scripts_named/Cryomancer_of_the_Ice_Barrier.lua,cards.cdb
+c23956724.lua,23956724,Karin the Celestial Sage of the Highest Heights,written,mdpro3_scripts_named/Karin_the_Celestial_Sage_of_the_Highest_Heights.lua,cards.cdb
 c23965033.lua,23965033,Amazoness Augusta,written,mdpro3_scripts_named/Amazoness_Augusta.lua,cards.cdb
 c23965037.lua,23965037,Doriado's Blessing,written,mdpro3_scripts_named/Doriado's_Blessing.lua,cards.cdb
 c23969415.lua,23969415,Beta Evolution Pill - Ultranscendance,written,mdpro3_scripts_named/Beta_Evolution_Pill_-_Ultranscendance.lua,cards.cdb
@@ -3426,6 +3457,7 @@ c24658418.lua,24658418,Galaxy Tyranno,written,mdpro3_scripts_named/Galaxy_Tyrann
 c24661486.lua,24661486,Cold Enchanter,written,mdpro3_scripts_named/Cold_Enchanter.lua,cards.cdb
 c24662957.lua,24662957,Fiendish Golem,written,mdpro3_scripts_named/Fiendish_Golem.lua,cards.cdb
 c24668830.lua,24668830,Germ Infection,written,mdpro3_scripts_named/Germ_Infection.lua,cards.cdb
+c24672129.lua,24672129,Aroma Strategy,written,mdpro3_scripts_named/Aroma_Strategy.lua,cards.cdb
 c24672164.lua,24672164,Bloom Prima the Melodious Choir,written,mdpro3_scripts_named/Bloom_Prima_the_Melodious_Choir.lua,cards.cdb
 c24673894.lua,24673894,Changing Destiny,written,mdpro3_scripts_named/Changing_Destiny.lua,cards.cdb
 c24689197.lua,24689197,Aromalilith Rosalina,written,mdpro3_scripts_named/Aromalilith_Rosalina.lua,cards.cdb
@@ -3440,6 +3472,7 @@ c24731391.lua,24731391,Cyberse Magician,written,mdpro3_scripts_named/Cyberse_Mag
 c24731453.lua,24731453,Snow Plow Hustle Rustle,written,mdpro3_scripts_named/Snow_Plow_Hustle_Rustle.lua,cards.cdb
 c24749710.lua,24749710,Mind Shuffle,written,mdpro3_scripts_named/Mind_Shuffle.lua,cards.cdb
 c24779554.lua,24779554,Rucia of the White Forest,written,mdpro3_scripts_named/Rucia_of_the_White_Forest.lua,cards.cdb
+c24780790.lua,24780790,Chaospawn Bishop,written,mdpro3_scripts_named/Chaospawn_Bishop.lua,cards.cdb
 c24793135.lua,24793135,Sacred Scrolls of the Gizmek Legend,written,mdpro3_scripts_named/Sacred_Scrolls_of_the_Gizmek_Legend.lua,cards.cdb
 c24799107.lua,24799107,Dragonmaid Sheou,written,mdpro3_scripts_named/Dragonmaid_Sheou.lua,cards.cdb
 c24838456.lua,24838456,Vanity's Call,written,mdpro3_scripts_named/Vanity's_Call.lua,cards.cdb
@@ -3452,6 +3485,7 @@ c24874630.lua,24874630,Fiend's Sanctuary,written,mdpro3_scripts_named/Fiend's_Sa
 c24878656.lua,24878656,Toy Box,written,mdpro3_scripts_named/Toy_Box.lua,cards.cdb
 c24882256.lua,24882256,Fire Phoenix @Ignister,written,mdpro3_scripts_named/Fire_Phoenix_@Ignister.lua,cards.cdb
 c24892828.lua,24892828,Returned of the Tistina,written,mdpro3_scripts_named/Returned_of_the_Tistina.lua,cards.cdb
+c24902348.lua,24902348,"Archidux, the Squid Sorcerer",written,"mdpro3_scripts_named/Archidux,_the_Squid_Sorcerer.lua",cards.cdb
 c24903843.lua,24903843,Paleozoic Pikaia,written,mdpro3_scripts_named/Paleozoic_Pikaia.lua,cards.cdb
 c24907044.lua,24907044,Abyss Actor - Leading Lady,written,mdpro3_scripts_named/Abyss_Actor_-_Leading_Lady.lua,cards.cdb
 c24915933.lua,24915933,Granguignol the Dusk Dragon,written,mdpro3_scripts_named/Granguignol_the_Dusk_Dragon.lua,cards.cdb
@@ -3462,6 +3496,7 @@ c24940422.lua,24940422,Sekka's Light,written,mdpro3_scripts_named/Sekka's_Light.
 c24943456.lua,24943456,T.G. Power Gladiator,written,mdpro3_scripts_named/T.G._Power_Gladiator.lua,cards.cdb
 c24996659.lua,24996659,Wattkiwi,written,mdpro3_scripts_named/Wattkiwi.lua,cards.cdb
 c25005816.lua,25005816,Inspiration,written,mdpro3_scripts_named/Inspiration.lua,cards.cdb
+c25024929.lua,25024929,Just Flip a Coin,written,mdpro3_scripts_named/Just_Flip_a_Coin.lua,cards.cdb
 c25034083.lua,25034083,Decoyroid,written,mdpro3_scripts_named/Decoyroid.lua,cards.cdb
 c25050038.lua,25050038,Chain Healing,written,mdpro3_scripts_named/Chain_Healing.lua,cards.cdb
 c25067275.lua,25067275,Swords at Dawn,written,mdpro3_scripts_named/Swords_at_Dawn.lua,cards.cdb
@@ -3574,6 +3609,7 @@ c25789292.lua,25789292,Forbidden Chalice,written,mdpro3_scripts_named/Forbidden_
 c25793414.lua,25793414,Windwitch - Crystal Bell,written,mdpro3_scripts_named/Windwitch_-_Crystal_Bell.lua,cards.cdb
 c25795273.lua,25795273,Al-Lumi'raj,written,mdpro3_scripts_named/Al-Lumi'raj.lua,cards.cdb
 c25796442.lua,25796442,Ritual Cage,written,mdpro3_scripts_named/Ritual_Cage.lua,cards.cdb
+c25799717.lua,25799717,Evil Dragon Cards - Metal Dragon,written,mdpro3_scripts_named/Evil_Dragon_Cards_-_Metal_Dragon.lua,cards.cdb
 c25800447.lua,25800447,Fusion of Fire,written,mdpro3_scripts_named/Fusion_of_Fire.lua,cards.cdb
 c25801745.lua,25801745,"Lo, the Prayers of the Voiceless Voice",written,"mdpro3_scripts_named/Lo,_the_Prayers_of_the_Voiceless_Voice.lua",cards.cdb
 c25807544.lua,25807544,Noble Arms Museum,written,mdpro3_scripts_named/Noble_Arms_Museum.lua,cards.cdb
@@ -3642,6 +3678,7 @@ c26302107.lua,26302107,Danger! Dogman!,written,mdpro3_scripts_named/Danger!_Dogm
 c26302522.lua,26302522,Blast Sphere,written,mdpro3_scripts_named/Blast_Sphere.lua,cards.cdb
 c26304459.lua,26304459,Ancient Flamvell Deity,written,mdpro3_scripts_named/Ancient_Flamvell_Deity.lua,cards.cdb
 c26308721.lua,26308721,Predaplant Pterapenthes,written,mdpro3_scripts_named/Predaplant_Pterapenthes.lua,cards.cdb
+c26311506.lua,26311506,The Legendary Insect Queen,written,mdpro3_scripts_named/The_Legendary_Insect_Queen.lua,cards.cdb
 c26326541.lua,26326541,Shiranui Swordsaga,written,mdpro3_scripts_named/Shiranui_Swordsaga.lua,cards.cdb
 c26329679.lua,26329679,Constellar Omega,written,mdpro3_scripts_named/Constellar_Omega.lua,cards.cdb
 c26334139.lua,26334139,Sinful Spoils Subdual,written,mdpro3_scripts_named/Sinful_Spoils_Subdual.lua,cards.cdb
@@ -3663,6 +3700,7 @@ c26462013.lua,26462013,Primite Dragon Nether Berzelius,written,mdpro3_scripts_na
 c26493435.lua,26493435,Onomatopia,written,mdpro3_scripts_named/Onomatopia.lua,cards.cdb
 c26495087.lua,26495087,Vampire Lady,written,mdpro3_scripts_named/Vampire_Lady.lua,cards.cdb
 c26509612.lua,26509612,Terra Firma Gravity,written,mdpro3_scripts_named/Terra_Firma_Gravity.lua,cards.cdb
+c26511269.lua,26511269,"Penalty Game ""GREED, the Illusion of Avarice""",written,"mdpro3_scripts_named/Penalty_Game_GREED,_the_Illusion_of_Avarice.lua",cards.cdb
 c26517393.lua,26517393,Spirit of the Fall Wind,written,mdpro3_scripts_named/Spirit_of_the_Fall_Wind.lua,cards.cdb
 c26523337.lua,26523337,"Psiics, Moonlight of the Ghoti",written,"mdpro3_scripts_named/Psiics,_Moonlight_of_the_Ghoti.lua",cards.cdb
 c26533075.lua,26533075,Security Orb,written,mdpro3_scripts_named/Security_Orb.lua,cards.cdb
@@ -3679,6 +3717,7 @@ c26585784.lua,26585784,K9-EW Special Release Experiment,written,mdpro3_scripts_n
 c26586849.lua,26586849,Royal Prison,written,mdpro3_scripts_named/Royal_Prison.lua,cards.cdb
 c26593852.lua,26593852,Ally of Justice Catastor,written,mdpro3_scripts_named/Ally_of_Justice_Catastor.lua,cards.cdb
 c26631975.lua,26631975,Dinomorphia Domain,written,mdpro3_scripts_named/Dinomorphia_Domain.lua,cards.cdb
+c26633847.lua,26633847,"Gilford the Lightning, the Warrior of Thunderbolts",written,"mdpro3_scripts_named/Gilford_the_Lightning,_the_Warrior_of_Thunderbolts.lua",cards.cdb
 c26638543.lua,26638543,Metrognome,written,mdpro3_scripts_named/Metrognome.lua,cards.cdb
 c26640671.lua,26640671,Spiders' Lair,written,mdpro3_scripts_named/Spiders'_Lair.lua,cards.cdb
 c26647858.lua,26647858,Hero Ring,written,mdpro3_scripts_named/Hero_Ring.lua,cards.cdb
@@ -3792,6 +3831,7 @@ c27491571.lua,27491571,Ghostrick Witch,written,mdpro3_scripts_named/Ghostrick_Wi
 c27503418.lua,27503418,King's Synchro,written,mdpro3_scripts_named/King's_Synchro.lua,cards.cdb
 c27519978.lua,27519978,Charmer Quartet in Bloom,written,mdpro3_scripts_named/Charmer_Quartet_in_Bloom.lua,cards.cdb
 c27527047.lua,27527047,Secret Guards of the Ice Barrier,written,mdpro3_scripts_named/Secret_Guards_of_the_Ice_Barrier.lua,cards.cdb
+c27533198.lua,27533198,Harpie Lady Sisters - Triangle Ecstasy,written,mdpro3_scripts_named/Harpie_Lady_Sisters_-_Triangle_Ecstasy.lua,cards.cdb
 c27541267.lua,27541267,Infestation Pandemic,written,mdpro3_scripts_named/Infestation_Pandemic.lua,cards.cdb
 c27541563.lua,27541563,Altergeist Protocol,written,mdpro3_scripts_named/Altergeist_Protocol.lua,cards.cdb
 c27548199.lua,27548199,Borreload Savage Dragon,written,mdpro3_scripts_named/Borreload_Savage_Dragon.lua,cards.cdb
@@ -3833,11 +3873,13 @@ c27821104.lua,27821104,Asceticism of the Six Samurai,written,mdpro3_scripts_name
 c27822206.lua,27822206,Ages of Stars and Frost,written,mdpro3_scripts_named/Ages_of_Stars_and_Frost.lua,cards.cdb
 c27827272.lua,27827272,"Makiu, the Magical Mist",written,"mdpro3_scripts_named/Makiu,_the_Magical_Mist.lua",cards.cdb
 c27827903.lua,27827903,Genex Ally Crusher,written,mdpro3_scripts_named/Genex_Ally_Crusher.lua,cards.cdb
+c27855495.lua,27855495,Barrel Dragon the Machine Dragon,written,mdpro3_scripts_named/Barrel_Dragon_the_Machine_Dragon.lua,cards.cdb
 c27863269.lua,27863269,Rocket Pilder,written,mdpro3_scripts_named/Rocket_Pilder.lua,cards.cdb
 c27868563.lua,27868563,Goblin Biker Boom Mach,written,mdpro3_scripts_named/Goblin_Biker_Boom_Mach.lua,cards.cdb
 c27869883.lua,27869883,Shadowpriestess of Ohm,written,mdpro3_scripts_named/Shadowpriestess_of_Ohm.lua,cards.cdb
 c27870033.lua,27870033,Pursuit Chaser,written,mdpro3_scripts_named/Pursuit_Chaser.lua,cards.cdb
 c27870337.lua,27870337,Solfachord Elegance,written,mdpro3_scripts_named/Solfachord_Elegance.lua,cards.cdb
+c27872075.lua,27872075,Ghostrick Art,written,mdpro3_scripts_named/Ghostrick_Art.lua,cards.cdb
 c27873305.lua,27873305,D/D/D Wave Oblivion King Caesar Ragnarok,written,mdpro3_scripts_named/DDD_Wave_Oblivion_King_Caesar_Ragnarok.lua,cards.cdb
 c27877771.lua,27877771,Sniffer Dragon,written,mdpro3_scripts_named/Sniffer_Dragon.lua,cards.cdb
 c27882993.lua,27882993,Infernalqueen Salmon,written,mdpro3_scripts_named/Infernalqueen_Salmon.lua,cards.cdb
@@ -3866,6 +3908,7 @@ c28053106.lua,28053106,Cyber Egg Angel,written,mdpro3_scripts_named/Cyber_Egg_An
 c28053763.lua,28053763,Dragonoid Generator,written,mdpro3_scripts_named/Dragonoid_Generator.lua,cards.cdb
 c28062325.lua,28062325,Bamboo Scrap,written,mdpro3_scripts_named/Bamboo_Scrap.lua,cards.cdb
 c28066831.lua,28066831,Gusto Thunbolt,written,mdpro3_scripts_named/Gusto_Thunbolt.lua,cards.cdb
+c28095622.lua,28095622,Ghostrick Yoko,written,mdpro3_scripts_named/Ghostrick_Yoko.lua,cards.cdb
 c28106077.lua,28106077,Cestus of Dagla,written,mdpro3_scripts_named/Cestus_of_Dagla.lua,cards.cdb
 c28112535.lua,28112535,Toon Barrel Dragon,written,mdpro3_scripts_named/Toon_Barrel_Dragon.lua,cards.cdb
 c28115467.lua,28115467,MiSolfachord Eliteia,written,mdpro3_scripts_named/MiSolfachord_Eliteia.lua,cards.cdb
@@ -3915,6 +3958,7 @@ c28373620.lua,28373620,Geri the Runick Fangs,written,mdpro3_scripts_named/Geri_t
 c28378427.lua,28378427,Damage Condenser,written,mdpro3_scripts_named/Damage_Condenser.lua,cards.cdb
 c28388296.lua,28388296,Scrap Factory,written,mdpro3_scripts_named/Scrap_Factory.lua,cards.cdb
 c28388927.lua,28388927,Battlewasp - Sting the Poison,written,mdpro3_scripts_named/Battlewasp_-_Sting_the_Poison.lua,cards.cdb
+c28395288.lua,28395288,Abyss Vagrada the Abyssal Cubic Lord,written,mdpro3_scripts_named/Abyss_Vagrada_the_Abyssal_Cubic_Lord.lua,cards.cdb
 c28400508.lua,28400508,Number 97: Draglubion,written,mdpro3_scripts_named/Number_97_Draglubion.lua,cards.cdb
 c28403802.lua,28403802,P.U.N.K. JAM Dragon Drive,written,mdpro3_scripts_named/P.U.N.K._JAM_Dragon_Drive.lua,cards.cdb
 c28406301.lua,28406301,D/D Gryphon,written,mdpro3_scripts_named/DD_Gryphon.lua,cards.cdb
@@ -4093,6 +4137,7 @@ c29654737.lua,29654737,Amazoness Chain Master,written,mdpro3_scripts_named/Amazo
 c29666221.lua,29666221,Orcustrated Attack,written,mdpro3_scripts_named/Orcustrated_Attack.lua,cards.cdb
 c29669359.lua,29669359,Number 61: Volcasaurus,written,mdpro3_scripts_named/Number_61_Volcasaurus.lua,cards.cdb
 c29687169.lua,29687169,"Arnis, the Empowered Warrior",written,"mdpro3_scripts_named/Arnis,_the_Empowered_Warrior.lua",cards.cdb
+c29711214.lua,29711214,Marincess Overflow,written,mdpro3_scripts_named/Marincess_Overflow.lua,cards.cdb
 c29716911.lua,29716911,Capacitor Stalker,written,mdpro3_scripts_named/Capacitor_Stalker.lua,cards.cdb
 c29719112.lua,29719112,Cyber Pharos,written,mdpro3_scripts_named/Cyber_Pharos.lua,cards.cdb
 c29724053.lua,29724053,Summon Gate,written,mdpro3_scripts_named/Summon_Gate.lua,cards.cdb
@@ -4177,6 +4222,7 @@ c30299166.lua,30299166,Worm Tentacles,written,mdpro3_scripts_named/Worm_Tentacle
 c30303854.lua,30303854,Laval Archer,written,mdpro3_scripts_named/Laval_Archer.lua,cards.cdb
 c30312361.lua,30312361,Phantom of Chaos,written,mdpro3_scripts_named/Phantom_of_Chaos.lua,cards.cdb
 c30314994.lua,30314994,Element Dragon,written,mdpro3_scripts_named/Element_Dragon.lua,cards.cdb
+c30316053.lua,30316053,Heretic Eradicator,written,mdpro3_scripts_named/Heretic_Eradicator.lua,cards.cdb
 c30327674.lua,30327674,Chaos Witch,written,mdpro3_scripts_named/Chaos_Witch.lua,cards.cdb
 c30328508.lua,30328508,Shaddoll Squamata,written,mdpro3_scripts_named/Shaddoll_Squamata.lua,cards.cdb
 c30334522.lua,30334522,Gishki Psychelone,written,mdpro3_scripts_named/Gishki_Psychelone.lua,cards.cdb
@@ -4235,6 +4281,7 @@ c30643162.lua,30643162,Strike Slash,written,mdpro3_scripts_named/Strike_Slash.lu
 c30646525.lua,30646525,"Garlandolf, King of Destruction",written,"mdpro3_scripts_named/Garlandolf,_King_of_Destruction.lua",cards.cdb
 c30650147.lua,30650147,Vendread Reorigin,written,mdpro3_scripts_named/Vendread_Reorigin.lua,cards.cdb
 c30653113.lua,30653113,Blessings of the Nile,written,mdpro3_scripts_named/Blessings_of_the_Nile.lua,cards.cdb
+c30656940.lua,30656940,Marincess Azuri,written,mdpro3_scripts_named/Marincess_Azuri.lua,cards.cdb
 c30674956.lua,30674956,"Wynn the Wind Charmer, Verdant",written,"mdpro3_scripts_named/Wynn_the_Wind_Charmer,_Verdant.lua",cards.cdb
 c30676200.lua,30676200,Hero of the Ashened City,written,mdpro3_scripts_named/Hero_of_the_Ashened_City.lua,cards.cdb
 c30680659.lua,30680659,Water Enchantress of the Temple,written,mdpro3_scripts_named/Water_Enchantress_of_the_Temple.lua,cards.cdb
@@ -4270,6 +4317,7 @@ c30914564.lua,30914564,Sacred Crane,written,mdpro3_scripts_named/Sacred_Crane.lu
 c30915572.lua,30915572,Gallis the Star Beast,written,mdpro3_scripts_named/Gallis_the_Star_Beast.lua,cards.cdb
 c30922149.lua,30922149,Side Effects?,written,mdpro3_scripts_named/Side_Effects.lua,cards.cdb
 c30929786.lua,30929786,Brotherhood of the Fire Fist - Rooster,written,mdpro3_scripts_named/Brotherhood_of_the_Fire_Fist_-_Rooster.lua,cards.cdb
+c30933452.lua,30933452,Marincess Blue Crystal Heart,written,mdpro3_scripts_named/Marincess_Blue_Crystal_Heart.lua,cards.cdb
 c30936186.lua,30936186,Koa'ki Meiru Urnight,written,mdpro3_scripts_named/Koa'ki_Meiru_Urnight.lua,cards.cdb
 c30945251.lua,30945251,Blitzclique Overvolt,written,mdpro3_scripts_named/Blitzclique_Overvolt.lua,cards.cdb
 c30964246.lua,30964246,Argostars - Giantslaying,written,mdpro3_scripts_named/Argostars_-_Giantslaying.lua,cards.cdb
@@ -4322,6 +4370,7 @@ c31305911.lua,31305911,Marshmallon,written,mdpro3_scripts_named/Marshmallon.lua,
 c31313405.lua,31313405,Salamangreat Pyro Phoenix,written,mdpro3_scripts_named/Salamangreat_Pyro_Phoenix.lua,cards.cdb
 c31314549.lua,31314549,Raidraptor - Singing Lanius,written,mdpro3_scripts_named/Raidraptor_-_Singing_Lanius.lua,cards.cdb
 c31320433.lua,31320433,Number 47: Nightmare Shark,written,mdpro3_scripts_named/Number_47_Nightmare_Shark.lua,cards.cdb
+c31321471.lua,31321471,Illusion of the Winter Raven Witch,written,mdpro3_scripts_named/Illusion_of_the_Winter_Raven_Witch.lua,cards.cdb
 c31322640.lua,31322640,Allure Palace,written,mdpro3_scripts_named/Allure_Palace.lua,cards.cdb
 c31328739.lua,31328739,Psi-Impulse,written,mdpro3_scripts_named/Psi-Impulse.lua,cards.cdb
 c31339260.lua,31339260,Zombie Warrior,written,mdpro3_scripts_named/Zombie_Warrior.lua,cards.cdb
@@ -4336,6 +4385,7 @@ c31423101.lua,31423101,Divine Sword - Phoenix Blade,written,mdpro3_scripts_named
 c31425736.lua,31425736,Cupsy☆Yummy,written,mdpro3_scripts_named/Cupsy☆Yummy.lua,cards.cdb
 c31434645.lua,31434645,Cursed Eldland,written,mdpro3_scripts_named/Cursed_Eldland.lua,cards.cdb
 c31437713.lua,31437713,Number 82: Heartlandraco,written,mdpro3_scripts_named/Number_82_Heartlandraco.lua,cards.cdb
+c31439641.lua,31439641,Ashtrata Tamayori,written,mdpro3_scripts_named/Ashtrata_Tamayori.lua,cards.cdb
 c31440046.lua,31440046,Prank-Kids Rocksies,written,mdpro3_scripts_named/Prank-Kids_Rocksies.lua,cards.cdb
 c31440542.lua,31440542,Rafflesia Seduction,written,mdpro3_scripts_named/Rafflesia_Seduction.lua,cards.cdb
 c31443476.lua,31443476,Quick Launch,written,mdpro3_scripts_named/Quick_Launch.lua,cards.cdb
@@ -4407,6 +4457,7 @@ c31834488.lua,31834488,Book of Lunar Eclipse,written,mdpro3_scripts_named/Book_o
 c31849106.lua,31849106,Different Dimension Ground,written,mdpro3_scripts_named/Different_Dimension_Ground.lua,cards.cdb
 c31855260.lua,31855260,Myutant Cry,written,mdpro3_scripts_named/Myutant_Cry.lua,cards.cdb
 c31863912.lua,31863912,Dice-nied,written,mdpro3_scripts_named/Dice-nied.lua,cards.cdb
+c31878592.lua,31878592,Cubic Dimension,written,mdpro3_scripts_named/Cubic_Dimension.lua,cards.cdb
 c31887806.lua,31887806,Tobari the Sky Ninja,written,mdpro3_scripts_named/Tobari_the_Sky_Ninja.lua,cards.cdb
 c31887905.lua,31887905,Familiar-Possessed - Aussa,written,mdpro3_scripts_named/Familiar-Possessed_-_Aussa.lua,cards.cdb
 c31890399.lua,31890399,Fiend's Mirror,written,mdpro3_scripts_named/Fiend's_Mirror.lua,cards.cdb
@@ -5339,6 +5390,7 @@ c38436986.lua,38436986,Tearlaments Metanoise,written,mdpro3_scripts_named/Tearla
 c38450736.lua,38450736,Inzektor Earwig,written,mdpro3_scripts_named/Inzektor_Earwig.lua,cards.cdb
 c38459905.lua,38459905,F.A. Test Run,written,mdpro3_scripts_named/F.A._Test_Run.lua,cards.cdb
 c38468214.lua,38468214,Alien Hypno,written,mdpro3_scripts_named/Alien_Hypno.lua,cards.cdb
+c38478224.lua,38478224,Reinzwurm Gigalovendra,written,mdpro3_scripts_named/Reinzwurm_Gigalovendra.lua,cards.cdb
 c38479725.lua,38479725,The Trojan Horse,written,mdpro3_scripts_named/The_Trojan_Horse.lua,cards.cdb
 c38480590.lua,38480590,Lady Panther,written,mdpro3_scripts_named/Lady_Panther.lua,cards.cdb
 c38491199.lua,38491199,Junkuriboh,written,mdpro3_scripts_named/Junkuriboh.lua,cards.cdb
@@ -5362,6 +5414,7 @@ c38562933.lua,38562933,Blackwing - Jin the Rain Shadow,written,mdpro3_scripts_na
 c38568567.lua,38568567,Wonder Clover,written,mdpro3_scripts_named/Wonder_Clover.lua,cards.cdb
 c38572779.lua,38572779,Miscellaneousaurus,written,mdpro3_scripts_named/Miscellaneousaurus.lua,cards.cdb
 c38576155.lua,38576155,Goddess Skuld's Oracle,written,mdpro3_scripts_named/Goddess_Skuld's_Oracle.lua,cards.cdb
+c38578076.lua,38578076,Perfect Eclosion - Perfectly Ultimate Great Moth,written,mdpro3_scripts_named/Perfect_Eclosion_-_Perfectly_Ultimate_Great_Moth.lua,cards.cdb
 c38589847.lua,38589847,Advance Force,written,mdpro3_scripts_named/Advance_Force.lua,cards.cdb
 c38590361.lua,38590361,Spiral Fusion,written,mdpro3_scripts_named/Spiral_Fusion.lua,cards.cdb
 c38601126.lua,38601126,Robot Buster Destruction Sword,written,mdpro3_scripts_named/Robot_Buster_Destruction_Sword.lua,cards.cdb
@@ -5493,6 +5546,7 @@ c39564736.lua,39564736,Fullmetalfoes Fusion,written,mdpro3_scripts_named/Fullmet
 c39568067.lua,39568067,Fateful Adventure,written,mdpro3_scripts_named/Fateful_Adventure.lua,cards.cdb
 c39576656.lua,39576656,Kewl Tune Crackle,written,mdpro3_scripts_named/Kewl_Tune_Crackle.lua,cards.cdb
 c39581190.lua,39581190,Subterror Nemesis Archer,written,mdpro3_scripts_named/Subterror_Nemesis_Archer.lua,cards.cdb
+c39590415.lua,39590415,Reinzwurm Amurusa,written,mdpro3_scripts_named/Reinzwurm_Amurusa.lua,cards.cdb
 c39613288.lua,39613288,Dark Supremacy,written,mdpro3_scripts_named/Dark_Supremacy.lua,cards.cdb
 c39618799.lua,39618799,Cyber Angel Dakini,written,mdpro3_scripts_named/Cyber_Angel_Dakini.lua,cards.cdb
 c39622156.lua,39622156,Number 26: Spaceway Octobypass,written,mdpro3_scripts_named/Number_26_Spaceway_Octobypass.lua,cards.cdb
@@ -5878,6 +5932,7 @@ c42338879.lua,42338879,Cockadoodledoo,written,mdpro3_scripts_named/Cockadoodledo
 c42352091.lua,42352091,Numeron Wall,written,mdpro3_scripts_named/Numeron_Wall.lua,cards.cdb
 c42364257.lua,42364257,Anti Raigeki,written,mdpro3_scripts_named/Anti_Raigeki.lua,cards.cdb
 c42364374.lua,42364374,Arsenal Bug,written,mdpro3_scripts_named/Arsenal_Bug.lua,cards.cdb
+c42373771.lua,42373771,Sinful Spoils of the Winter Raven's Forest,written,mdpro3_scripts_named/Sinful_Spoils_of_the_Winter_Raven's_Forest.lua,cards.cdb
 c42377643.lua,42377643,Gunkan Suship Uni,written,mdpro3_scripts_named/Gunkan_Suship_Uni.lua,cards.cdb
 c42378577.lua,42378577,Pendulum Switch,written,mdpro3_scripts_named/Pendulum_Switch.lua,cards.cdb
 c42382265.lua,42382265,D/D Scale Surveyor,written,mdpro3_scripts_named/DD_Scale_Surveyor.lua,cards.cdb
@@ -5891,6 +5946,7 @@ c42425831.lua,42425831,Sealing Ceremony of Raiton,written,mdpro3_scripts_named/S
 c42427230.lua,42427230,Division,written,mdpro3_scripts_named/Division.lua,cards.cdb
 c42429678.lua,42429678,Bururu @Ignister,written,mdpro3_scripts_named/Bururu_@Ignister.lua,cards.cdb
 c42431833.lua,42431833,Spright Gamma Burst,written,mdpro3_scripts_named/Spright_Gamma_Burst.lua,cards.cdb
+c42443968.lua,42443968,Eyelluring Mirror Wall,written,mdpro3_scripts_named/Eyelluring_Mirror_Wall.lua,cards.cdb
 c42444868.lua,42444868,Rebirth of Parshath,written,mdpro3_scripts_named/Rebirth_of_Parshath.lua,cards.cdb
 c42461852.lua,42461852,Cynet Storm,written,mdpro3_scripts_named/Cynet_Storm.lua,cards.cdb
 c42463414.lua,42463414,Spined Gillman,written,mdpro3_scripts_named/Spined_Gillman.lua,cards.cdb
@@ -5920,6 +5976,7 @@ c42600274.lua,42600274,Cyber Tutubon,written,mdpro3_scripts_named/Cyber_Tutubon.
 c42620460.lua,42620460,Time Thief Power Reserve,written,mdpro3_scripts_named/Time_Thief_Power_Reserve.lua,cards.cdb
 c42632209.lua,42632209,Geomathmech Final Sigma,written,mdpro3_scripts_named/Geomathmech_Final_Sigma.lua,cards.cdb
 c42647539.lua,42647539,Ryu-Kishin Clown,written,mdpro3_scripts_named/Ryu-Kishin_Clown.lua,cards.cdb
+c42651293.lua,42651293,Primrose the Rikka Fairy Duo,written,mdpro3_scripts_named/Primrose_the_Rikka_Fairy_Duo.lua,cards.cdb
 c42664989.lua,42664989,Card of Sanctity,written,mdpro3_scripts_named/Card_of_Sanctity.lua,cards.cdb
 c42671151.lua,42671151,The Golden Apples,written,mdpro3_scripts_named/The_Golden_Apples.lua,cards.cdb
 c42679662.lua,42679662,Evilswarm Azzathoth,written,mdpro3_scripts_named/Evilswarm_Azzathoth.lua,cards.cdb
@@ -5996,6 +6053,7 @@ c43241495.lua,43241495,Performapal Trampolynx,written,mdpro3_scripts_named/Perfo
 c43250041.lua,43250041,Draining Shield,written,mdpro3_scripts_named/Draining_Shield.lua,cards.cdb
 c43256007.lua,43256007,Zuijin of the Ice Barrier,written,mdpro3_scripts_named/Zuijin_of_the_Ice_Barrier.lua,cards.cdb
 c43262273.lua,43262273,Appointer of the Red Lotus,written,mdpro3_scripts_named/Appointer_of_the_Red_Lotus.lua,cards.cdb
+c43266500.lua,43266500,Sun God Domination,written,mdpro3_scripts_named/Sun_God_Domination.lua,cards.cdb
 c43266605.lua,43266605,PSY-Frame Multi-Threader,written,mdpro3_scripts_named/PSY-Frame_Multi-Threader.lua,cards.cdb
 c43268675.lua,43268675,Opera the Melodious Diva,written,mdpro3_scripts_named/Opera_the_Melodious_Diva.lua,cards.cdb
 c43270827.lua,43270827,Therion Cross,written,mdpro3_scripts_named/Therion_Cross.lua,cards.cdb
@@ -6013,6 +6071,7 @@ c43363035.lua,43363035,Wandering Titan of Tartarus,written,mdpro3_scripts_named/
 c43366227.lua,43366227,Seven Swords Warrior,written,mdpro3_scripts_named/Seven_Swords_Warrior.lua,cards.cdb
 c43378048.lua,43378048,Armityle the Chaos Phantasm,written,mdpro3_scripts_named/Armityle_the_Chaos_Phantasm.lua,cards.cdb
 c43378076.lua,43378076,Rasetsu,written,mdpro3_scripts_named/Rasetsu.lua,cards.cdb
+c43382198.lua,43382198,Card Crawl,written,mdpro3_scripts_named/Card_Crawl.lua,cards.cdb
 c43383478.lua,43383478,Rank-Up-Magic Raptor's Force,written,mdpro3_scripts_named/Rank-Up-Magic_Raptor's_Force.lua,cards.cdb
 c43385557.lua,43385557,Magical Android,written,mdpro3_scripts_named/Magical_Android.lua,cards.cdb
 c43387895.lua,43387895,Supreme King Dragon Starving Venom,written,mdpro3_scripts_named/Supreme_King_Dragon_Starving_Venom.lua,cards.cdb
@@ -6048,6 +6107,7 @@ c43580269.lua,43580269,Emes the Infinity,written,mdpro3_scripts_named/Emes_the_I
 c43582229.lua,43582229,Freezing Chains of the Ice Barrier,written,mdpro3_scripts_named/Freezing_Chains_of_the_Ice_Barrier.lua,cards.cdb
 c43583400.lua,43583400,Antialian,written,mdpro3_scripts_named/Antialian.lua,cards.cdb
 c43586926.lua,43586926,Twin-Headed Behemoth,written,mdpro3_scripts_named/Twin-Headed_Behemoth.lua,cards.cdb
+c43596329.lua,43596329,Purifire of the Winter Raven's Forest,written,mdpro3_scripts_named/Purifire_of_the_Winter_Raven's_Forest.lua,cards.cdb
 c43598843.lua,43598843,Gimmick Puppet Terror Baby,written,mdpro3_scripts_named/Gimmick_Puppet_Terror_Baby.lua,cards.cdb
 c43618262.lua,43618262,Hatsugai,written,mdpro3_scripts_named/Hatsugai.lua,cards.cdb
 c43632709.lua,43632709,"Cerynemesia, Mystical Beast of the Forest",written,"mdpro3_scripts_named/Cerynemesia,_Mystical_Beast_of_the_Forest.lua",cards.cdb
@@ -6173,6 +6233,7 @@ c44478599.lua,44478599,Sunavalon Melias,written,mdpro3_scripts_named/Sunavalon_M
 c44481227.lua,44481227,Performapal Camelump,written,mdpro3_scripts_named/Performapal_Camelump.lua,cards.cdb
 c44482554.lua,44482554,Dracotail Pan,written,mdpro3_scripts_named/Dracotail_Pan.lua,cards.cdb
 c44487250.lua,44487250,Xyz Block,written,mdpro3_scripts_named/Xyz_Block.lua,cards.cdb
+c44504746.lua,44504746,Bunnillin Extract,written,mdpro3_scripts_named/Bunnillin_Extract.lua,cards.cdb
 c44505297.lua,44505297,Inzektor Exa-Beetle,written,mdpro3_scripts_named/Inzektor_Exa-Beetle.lua,cards.cdb
 c44508094.lua,44508094,Stardust Dragon,written,mdpro3_scripts_named/Stardust_Dragon.lua,cards.cdb
 c44509529.lua,44509529,Prank-Kids Weather Washer,written,mdpro3_scripts_named/Prank-Kids_Weather_Washer.lua,cards.cdb
@@ -6184,6 +6245,7 @@ c44584775.lua,44584775,Damage = Reptile,written,mdpro3_scripts_named/Damage_=_Re
 c44586426.lua,44586426,Batteryman Solar,written,mdpro3_scripts_named/Batteryman_Solar.lua,cards.cdb
 c44595286.lua,44595286,Light of Judgment,written,mdpro3_scripts_named/Light_of_Judgment.lua,cards.cdb
 c44612603.lua,44612603,Survival's End,written,mdpro3_scripts_named/Survival's_End.lua,cards.cdb
+c44618916.lua,44618916,Amazoness Fighter - Instant Kill Dance,written,mdpro3_scripts_named/Amazoness_Fighter_-_Instant_Kill_Dance.lua,cards.cdb
 c44632120.lua,44632120,Kuribah,written,mdpro3_scripts_named/Kuribah.lua,cards.cdb
 c44635489.lua,44635489,Constellar Siat,written,mdpro3_scripts_named/Constellar_Siat.lua,cards.cdb
 c44640691.lua,44640691,Rogue of Endymion,written,mdpro3_scripts_named/Rogue_of_Endymion.lua,cards.cdb
@@ -6287,6 +6349,7 @@ c45215453.lua,45215453,Vylon Delta,written,mdpro3_scripts_named/Vylon_Delta.lua,
 c45221020.lua,45221020,Treasure Panda,written,mdpro3_scripts_named/Treasure_Panda.lua,cards.cdb
 c45222299.lua,45222299,Evigishki Gustkraken,written,mdpro3_scripts_named/Evigishki_Gustkraken.lua,cards.cdb
 c45223540.lua,45223540,Sorcerer of the Swamp,written,mdpro3_scripts_named/Sorcerer_of_the_Swamp.lua,cards.cdb
+c45227328.lua,45227328,Salamangreat Gearblade,written,mdpro3_scripts_named/Salamangreat_Gearblade.lua,cards.cdb
 c45231177.lua,45231177,Flame Swordsman,written,mdpro3_scripts_named/Flame_Swordsman.lua,cards.cdb
 c45236142.lua,45236142,Advanced Crystal Beast Cobalt Eagle,written,mdpro3_scripts_named/Advanced_Crystal_Beast_Cobalt_Eagle.lua,cards.cdb
 c45247637.lua,45247637,Mark of the Rose,written,mdpro3_scripts_named/Mark_of_the_Rose.lua,cards.cdb
@@ -6308,6 +6371,7 @@ c45409943.lua,45409943,Luce the Dusk's Dark,written,mdpro3_scripts_named/Luce_th
 c45410988.lua,45410988,Red-Eyes Transmigration,written,mdpro3_scripts_named/Red-Eyes_Transmigration.lua,cards.cdb
 c45420955.lua,45420955,"Groza, Tyrant of Thunder",written,"mdpro3_scripts_named/Groza,_Tyrant_of_Thunder.lua",cards.cdb
 c45425051.lua,45425051,Fairy King Truesdale,written,mdpro3_scripts_named/Fairy_King_Truesdale.lua,cards.cdb
+c45430558.lua,45430558,"Gil Garth, Exterminator of the Sun God",written,"mdpro3_scripts_named/Gil_Garth,_Exterminator_of_the_Sun_God.lua",cards.cdb
 c45439263.lua,45439263,Laval Coatl,written,mdpro3_scripts_named/Laval_Coatl.lua,cards.cdb
 c45445571.lua,45445571,The Duke of Demise,written,mdpro3_scripts_named/The_Duke_of_Demise.lua,cards.cdb
 c45450218.lua,45450218,Ally of Justice Omni-Weapon,written,mdpro3_scripts_named/Ally_of_Justice_Omni-Weapon.lua,cards.cdb
@@ -6696,6 +6760,7 @@ c48285768.lua,48285768,Springans Merrymaker,written,mdpro3_scripts_named/Springa
 c48308134.lua,48308134,Phantasm Spiral Crash,written,mdpro3_scripts_named/Phantasm_Spiral_Crash.lua,cards.cdb
 c48310593.lua,48310593,Finite Cards,written,mdpro3_scripts_named/Finite_Cards.lua,cards.cdb
 c48333324.lua,48333324,Rank-Up-Magic Numeron Force,written,mdpro3_scripts_named/Rank-Up-Magic_Numeron_Force.lua,cards.cdb
+c48340269.lua,48340269,Angelechy Verdict,written,mdpro3_scripts_named/Angelechy_Verdict.lua,cards.cdb
 c48343627.lua,48343627,Grave Squirmer,written,mdpro3_scripts_named/Grave_Squirmer.lua,cards.cdb
 c48348921.lua,48348921,Number C62: Neo Galaxy-Eyes Prime Photon Dragon,written,mdpro3_scripts_named/Number_C62_Neo_Galaxy-Eyes_Prime_Photon_Dragon.lua,cards.cdb
 c48355999.lua,48355999,Rokket Synchron,written,mdpro3_scripts_named/Rokket_Synchron.lua,cards.cdb
@@ -6798,6 +6863,7 @@ c49094491.lua,49094491,Salamangreat Fennec,written,mdpro3_scripts_named/Salamang
 c49105782.lua,49105782,"Hraesvelgr, the Desperate Doom Eagle",written,"mdpro3_scripts_named/Hraesvelgr,_the_Desperate_Doom_Eagle.lua",cards.cdb
 c49109013.lua,49109013,Doomstar Ulka,written,mdpro3_scripts_named/Doomstar_Ulka.lua,cards.cdb
 c49121795.lua,49121795,Heavy Armored Train Ironwolf,written,mdpro3_scripts_named/Heavy_Armored_Train_Ironwolf.lua,cards.cdb
+c49122098.lua,49122098,"Spell Card ""Enemy Controller""",written,mdpro3_scripts_named/Spell_Card_Enemy_Controller.lua,cards.cdb
 c49131917.lua,49131917,Shinonome the Vaylantz Priestess,written,mdpro3_scripts_named/Shinonome_the_Vaylantz_Priestess.lua,cards.cdb
 c49139666.lua,49139666,E Stranger Big Bang,written,mdpro3_scripts_named/E_Stranger_Big_Bang.lua,cards.cdb
 c49140998.lua,49140998,A Feather of the Phoenix,written,mdpro3_scripts_named/A_Feather_of_the_Phoenix.lua,cards.cdb
@@ -6908,6 +6974,7 @@ c50042011.lua,50042011,Mementotlan Shleepy,written,mdpro3_scripts_named/Mementot
 c50045299.lua,50045299,Dragon Capture Jar,written,mdpro3_scripts_named/Dragon_Capture_Jar.lua,cards.cdb
 c50056656.lua,50056656,Red Zone,written,mdpro3_scripts_named/Red_Zone.lua,cards.cdb
 c50065971.lua,50065971,Superheavy Samurai Stealth Ninja,written,mdpro3_scripts_named/Superheavy_Samurai_Stealth_Ninja.lua,cards.cdb
+c50071178.lua,50071178,King of Yamimado,written,mdpro3_scripts_named/King_of_Yamimado.lua,cards.cdb
 c50073633.lua,50073633,Celtic Mystic,written,mdpro3_scripts_named/Celtic_Mystic.lua,cards.cdb
 c50074392.lua,50074392,Sirenorca,written,mdpro3_scripts_named/Sirenorca.lua,cards.cdb
 c50074522.lua,50074522,Magnetic Mosquito,written,mdpro3_scripts_named/Magnetic_Mosquito.lua,cards.cdb
@@ -6942,6 +7009,7 @@ c50277973.lua,50277973,Swamp Mirrorer,written,mdpro3_scripts_named/Swamp_Mirrore
 c50278554.lua,50278554,Scrap Twin Dragon,written,mdpro3_scripts_named/Scrap_Twin_Dragon.lua,cards.cdb
 c50281477.lua,50281477,Tainted of the Tistina,written,mdpro3_scripts_named/Tainted_of_the_Tistina.lua,cards.cdb
 c50282757.lua,50282757,Evil HERO Infernal Sniper,written,mdpro3_scripts_named/Evil_HERO_Infernal_Sniper.lua,cards.cdb
+c50284408.lua,50284408,Angelechy Castellan,written,mdpro3_scripts_named/Angelechy_Castellan.lua,cards.cdb
 c50287060.lua,50287060,Archfiend of Gilfer,written,mdpro3_scripts_named/Archfiend_of_Gilfer.lua,cards.cdb
 c50292967.lua,50292967,Past Image,written,mdpro3_scripts_named/Past_Image.lua,cards.cdb
 c50304345.lua,50304345,Evil HERO Infernal Prodigy,written,mdpro3_scripts_named/Evil_HERO_Infernal_Prodigy.lua,cards.cdb
@@ -7021,6 +7089,7 @@ c50823978.lua,50823978,Piranha Army,written,mdpro3_scripts_named/Piranha_Army.lu
 c50834074.lua,50834074,Kaitoptera,written,mdpro3_scripts_named/Kaitoptera.lua,cards.cdb
 c50838440.lua,50838440,Three in One,written,mdpro3_scripts_named/Three_in_One.lua,cards.cdb
 c50847759.lua,50847759,Last Hope of Nephthys,written,mdpro3_scripts_named/Last_Hope_of_Nephthys.lua,cards.cdb
+c50849686.lua,50849686,Flashforce Sword,written,mdpro3_scripts_named/Flashforce_Sword.lua,cards.cdb
 c50855622.lua,50855622,Ultra Beetrooper Absolute Hercules,written,mdpro3_scripts_named/Ultra_Beetrooper_Absolute_Hercules.lua,cards.cdb
 c50863093.lua,50863093,Machina Irradiator,written,mdpro3_scripts_named/Machina_Irradiator.lua,cards.cdb
 c50866755.lua,50866755,Fenghuang,written,mdpro3_scripts_named/Fenghuang.lua,cards.cdb
@@ -7059,6 +7128,7 @@ c51124303.lua,51124303,Nekroz Kaleidoscope,written,mdpro3_scripts_named/Nekroz_K
 c51126152.lua,51126152,Night Express Knight,written,mdpro3_scripts_named/Night_Express_Knight.lua,cards.cdb
 c51132012.lua,51132012,Grand Knight of the Red Lotus,written,mdpro3_scripts_named/Grand_Knight_of_the_Red_Lotus.lua,cards.cdb
 c51192573.lua,51192573,Cosmic Horror Gangi'el,written,mdpro3_scripts_named/Cosmic_Horror_Gangi'el.lua,cards.cdb
+c51193716.lua,51193716,Super Critical,written,mdpro3_scripts_named/Super_Critical.lua,cards.cdb
 c51194046.lua,51194046,Qliphort Monolith,written,mdpro3_scripts_named/Qliphort_Monolith.lua,cards.cdb
 c51196174.lua,51196174,The Calculator,written,mdpro3_scripts_named/The_Calculator.lua,cards.cdb
 c51196805.lua,51196805,Ghostrick Skeleton,written,mdpro3_scripts_named/Ghostrick_Skeleton.lua,cards.cdb
@@ -7076,6 +7146,7 @@ c51275027.lua,51275027,The Unhappy Maiden,written,mdpro3_scripts_named/The_Unhap
 c51282878.lua,51282878,Fishborg Planter,written,mdpro3_scripts_named/Fishborg_Planter.lua,cards.cdb
 c51296484.lua,51296484,"Saffira, Dragon Queen of the Voiceless Voice",written,"mdpro3_scripts_named/Saffira,_Dragon_Queen_of_the_Voiceless_Voice.lua",cards.cdb
 c51303014.lua,51303014,Wattsychic Fighting Porter,written,mdpro3_scripts_named/Wattsychic_Fighting_Porter.lua,cards.cdb
+c51307986.lua,51307986,Skyborne Blue Cularsaw,written,mdpro3_scripts_named/Skyborne_Blue_Cularsaw.lua,cards.cdb
 c51316684.lua,51316684,Infernoid Seitsemas,written,mdpro3_scripts_named/Infernoid_Seitsemas.lua,cards.cdb
 c51324455.lua,51324455,Underworld Egg Clutch,written,mdpro3_scripts_named/Underworld_Egg_Clutch.lua,cards.cdb
 c51335426.lua,51335426,Link Bound,written,mdpro3_scripts_named/Link_Bound.lua,cards.cdb
@@ -7191,6 +7262,7 @@ c52101615.lua,52101615,The Dark - Hex-Sealed Fusion,written,mdpro3_scripts_named
 c52105192.lua,52105192,Hidden Armory,written,mdpro3_scripts_named/Hidden_Armory.lua,cards.cdb
 c52112003.lua,52112003,Card Advance,written,mdpro3_scripts_named/Card_Advance.lua,cards.cdb
 c52119435.lua,52119435,Geonator Transverser,written,mdpro3_scripts_named/Geonator_Transverser.lua,cards.cdb
+c52123534.lua,52123534,"Kumenyo, the Nine-Hued Deer",written,"mdpro3_scripts_named/Kumenyo,_the_Nine-Hued_Deer.lua",cards.cdb
 c52126602.lua,52126602,Gen the Diamond Tiger,written,mdpro3_scripts_named/Gen_the_Diamond_Tiger.lua,cards.cdb
 c52128900.lua,52128900,Synchro Gift,written,mdpro3_scripts_named/Synchro_Gift.lua,cards.cdb
 c52140003.lua,52140003,Explosive Urchin,written,mdpro3_scripts_named/Explosive_Urchin.lua,cards.cdb
@@ -7204,6 +7276,7 @@ c52198054.lua,52198054,Blaze Accelerator Reload,written,mdpro3_scripts_named/Bla
 c52222372.lua,52222372,Genex Turbine,written,mdpro3_scripts_named/Genex_Turbine.lua,cards.cdb
 c52228131.lua,52228131,Parry,written,mdpro3_scripts_named/Parry.lua,cards.cdb
 c52240819.lua,52240819,Abyss Actor - Evil Heel,written,mdpro3_scripts_named/Abyss_Actor_-_Evil_Heel.lua,cards.cdb
+c52245126.lua,52245126,"Audhumla, Progenitor of the Frozen Expanse",written,"mdpro3_scripts_named/Audhumla,_Progenitor_of_the_Frozen_Expanse.lua",cards.cdb
 c52248570.lua,52248570,Imprisoned Queen Archfiend,written,mdpro3_scripts_named/Imprisoned_Queen_Archfiend.lua,cards.cdb
 c52253888.lua,52253888,Light Law Medium,written,mdpro3_scripts_named/Light_Law_Medium.lua,cards.cdb
 c52254878.lua,52254878,Dimensional Allotrope Varis,written,mdpro3_scripts_named/Dimensional_Allotrope_Varis.lua,cards.cdb
@@ -7279,6 +7352,7 @@ c52768390.lua,52768390,Lord of Darkness,written,mdpro3_scripts_named/Lord_of_Dar
 c52782439.lua,52782439,Exceptional Schedule,written,mdpro3_scripts_named/Exceptional_Schedule.lua,cards.cdb
 c52786469.lua,52786469,Laval Warrior,written,mdpro3_scripts_named/Laval_Warrior.lua,cards.cdb
 c52792430.lua,52792430,Predaplant Spinodionaea,written,mdpro3_scripts_named/Predaplant_Spinodionaea.lua,cards.cdb
+c52806255.lua,52806255,"Zaltys, Knight of the Winter Raven",written,"mdpro3_scripts_named/Zaltys,_Knight_of_the_Winter_Raven.lua",cards.cdb
 c52807032.lua,52807032,Dinomorphia Sonic,written,mdpro3_scripts_named/Dinomorphia_Sonic.lua,cards.cdb
 c52817046.lua,52817046,Mind Wipe,written,mdpro3_scripts_named/Mind_Wipe.lua,cards.cdb
 c52823314.lua,52823314,Tour Bus From the Underworld,written,mdpro3_scripts_named/Tour_Bus_From_the_Underworld.lua,cards.cdb
@@ -7298,6 +7372,7 @@ c52900000.lua,52900000,Shinobaron Peacock,written,mdpro3_scripts_named/Shinobaro
 c52900379.lua,52900379,Blackwing - Brisote the Tailwind,written,mdpro3_scripts_named/Blackwing_-_Brisote_the_Tailwind.lua,cards.cdb
 c52904476.lua,52904476,Matriarch of Nephthys,written,mdpro3_scripts_named/Matriarch_of_Nephthys.lua,cards.cdb
 c52913738.lua,52913738,Ritual of Destruction,written,mdpro3_scripts_named/Ritual_of_Destruction.lua,cards.cdb
+c52915304.lua,52915304,Zombyra,written,mdpro3_scripts_named/Zombyra.lua,cards.cdb
 c52918032.lua,52918032,Mementotlan Ghattic,written,mdpro3_scripts_named/Mementotlan_Ghattic.lua,cards.cdb
 c52927340.lua,52927340,Altergeist Kunquery,written,mdpro3_scripts_named/Altergeist_Kunquery.lua,cards.cdb
 c52945066.lua,52945066,Marincess Wave,written,mdpro3_scripts_named/Marincess_Wave.lua,cards.cdb
@@ -7310,6 +7385,7 @@ c52977572.lua,52977572,Dragunity Pilum,written,mdpro3_scripts_named/Dragunity_Pi
 c53008933.lua,53008933,Archfiend's Advent,written,mdpro3_scripts_named/Archfiend's_Advent.lua,cards.cdb
 c53025096.lua,53025096,Odd-Eyes Dragon,written,mdpro3_scripts_named/Odd-Eyes_Dragon.lua,cards.cdb
 c53027855.lua,53027855,Windrose the Elemental Lord,written,mdpro3_scripts_named/Windrose_the_Elemental_Lord.lua,cards.cdb
+c53038955.lua,53038955,Dark Paladin - Wave-Motion,written,mdpro3_scripts_named/Dark_Paladin_-_Wave-Motion.lua,cards.cdb
 c53039326.lua,53039326,Iron Core Specimen Lab,written,mdpro3_scripts_named/Iron_Core_Specimen_Lab.lua,cards.cdb
 c53046408.lua,53046408,Emergency Provisions,written,mdpro3_scripts_named/Emergency_Provisions.lua,cards.cdb
 c53054164.lua,53054164,Joyous Melffys,written,mdpro3_scripts_named/Joyous_Melffys.lua,cards.cdb
@@ -7464,6 +7540,7 @@ c54048462.lua,54048462,Fabled Valkyrus,written,mdpro3_scripts_named/Fabled_Valky
 c54059040.lua,54059040,Eisbahn,written,mdpro3_scripts_named/Eisbahn.lua,cards.cdb
 c54077752.lua,54077752,Stare of the Snake Hair,written,mdpro3_scripts_named/Stare_of_the_Snake_Hair.lua,cards.cdb
 c54082269.lua,54082269,Blackwing Full Armor Master,written,mdpro3_scripts_named/Blackwing_Full_Armor_Master.lua,cards.cdb
+c54083371.lua,54083371,Ghostrick Master Alucard,written,mdpro3_scripts_named/Ghostrick_Master_Alucard.lua,cards.cdb
 c54088068.lua,54088068,Gouki Headbatt,written,mdpro3_scripts_named/Gouki_Headbatt.lua,cards.cdb
 c54092240.lua,54092240,Celestial Apparatus Tesea,written,mdpro3_scripts_named/Celestial_Apparatus_Tesea.lua,cards.cdb
 c54094821.lua,54094821,Ritual Buster,written,mdpro3_scripts_named/Ritual_Buster.lua,cards.cdb
@@ -7490,6 +7567,7 @@ c54248491.lua,54248491,Relinquished Spider,written,mdpro3_scripts_named/Relinqui
 c54250060.lua,54250060,Empowerment,written,mdpro3_scripts_named/Empowerment.lua,cards.cdb
 c54257392.lua,54257392,Live☆Twin Ki-sikil Frost,written,mdpro3_scripts_named/Live☆Twin_Ki-sikil_Frost.lua,cards.cdb
 c54261514.lua,54261514,Final Bringer of the End Times,written,mdpro3_scripts_named/Final_Bringer_of_the_End_Times.lua,cards.cdb
+c54261783.lua,54261783,Ghostrick Freeze,written,mdpro3_scripts_named/Ghostrick_Freeze.lua,cards.cdb
 c54265980.lua,54265980,DoomZ VII Seven - Elara,written,mdpro3_scripts_named/DoomZ_VII_Seven_-_Elara.lua,cards.cdb
 c54266211.lua,54266211,Evolsaur Vulcano,written,mdpro3_scripts_named/Evolsaur_Vulcano.lua,cards.cdb
 c54283059.lua,54283059,Parallel World Fusion,written,mdpro3_scripts_named/Parallel_World_Fusion.lua,cards.cdb
@@ -7792,6 +7870,7 @@ c56339050.lua,56339050,Roar of the Earthbound Immortal,written,mdpro3_scripts_na
 c56343672.lua,56343672,Rescue Ferret,written,mdpro3_scripts_named/Rescue_Ferret.lua,cards.cdb
 c56346071.lua,56346071,Totem Five,written,mdpro3_scripts_named/Totem_Five.lua,cards.cdb
 c56347375.lua,56347375,"Ignis Phoenix, the Dracoslayer",written,"mdpro3_scripts_named/Ignis_Phoenix,_the_Dracoslayer.lua",cards.cdb
+c56349876.lua,56349876,Power Patron Portal Plugging -Sword of Mutual Destruction-,written,mdpro3_scripts_named/Power_Patron_Portal_Plugging_-Sword_of_Mutual_Destruction-.lua,cards.cdb
 c56350972.lua,56350972,"Saffira, Queen of Dragons",written,"mdpro3_scripts_named/Saffira,_Queen_of_Dragons.lua",cards.cdb
 c56364287.lua,56364287,Cyber Dragon Herz,written,mdpro3_scripts_named/Cyber_Dragon_Herz.lua,cards.cdb
 c56387350.lua,56387350,Vampire Baby,written,mdpro3_scripts_named/Vampire_Baby.lua,cards.cdb
@@ -7923,6 +8002,7 @@ c57272170.lua,57272170,Evigishki Soul Ogre,written,mdpro3_scripts_named/Evigishk
 c57274196.lua,57274196,Enlightenment,written,mdpro3_scripts_named/Enlightenment.lua,cards.cdb
 c57281778.lua,57281778,Ryu Kokki,written,mdpro3_scripts_named/Ryu_Kokki.lua,cards.cdb
 c57282724.lua,57282724,World Gears of Theurlogical Demiurgy,written,mdpro3_scripts_named/World_Gears_of_Theurlogical_Demiurgy.lua,cards.cdb
+c57283005.lua,57283005,Harpie & Amazoness Rakshasa Formation,written,mdpro3_scripts_named/Harpie_&_Amazoness_Rakshasa_Formation.lua,cards.cdb
 c57285770.lua,57285770,Therion Charge,written,mdpro3_scripts_named/Therion_Charge.lua,cards.cdb
 c57288064.lua,57288064,Shiranui Samuraisaga,written,mdpro3_scripts_named/Shiranui_Samuraisaga.lua,cards.cdb
 c57288708.lua,57288708,"World Legacy - ""World Chalice""",written,mdpro3_scripts_named/World_Legacy_-_World_Chalice.lua,cards.cdb
@@ -7960,6 +8040,7 @@ c57541158.lua,57541158,Marincess Sleepy Maiden,written,mdpro3_scripts_named/Mari
 c57543573.lua,57543573,Worm Illidan,written,mdpro3_scripts_named/Worm_Illidan.lua,cards.cdb
 c57549932.lua,57549932,Dawnbreak Gardna,written,mdpro3_scripts_named/Dawnbreak_Gardna.lua,cards.cdb
 c57554544.lua,57554544,Fire King Island,written,mdpro3_scripts_named/Fire_King_Island.lua,cards.cdb
+c57561463.lua,57561463,Reinzwurm Butterfly,written,mdpro3_scripts_named/Reinzwurm_Butterfly.lua,cards.cdb
 c57566760.lua,57566760,Uzuhime the Manifested Mikanko,written,mdpro3_scripts_named/Uzuhime_the_Manifested_Mikanko.lua,cards.cdb
 c57568840.lua,57568840,Delta Flyer,written,mdpro3_scripts_named/Delta_Flyer.lua,cards.cdb
 c57579381.lua,57579381,Darklord Marie,written,mdpro3_scripts_named/Darklord_Marie.lua,cards.cdb
@@ -8008,6 +8089,7 @@ c57916305.lua,57916305,Witchcrafter Creation,written,mdpro3_scripts_named/Witchc
 c57940938.lua,57940938,Firewall Phantom,written,mdpro3_scripts_named/Firewall_Phantom.lua,cards.cdb
 c57946551.lua,57946551,Rock Scales,written,mdpro3_scripts_named/Rock_Scales.lua,cards.cdb
 c57953380.lua,57953380,Card of Safe Return,written,mdpro3_scripts_named/Card_of_Safe_Return.lua,cards.cdb
+c57961015.lua,57961015,Number 96: Dark Manipulator,written,mdpro3_scripts_named/Number_96_Dark_Manipulator.lua,cards.cdb
 c57962537.lua,57962537,Wind-Up Rat,written,mdpro3_scripts_named/Wind-Up_Rat.lua,cards.cdb
 c57964143.lua,57964143,Arbitration of White,written,mdpro3_scripts_named/Arbitration_of_White.lua,cards.cdb
 c57970721.lua,57970721,Drytron Asterism,written,mdpro3_scripts_named/Drytron_Asterism.lua,cards.cdb
@@ -8077,6 +8159,7 @@ c58374719.lua,58374719,World Legacy Struggle,written,mdpro3_scripts_named/World_
 c58383100.lua,58383100,Cipher Mirror Knight,written,mdpro3_scripts_named/Cipher_Mirror_Knight.lua,cards.cdb
 c58392024.lua,58392024,Mispolymerization,written,mdpro3_scripts_named/Mispolymerization.lua,cards.cdb
 c58406094.lua,58406094,Starry Knight Sky,written,mdpro3_scripts_named/Starry_Knight_Sky.lua,cards.cdb
+c58406693.lua,58406693,The Immortal Sun God,written,mdpro3_scripts_named/The_Immortal_Sun_God.lua,cards.cdb
 c58415502.lua,58415502,Royal Straight,written,mdpro3_scripts_named/Royal_Straight.lua,cards.cdb
 c58419204.lua,58419204,Survival Instinct,written,mdpro3_scripts_named/Survival_Instinct.lua,cards.cdb
 c58421530.lua,58421530,Tactical Exchanger,written,mdpro3_scripts_named/Tactical_Exchanger.lua,cards.cdb
@@ -8115,6 +8198,7 @@ c58655504.lua,58655504,Gnomaterial,written,mdpro3_scripts_named/Gnomaterial.lua,
 c58657303.lua,58657303,Gravekeeper's Spiritualist,written,mdpro3_scripts_named/Gravekeeper's_Spiritualist.lua,cards.cdb
 c58672736.lua,58672736,Dinowrestler Giga Spinosavate,written,mdpro3_scripts_named/Dinowrestler_Giga_Spinosavate.lua,cards.cdb
 c58680635.lua,58680635,Electrode Beast Anion,written,mdpro3_scripts_named/Electrode_Beast_Anion.lua,cards.cdb
+c58683667.lua,58683667,Lethargisaurus,written,mdpro3_scripts_named/Lethargisaurus.lua,cards.cdb
 c58685438.lua,58685438,Bicorn Re'em,written,mdpro3_scripts_named/Bicorn_Re'em.lua,cards.cdb
 c58695102.lua,58695102,Re-Cover,written,mdpro3_scripts_named/Re-Cover.lua,cards.cdb
 c58699500.lua,58699500,"Cherubini, Ebon Angel of the Burning Abyss",written,"mdpro3_scripts_named/Cherubini,_Ebon_Angel_of_the_Burning_Abyss.lua",cards.cdb
@@ -8170,6 +8254,7 @@ c59048135.lua,59048135,Augmented Heraldry,written,mdpro3_scripts_named/Augmented
 c59054773.lua,59054773,Ignister A.I.Land,written,mdpro3_scripts_named/Ignister_A.I.Land.lua,cards.cdb
 c59057152.lua,59057152,Noble Knight Medraut,written,mdpro3_scripts_named/Noble_Knight_Medraut.lua,cards.cdb
 c59057953.lua,59057953,Abyss Actors Back Stage,written,mdpro3_scripts_named/Abyss_Actors_Back_Stage.lua,cards.cdb
+c59062857.lua,59062857,Angelechy Brilliant Move,written,mdpro3_scripts_named/Angelechy_Brilliant_Move.lua,cards.cdb
 c59069885.lua,59069885,Embrace of the Tistina,written,mdpro3_scripts_named/Embrace_of_the_Tistina.lua,cards.cdb
 c59070329.lua,59070329,Utopian Aura,written,mdpro3_scripts_named/Utopian_Aura.lua,cards.cdb
 c59071624.lua,59071624,Traptrix Allomerus,written,mdpro3_scripts_named/Traptrix_Allomerus.lua,cards.cdb
@@ -8178,6 +8263,7 @@ c59106048.lua,59106048,Witchcrafter Seed,written,mdpro3_scripts_named/Witchcraft
 c59120809.lua,59120809,Scareclaw Tri-Heart,written,mdpro3_scripts_named/Scareclaw_Tri-Heart.lua,cards.cdb
 c59123194.lua,59123194,Enlightenment Paladin,written,mdpro3_scripts_named/Enlightenment_Paladin.lua,cards.cdb
 c59123937.lua,59123937,D/D Vice Typhon,written,mdpro3_scripts_named/DD_Vice_Typhon.lua,cards.cdb
+c59128241.lua,59128241,"King of Beasts, Risen from the Valley of Flames",written,"mdpro3_scripts_named/King_of_Beasts,_Risen_from_the_Valley_of_Flames.lua",cards.cdb
 c59131526.lua,59131526,Aqua Chorus Round,written,mdpro3_scripts_named/Aqua_Chorus_Round.lua,cards.cdb
 c59138498.lua,59138498,Martyr of the Sacred Beasts,written,mdpro3_scripts_named/Martyr_of_the_Sacred_Beasts.lua,cards.cdb
 c59156966.lua,59156966,Golden Gearbox,written,mdpro3_scripts_named/Golden_Gearbox.lua,cards.cdb
@@ -8340,6 +8426,7 @@ c60306277.lua,60306277,Synchro Zone,written,mdpro3_scripts_named/Synchro_Zone.lu
 c60312997.lua,60312997,Reanimation Wave,written,mdpro3_scripts_named/Reanimation_Wave.lua,cards.cdb
 c60316373.lua,60316373,Heraldic Beast Aberconway,written,mdpro3_scripts_named/Heraldic_Beast_Aberconway.lua,cards.cdb
 c60329973.lua,60329973,Chaos Phantasm,written,mdpro3_scripts_named/Chaos_Phantasm.lua,cards.cdb
+c60344723.lua,60344723,Ars Magna Artmage,written,mdpro3_scripts_named/Ars_Magna_Artmage.lua,cards.cdb
 c60349525.lua,60349525,Cracking Dragon,written,mdpro3_scripts_named/Cracking_Dragon.lua,cards.cdb
 c60362066.lua,60362066,Tearlaments Heartbeat,written,mdpro3_scripts_named/Tearlaments_Heartbeat.lua,cards.cdb
 c60365591.lua,60365591,Shinato's Ark,written,mdpro3_scripts_named/Shinato's_Ark.lua,cards.cdb
@@ -8724,6 +8811,7 @@ c63223467.lua,63223467,Rai-Mei,written,mdpro3_scripts_named/Rai-Mei.lua,cards.cd
 c63224564.lua,63224564,Cyber Shield,written,mdpro3_scripts_named/Cyber_Shield.lua,cards.cdb
 c63227401.lua,63227401,Skill Prisoner,written,mdpro3_scripts_named/Skill_Prisoner.lua,cards.cdb
 c63233638.lua,63233638,Megalith Phaleg,written,mdpro3_scripts_named/Megalith_Phaleg.lua,cards.cdb
+c63250533.lua,63250533,Relinquished the Wicked Eye of Illusion,written,mdpro3_scripts_named/Relinquished_the_Wicked_Eye_of_Illusion.lua,cards.cdb
 c63251695.lua,63251695,Dinomist Rex,written,mdpro3_scripts_named/Dinomist_Rex.lua,cards.cdb
 c63253763.lua,63253763,Alien Overlord,written,mdpro3_scripts_named/Alien_Overlord.lua,cards.cdb
 c63257623.lua,63257623,Sylvan Peaskeeper,written,mdpro3_scripts_named/Sylvan_Peaskeeper.lua,cards.cdb
@@ -8804,6 +8892,7 @@ c63883999.lua,63883999,Archfiend Palabyrinth,written,mdpro3_scripts_named/Archfi
 c63899196.lua,63899196,The Monarchs Masterplan,written,mdpro3_scripts_named/The_Monarchs_Masterplan.lua,cards.cdb
 c63899465.lua,63899465,Rescue-ACE HQ,written,mdpro3_scripts_named/Rescue-ACE_HQ.lua,cards.cdb
 c63926180.lua,63926180,Sacred Spirit Sword Aiwass,written,mdpro3_scripts_named/Sacred_Spirit_Sword_Aiwass.lua,cards.cdb
+c63928793.lua,63928793,"Diabellze, Heiress of the Winter Raven's Forest",written,"mdpro3_scripts_named/Diabellze,_Heiress_of_the_Winter_Raven's_Forest.lua",cards.cdb
 c63941169.lua,63941169,Abyss-steam,written,mdpro3_scripts_named/Abyss-steam.lua,cards.cdb
 c63941210.lua,63941210,"Jizukiru, the Star Destroying Kaiju",written,"mdpro3_scripts_named/Jizukiru,_the_Star_Destroying_Kaiju.lua",cards.cdb
 c63942761.lua,63942761,Gishki Noellia,written,mdpro3_scripts_named/Gishki_Noellia.lua,cards.cdb
@@ -8913,6 +9002,7 @@ c64726269.lua,64726269,Star Seraph Scale,written,mdpro3_scripts_named/Star_Serap
 c64730881.lua,64730881,Time Thief Adjuster,written,mdpro3_scripts_named/Time_Thief_Adjuster.lua,cards.cdb
 c64734090.lua,64734090,Gem-Turtle,written,mdpro3_scripts_named/Gem-Turtle.lua,cards.cdb
 c64734921.lua,64734921,The Agent of Creation - Venus,written,mdpro3_scripts_named/The_Agent_of_Creation_-_Venus.lua,cards.cdb
+c64740385.lua,64740385,"Lava Golem, Steelcage of the Sun God",written,"mdpro3_scripts_named/Lava_Golem,_Steelcage_of_the_Sun_God.lua",cards.cdb
 c64749612.lua,64749612,Yellow Ninja,written,mdpro3_scripts_named/Yellow_Ninja.lua,cards.cdb
 c64751286.lua,64751286,Penumbral Soldier Lady,written,mdpro3_scripts_named/Penumbral_Soldier_Lady.lua,cards.cdb
 c64752646.lua,64752646,Fire Princess,written,mdpro3_scripts_named/Fire_Princess.lua,cards.cdb
@@ -8941,6 +9031,7 @@ c64952266.lua,64952266,Against the Wind,written,mdpro3_scripts_named/Against_the
 c64961254.lua,64961254,Goddess Verdande's Guidance,written,mdpro3_scripts_named/Goddess_Verdande's_Guidance.lua,cards.cdb
 c64964750.lua,64964750,Sales Ban,written,mdpro3_scripts_named/Sales_Ban.lua,cards.cdb
 c64966519.lua,64966519,Dispatchparazzi,written,mdpro3_scripts_named/Dispatchparazzi.lua,cards.cdb
+c64972181.lua,64972181,Harpie Lady - Elegant Egotist,written,mdpro3_scripts_named/Harpie_Lady_-_Elegant_Egotist.lua,cards.cdb
 c64973287.lua,64973287,Dinomist Pteran,written,mdpro3_scripts_named/Dinomist_Pteran.lua,cards.cdb
 c64973456.lua,64973456,Viper's Rebirth,written,mdpro3_scripts_named/Viper's_Rebirth.lua,cards.cdb
 c64977888.lua,64977888,Apprentice Piper,written,mdpro3_scripts_named/Apprentice_Piper.lua,cards.cdb
@@ -8959,6 +9050,7 @@ c65079854.lua,65079854,Thorn of Malice,written,mdpro3_scripts_named/Thorn_of_Mal
 c65100616.lua,65100616,Link Infra-Flier,written,mdpro3_scripts_named/Link_Infra-Flier.lua,cards.cdb
 c65107325.lua,65107325,Sour Scheduling - Red Vinegar Vamoose,written,mdpro3_scripts_named/Sour_Scheduling_-_Red_Vinegar_Vamoose.lua,cards.cdb
 c65114115.lua,65114115,Seven Stars Slash - Army Annihilator Hagun,written,mdpro3_scripts_named/Seven_Stars_Slash_-_Army_Annihilator_Hagun.lua,cards.cdb
+c65116919.lua,65116919,Ghostrick Spunkie,written,mdpro3_scripts_named/Ghostrick_Spunkie.lua,cards.cdb
 c65118318.lua,65118318,Foolish Graverobber,written,mdpro3_scripts_named/Foolish_Graverobber.lua,cards.cdb
 c65124425.lua,65124425,Vessel for the Dragon Cycle,written,mdpro3_scripts_named/Vessel_for_the_Dragon_Cycle.lua,cards.cdb
 c65149697.lua,65149697,R-Genex Crusher,written,mdpro3_scripts_named/R-Genex_Crusher.lua,cards.cdb
@@ -8980,6 +9072,7 @@ c65247798.lua,65247798,Yosenju Kama 1,written,mdpro3_scripts_named/Yosenju_Kama_
 c65260293.lua,65260293,Element Magician,written,mdpro3_scripts_named/Element_Magician.lua,cards.cdb
 c65261141.lua,65261141,Nightmare Pain,written,mdpro3_scripts_named/Nightmare_Pain.lua,cards.cdb
 c65268179.lua,65268179,Awakening of the Possessed - Nefariouser Archfiend,written,mdpro3_scripts_named/Awakening_of_the_Possessed_-_Nefariouser_Archfiend.lua,cards.cdb
+c65276253.lua,65276253,B.L.A.C.K. Parfait,written,mdpro3_scripts_named/B.L.A.C.K._Parfait.lua,cards.cdb
 c65277087.lua,65277087,Gusto Gulldo,written,mdpro3_scripts_named/Gusto_Gulldo.lua,cards.cdb
 c65282484.lua,65282484,Dark Voltanis,written,mdpro3_scripts_named/Dark_Voltanis.lua,cards.cdb
 c65285459.lua,65285459,Sunavalon Dryanome,written,mdpro3_scripts_named/Sunavalon_Dryanome.lua,cards.cdb
@@ -9025,6 +9118,7 @@ c65496951.lua,65496951,Vaalmonica Disarmonia,written,mdpro3_scripts_named/Vaalmo
 c65500515.lua,65500515,Squirt Squid,written,mdpro3_scripts_named/Squirt_Squid.lua,cards.cdb
 c65503206.lua,65503206,Scrap Soldier,written,mdpro3_scripts_named/Scrap_Soldier.lua,cards.cdb
 c65504487.lua,65504487,Toy Soldier,written,mdpro3_scripts_named/Toy_Soldier.lua,cards.cdb
+c65506471.lua,65506471,Pritima the Infinity Cubic Vessel,written,mdpro3_scripts_named/Pritima_the_Infinity_Cubic_Vessel.lua,cards.cdb
 c65514302.lua,65514302,Magnet Bonding,written,mdpro3_scripts_named/Magnet_Bonding.lua,cards.cdb
 c65515667.lua,65515667,Motor Kaiser,written,mdpro3_scripts_named/Motor_Kaiser.lua,cards.cdb
 c65518099.lua,65518099,Qliphort Scout,written,mdpro3_scripts_named/Qliphort_Scout.lua,cards.cdb
@@ -9066,6 +9160,7 @@ c65848113.lua,65848113,DoomZ XIII Over - Graflareio,written,mdpro3_scripts_named
 c65848811.lua,65848811,Heroic Challenger - Assault Halberd,written,mdpro3_scripts_named/Heroic_Challenger_-_Assault_Halberd.lua,cards.cdb
 c65853758.lua,65853758,Yummy★Redemption,written,mdpro3_scripts_named/Yummy★Redemption.lua,cards.cdb
 c65861210.lua,65861210,Fallen Paradise of the Sacred Beasts,written,mdpro3_scripts_named/Fallen_Paradise_of_the_Sacred_Beasts.lua,cards.cdb
+c65866932.lua,65866932,Reinzwurm Giriakarma,written,mdpro3_scripts_named/Reinzwurm_Giriakarma.lua,cards.cdb
 c65872270.lua,65872270,Igknight Burst,written,mdpro3_scripts_named/Igknight_Burst.lua,cards.cdb
 c65877963.lua,65877963,Impcantation Chalislime,written,mdpro3_scripts_named/Impcantation_Chalislime.lua,cards.cdb
 c65878864.lua,65878864,Nobleman-Eater Bug,written,mdpro3_scripts_named/Nobleman-Eater_Bug.lua,cards.cdb
@@ -9129,6 +9224,7 @@ c66322203.lua,66322203,F.A. Downforce,written,mdpro3_scripts_named/F.A._Downforc
 c66328392.lua,66328392,Deception of the Sinful Spoils,written,mdpro3_scripts_named/Deception_of_the_Sinful_Spoils.lua,cards.cdb
 c66331855.lua,66331855,Morphtronic Datatron,written,mdpro3_scripts_named/Morphtronic_Datatron.lua,cards.cdb
 c66337215.lua,66337215,Herald of Creation,written,mdpro3_scripts_named/Herald_of_Creation.lua,cards.cdb
+c66338401.lua,66338401,Marincess Truth Heart,written,mdpro3_scripts_named/Marincess_Truth_Heart.lua,cards.cdb
 c66362965.lua,66362965,The Fiend Megacyber,written,mdpro3_scripts_named/The_Fiend_Megacyber.lua,cards.cdb
 c66367984.lua,66367984,Protection of the Elements,written,mdpro3_scripts_named/Protection_of_the_Elements.lua,cards.cdb
 c66378485.lua,66378485,Neo Flamvell Origin,written,mdpro3_scripts_named/Neo_Flamvell_Origin.lua,cards.cdb
@@ -9164,6 +9260,7 @@ c66547759.lua,66547759,"Number 23: Lancelot, Dark Knight of the Underworld",writ
 c66569334.lua,66569334,Nightmell the Dark Bonder,written,mdpro3_scripts_named/Nightmell_the_Dark_Bonder.lua,cards.cdb
 c66570171.lua,66570171,Necroworld Banshee,written,mdpro3_scripts_named/Necroworld_Banshee.lua,cards.cdb
 c66574418.lua,66574418,The Black Stone of Legend,written,mdpro3_scripts_named/The_Black_Stone_of_Legend.lua,cards.cdb
+c66589510.lua,66589510,Reinzwurm Luvian,written,mdpro3_scripts_named/Reinzwurm_Luvian.lua,cards.cdb
 c66594927.lua,66594927,Meklord Deflection,written,mdpro3_scripts_named/Meklord_Deflection.lua,cards.cdb
 c66604523.lua,66604523,Xyz Reversal,written,mdpro3_scripts_named/Xyz_Reversal.lua,cards.cdb
 c66607691.lua,66607691,Photon Generator Unit,written,mdpro3_scripts_named/Photon_Generator_Unit.lua,cards.cdb
@@ -9176,6 +9273,7 @@ c66675911.lua,66675911,Nehshaddoll Genius,written,mdpro3_scripts_named/Nehshaddo
 c66690411.lua,66690411,Mind on Air,written,mdpro3_scripts_named/Mind_on_Air.lua,cards.cdb
 c66698383.lua,66698383,Vermillion Dragon Mech,written,mdpro3_scripts_named/Vermillion_Dragon_Mech.lua,cards.cdb
 c66699781.lua,66699781,Chaos Mirage Dragon,written,mdpro3_scripts_named/Chaos_Mirage_Dragon.lua,cards.cdb
+c66701162.lua,66701162,Nightmare Twinkle,written,mdpro3_scripts_named/Nightmare_Twinkle.lua,cards.cdb
 c66707058.lua,66707058,Goblin Black Ops,written,mdpro3_scripts_named/Goblin_Black_Ops.lua,cards.cdb
 c66712593.lua,66712593,Element Soldier,written,mdpro3_scripts_named/Element_Soldier.lua,cards.cdb
 c66712905.lua,66712905,Runick Dispelling,written,mdpro3_scripts_named/Runick_Dispelling.lua,cards.cdb
@@ -9231,6 +9329,7 @@ c67038874.lua,67038874,Scrap Mind Reader,written,mdpro3_scripts_named/Scrap_Mind
 c67045174.lua,67045174,Gemini Trap Hole,written,mdpro3_scripts_named/Gemini_Trap_Hole.lua,cards.cdb
 c67045745.lua,67045745,F.A. Sonic Meister,written,mdpro3_scripts_named/F.A._Sonic_Meister.lua,cards.cdb
 c67048711.lua,67048711,7,written,mdpro3_scripts_named/7.lua,cards.cdb
+c67050049.lua,67050049,Marincess Ulpis,written,mdpro3_scripts_named/Marincess_Ulpis.lua,cards.cdb
 c67050396.lua,67050396,Kozmo Goodwitch,written,mdpro3_scripts_named/Kozmo_Goodwitch.lua,cards.cdb
 c67073561.lua,67073561,Baba Barber,written,mdpro3_scripts_named/Baba_Barber.lua,cards.cdb
 c67095270.lua,67095270,Dimension Wall,written,mdpro3_scripts_named/Dimension_Wall.lua,cards.cdb
@@ -9395,6 +9494,7 @@ c68231287.lua,68231287,Jupiter the Power Patron of Destruction,written,mdpro3_sc
 c68246154.lua,68246154,Magical Musketeer Doc,written,mdpro3_scripts_named/Magical_Musketeer_Doc.lua,cards.cdb
 c68250822.lua,68250822,Spright Double Cross,written,mdpro3_scripts_named/Spright_Double_Cross.lua,cards.cdb
 c68258355.lua,68258355,ZS - Armed Sage,written,mdpro3_scripts_named/ZS_-_Armed_Sage.lua,cards.cdb
+c68272637.lua,68272637,Cubic Bodhi,written,mdpro3_scripts_named/Cubic_Bodhi.lua,cards.cdb
 c68280530.lua,68280530,Royal Knight,written,mdpro3_scripts_named/Royal_Knight.lua,cards.cdb
 c68295149.lua,68295149,Linkmail Archfiend,written,mdpro3_scripts_named/Linkmail_Archfiend.lua,cards.cdb
 c68299524.lua,68299524,Pandemic Dragon,written,mdpro3_scripts_named/Pandemic_Dragon.lua,cards.cdb
@@ -9704,6 +9804,7 @@ c70576413.lua,70576413,D/D/D First King Clovis,written,mdpro3_scripts_named/DDD_
 c70583986.lua,70583986,"Dewloren, Tiger King of the Ice Barrier",written,"mdpro3_scripts_named/Dewloren,_Tiger_King_of_the_Ice_Barrier.lua",cards.cdb
 c70595331.lua,70595331,Il Blud,written,mdpro3_scripts_named/Il_Blud.lua,cards.cdb
 c70597485.lua,70597485,Materiactor Gigaboros,written,mdpro3_scripts_named/Materiactor_Gigaboros.lua,cards.cdb
+c70612015.lua,70612015,Amazoness Spellcaster - Forbidden Spell Dance,written,mdpro3_scripts_named/Amazoness_Spellcaster_-_Forbidden_Spell_Dance.lua,cards.cdb
 c70624184.lua,70624184,Constellar Rasalhague,written,mdpro3_scripts_named/Constellar_Rasalhague.lua,cards.cdb
 c70628672.lua,70628672,Emergeroid Call,written,mdpro3_scripts_named/Emergeroid_Call.lua,cards.cdb
 c70630741.lua,70630741,Rescue Warrior,written,mdpro3_scripts_named/Rescue_Warrior.lua,cards.cdb
@@ -9722,6 +9823,7 @@ c70711847.lua,70711847,Danger! Nessie!,written,mdpro3_scripts_named/Danger!_Ness
 c70717628.lua,70717628,Clear Phantom,written,mdpro3_scripts_named/Clear_Phantom.lua,cards.cdb
 c70744296.lua,70744296,Ipiria,written,mdpro3_scripts_named/Ipiria.lua,cards.cdb
 c70771599.lua,70771599,Supreme King Dragon Clear Wing,written,mdpro3_scripts_named/Supreme_King_Dragon_Clear_Wing.lua,cards.cdb
+c70777807.lua,70777807,Castle of Vampire,written,mdpro3_scripts_named/Castle_of_Vampire.lua,cards.cdb
 c70780151.lua,70780151,Thought Ruler Archfiend,written,mdpro3_scripts_named/Thought_Ruler_Archfiend.lua,cards.cdb
 c70786111.lua,70786111,Stonehenge,written,mdpro3_scripts_named/Stonehenge.lua,cards.cdb
 c70791313.lua,70791313,Royal Magical Library,written,mdpro3_scripts_named/Royal_Magical_Library.lua,cards.cdb
@@ -9844,6 +9946,7 @@ c71587526.lua,71587526,Karma Cut,written,mdpro3_scripts_named/Karma_Cut.lua,card
 c71593652.lua,71593652,Mutiny in the Sky,written,mdpro3_scripts_named/Mutiny_in_the_Sky.lua,cards.cdb
 c71594310.lua,71594310,Gem-Knight Pearl,written,mdpro3_scripts_named/Gem-Knight_Pearl.lua,cards.cdb
 c71595845.lua,71595845,Doll Happiness,written,mdpro3_scripts_named/Doll_Happiness.lua,cards.cdb
+c71599345.lua,71599345,Power of the Duelist,written,mdpro3_scripts_named/Power_of_the_Duelist.lua,cards.cdb
 c71607202.lua,71607202,Muckraker From the Underworld,written,mdpro3_scripts_named/Muckraker_From_the_Underworld.lua,cards.cdb
 c71612253.lua,71612253,D/D/D Marksman King Tell,written,mdpro3_scripts_named/DDD_Marksman_King_Tell.lua,cards.cdb
 c71614230.lua,71614230,Kai-Den Kendo Spirit,written,mdpro3_scripts_named/Kai-Den_Kendo_Spirit.lua,cards.cdb
@@ -10665,6 +10768,7 @@ c77778835.lua,77778835,Hysteric Party,written,mdpro3_scripts_named/Hysteric_Part
 c77783947.lua,77783947,Yang Zing Unleashed,written,mdpro3_scripts_named/Yang_Zing_Unleashed.lua,cards.cdb
 c77797992.lua,77797992,"Alpacaribou, Mystical Beast of the Forest",written,"mdpro3_scripts_named/Alpacaribou,_Mystical_Beast_of_the_Forest.lua",cards.cdb
 c77799846.lua,77799846,Googly-Eyes Drum Dragon,written,mdpro3_scripts_named/Googly-Eyes_Drum_Dragon.lua,cards.cdb
+c77823650.lua,77823650,Rampant Wings of Atlantis,written,mdpro3_scripts_named/Rampant_Wings_of_Atlantis.lua,cards.cdb
 c77826734.lua,77826734,Pendulum Reborn,written,mdpro3_scripts_named/Pendulum_Reborn.lua,cards.cdb
 c77832858.lua,77832858,Thestalos the Shadowfire Monarch,written,mdpro3_scripts_named/Thestalos_the_Shadowfire_Monarch.lua,cards.cdb
 c77840540.lua,77840540,Cocoon of Ultra Evolution,written,mdpro3_scripts_named/Cocoon_of_Ultra_Evolution.lua,cards.cdb
@@ -10737,6 +10841,7 @@ c78394032.lua,78394032,Motor Shell,written,mdpro3_scripts_named/Motor_Shell.lua,
 c78397661.lua,78397661,Ecclesia and the Dark Dragon,written,mdpro3_scripts_named/Ecclesia_and_the_Dark_Dragon.lua,cards.cdb
 c78420796.lua,78420796,Dinomorphia Frenzy,written,mdpro3_scripts_named/Dinomorphia_Frenzy.lua,cards.cdb
 c78422252.lua,78422252,XX-Saber Fulhelmknight,written,mdpro3_scripts_named/XX-Saber_Fulhelmknight.lua,cards.cdb
+c78432667.lua,78432667,Reinzwurm Encounter,written,mdpro3_scripts_named/Reinzwurm_Encounter.lua,cards.cdb
 c78437364.lua,78437364,Gouki The Great Ogre,written,mdpro3_scripts_named/Gouki_The_Great_Ogre.lua,cards.cdb
 c78447174.lua,78447174,Appliancer Socketroll,written,mdpro3_scripts_named/Appliancer_Socketroll.lua,cards.cdb
 c78449284.lua,78449284,The Phantom Knights of Malevolent Scythe,written,mdpro3_scripts_named/The_Phantom_Knights_of_Malevolent_Scythe.lua,cards.cdb
@@ -10763,6 +10868,7 @@ c78625592.lua,78625592,Spiritual Swords of Revealing Light,written,mdpro3_script
 c78636495.lua,78636495,Slate Warrior,written,mdpro3_scripts_named/Slate_Warrior.lua,cards.cdb
 c78637313.lua,78637313,Call of Darkness,written,mdpro3_scripts_named/Call_of_Darkness.lua,cards.cdb
 c78642798.lua,78642798,Golden-Eyes Idol,written,mdpro3_scripts_named/Golden-Eyes_Idol.lua,cards.cdb
+c78646298.lua,78646298,Rikka Black Princess,written,mdpro3_scripts_named/Rikka_Black_Princess.lua,cards.cdb
 c78651105.lua,78651105,Beast King Barbaros,written,mdpro3_scripts_named/Beast_King_Barbaros.lua,cards.cdb
 c78658564.lua,78658564,Goblin Attack Force,written,mdpro3_scripts_named/Goblin_Attack_Force.lua,cards.cdb
 c78661338.lua,78661338,Fantastical Dragon Phantazmay,written,mdpro3_scripts_named/Fantastical_Dragon_Phantazmay.lua,cards.cdb
@@ -10774,6 +10880,7 @@ c78697395.lua,78697395,The Third Sarcophagus,written,mdpro3_scripts_named/The_Th
 c78700060.lua,78700060,Doomcaliber Knight,written,mdpro3_scripts_named/Doomcaliber_Knight.lua,cards.cdb
 c78706415.lua,78706415,Fiber Jar,written,mdpro3_scripts_named/Fiber_Jar.lua,cards.cdb
 c78710386.lua,78710386,R.B. Funk Dock,written,mdpro3_scripts_named/R.B._Funk_Dock.lua,cards.cdb
+c78716089.lua,78716089,Theorealize Ephemeral Lull,written,mdpro3_scripts_named/Theorealize_Ephemeral_Lull.lua,cards.cdb
 c78734254.lua,78734254,Neo-Spacian Marine Dolphin,written,mdpro3_scripts_named/Neo-Spacian_Marine_Dolphin.lua,cards.cdb
 c78744660.lua,78744660,Archfiend Matriarch,written,mdpro3_scripts_named/Archfiend_Matriarch.lua,cards.cdb
 c78748366.lua,78748366,Void Vanishment,written,mdpro3_scripts_named/Void_Vanishment.lua,cards.cdb
@@ -10883,6 +10990,7 @@ c79625003.lua,79625003,Number S37: Spider Shark,written,mdpro3_scripts_named/Num
 c79627627.lua,79627627,Conbirdable,written,mdpro3_scripts_named/Conbirdable.lua,cards.cdb
 c79636594.lua,79636594,Block Spider,written,mdpro3_scripts_named/Block_Spider.lua,cards.cdb
 c79649195.lua,79649195,Armor Break,written,mdpro3_scripts_named/Armor_Break.lua,cards.cdb
+c79654215.lua,79654215,"Egyptian God Slime, Protector of the Sun God",written,"mdpro3_scripts_named/Egyptian_God_Slime,_Protector_of_the_Sun_God.lua",cards.cdb
 c79656239.lua,79656239,Aromaseraphy Sweet Marjoram,written,mdpro3_scripts_named/Aromaseraphy_Sweet_Marjoram.lua,cards.cdb
 c79663524.lua,79663524,Oily Cicada,written,mdpro3_scripts_named/Oily_Cicada.lua,cards.cdb
 c79698395.lua,79698395,Realm of Danger!,written,mdpro3_scripts_named/Realm_of_Danger!.lua,cards.cdb
@@ -10896,6 +11004,7 @@ c79757784.lua,79757784,Tamtam the Melodious Diva,written,mdpro3_scripts_named/Ta
 c79759367.lua,79759367,Madolche Nights,written,mdpro3_scripts_named/Madolche_Nights.lua,cards.cdb
 c79759861.lua,79759861,Tribute to The Doomed,written,mdpro3_scripts_named/Tribute_to_The_Doomed.lua,cards.cdb
 c79766336.lua,79766336,Trap of Darkness,written,mdpro3_scripts_named/Trap_of_Darkness.lua,cards.cdb
+c79768885.lua,79768885,Salamangreat Markhor,written,mdpro3_scripts_named/Salamangreat_Markhor.lua,cards.cdb
 c79775821.lua,79775821,Therion Stand Up!,written,mdpro3_scripts_named/Therion_Stand_Up!.lua,cards.cdb
 c79777187.lua,79777187,Bubble Barrier,written,mdpro3_scripts_named/Bubble_Barrier.lua,cards.cdb
 c79783880.lua,79783880,Shiranui Spectralsword Shade,written,mdpro3_scripts_named/Shiranui_Spectralsword_Shade.lua,cards.cdb
@@ -10934,6 +11043,7 @@ c79967395.lua,79967395,Performapal Whip Snake,written,mdpro3_scripts_named/Perfo
 c79968632.lua,79968632,Secret Skills of the Six Samurai,written,mdpro3_scripts_named/Secret_Skills_of_the_Six_Samurai.lua,cards.cdb
 c79972330.lua,79972330,Swallowtail Butterspy,written,mdpro3_scripts_named/Swallowtail_Butterspy.lua,cards.cdb
 c79979666.lua,79979666,Elemental HERO Bubbleman,written,mdpro3_scripts_named/Elemental_HERO_Bubbleman.lua,cards.cdb
+c79980427.lua,79980427,"Mart, Knight of the Winter Raven",written,"mdpro3_scripts_named/Mart,_Knight_of_the_Winter_Raven.lua",cards.cdb
 c79985120.lua,79985120,Raidraptor - Revolution Falcon - Air Raid,written,mdpro3_scripts_named/Raidraptor_-_Revolution_Falcon_-_Air_Raid.lua,cards.cdb
 c79997591.lua,79997591,Doble Passe,written,mdpro3_scripts_named/Doble_Passe.lua,cards.cdb
 c80015408.lua,80015408,Enneacraft Reverth,written,mdpro3_scripts_named/Enneacraft_Reverth.lua,cards.cdb
@@ -11163,6 +11273,7 @@ c81571633.lua,81571633,D/D Proud Ogre,written,mdpro3_scripts_named/DD_Proud_Ogre
 c81587028.lua,81587028,Box of Friends,written,mdpro3_scripts_named/Box_of_Friends.lua,cards.cdb
 c81599449.lua,81599449,Chemicritter Carbo Crab,written,mdpro3_scripts_named/Chemicritter_Carbo_Crab.lua,cards.cdb
 c81601517.lua,81601517,Gemini Counter,written,mdpro3_scripts_named/Gemini_Counter.lua,cards.cdb
+c81611932.lua,81611932,Rikka Moonlit Waters,written,mdpro3_scripts_named/Rikka_Moonlit_Waters.lua,cards.cdb
 c81612598.lua,81612598,Metalfoes Adamante,written,mdpro3_scripts_named/Metalfoes_Adamante.lua,cards.cdb
 c81613061.lua,81613061,War Rock Medium,written,mdpro3_scripts_named/War_Rock_Medium.lua,cards.cdb
 c81615450.lua,81615450,Reptilianne Ramifications,written,mdpro3_scripts_named/Reptilianne_Ramifications.lua,cards.cdb
@@ -11195,6 +11306,7 @@ c81810441.lua,81810441,Stellarknight Alpha,written,mdpro3_scripts_named/Stellark
 c81816475.lua,81816475,Overlay Eater,written,mdpro3_scripts_named/Overlay_Eater.lua,cards.cdb
 c81820689.lua,81820689,The Inexperienced Spy,written,mdpro3_scripts_named/The_Inexperienced_Spy.lua,cards.cdb
 c81825063.lua,81825063,General Wayne of the Ice Barrier,written,mdpro3_scripts_named/General_Wayne_of_the_Ice_Barrier.lua,cards.cdb
+c81839663.lua,81839663,"Viser Des Shock, Tormentor of the Sun God",written,"mdpro3_scripts_named/Viser_Des_Shock,_Tormentor_of_the_Sun_God.lua",cards.cdb
 c81843628.lua,81843628,Needle Worm,written,mdpro3_scripts_named/Needle_Worm.lua,cards.cdb
 c81846453.lua,81846453,Martial Metal Marcher,written,mdpro3_scripts_named/Martial_Metal_Marcher.lua,cards.cdb
 c81846636.lua,81846636,Gem-Knight Lazuli,written,mdpro3_scripts_named/Gem-Knight_Lazuli.lua,cards.cdb
@@ -11343,6 +11455,7 @@ c82791472.lua,82791472,Ancient Warriors - Rebellious Lu Feng,written,mdpro3_scri
 c82821760.lua,82821760,B.E.S. Big Core MK-3,written,mdpro3_scripts_named/B.E.S._Big_Core_MK-3.lua,cards.cdb
 c82828051.lua,82828051,Earthquake,written,mdpro3_scripts_named/Earthquake.lua,cards.cdb
 c82832464.lua,82832464,Awakening of Nephthys,written,mdpro3_scripts_named/Awakening_of_Nephthys.lua,cards.cdb
+c82833574.lua,82833574,Ars Magna Academic Arcane Apparition Acropolis,written,mdpro3_scripts_named/Ars_Magna_Academic_Arcane_Apparition_Acropolis.lua,cards.cdb
 c82841979.lua,82841979,Yamato-no-Kami,written,mdpro3_scripts_named/Yamato-no-Kami.lua,cards.cdb
 c82878489.lua,82878489,Shine Palace,written,mdpro3_scripts_named/Shine_Palace.lua,cards.cdb
 c82886276.lua,82886276,Cynet Circuit,written,mdpro3_scripts_named/Cynet_Circuit.lua,cards.cdb
@@ -11352,6 +11465,7 @@ c82913020.lua,82913020,Constellar Caduceus,written,mdpro3_scripts_named/Constell
 c82933935.lua,82933935,Mimighoul Flower,written,mdpro3_scripts_named/Mimighoul_Flower.lua,cards.cdb
 c82944432.lua,82944432,Blade Armor Ninja,written,mdpro3_scripts_named/Blade_Armor_Ninja.lua,cards.cdb
 c82946847.lua,82946847,Petiteranodon,written,mdpro3_scripts_named/Petiteranodon.lua,cards.cdb
+c82951145.lua,82951145,"Helpoemer, Chanter of the Sun God",written,"mdpro3_scripts_named/Helpoemer,_Chanter_of_the_Sun_God.lua",cards.cdb
 c82956214.lua,82956214,Dogmatika Punishment,written,mdpro3_scripts_named/Dogmatika_Punishment.lua,cards.cdb
 c82956492.lua,82956492,D/D/D Oracle King d'Arc,written,mdpro3_scripts_named/DDD_Oracle_King_d'Arc.lua,cards.cdb
 c82962242.lua,82962242,Vampire Vamp,written,mdpro3_scripts_named/Vampire_Vamp.lua,cards.cdb
@@ -11443,6 +11557,7 @@ c83550869.lua,83550869,"Ryko, Twilightsworn Fighter",written,"mdpro3_scripts_nam
 c83554231.lua,83554231,Salamangreat Recureance,written,mdpro3_scripts_named/Salamangreat_Recureance.lua,cards.cdb
 c83555666.lua,83555666,Ring of Destruction,written,mdpro3_scripts_named/Ring_of_Destruction.lua,cards.cdb
 c83558891.lua,83558891,Scareclaw Arrival,written,mdpro3_scripts_named/Scareclaw_Arrival.lua,cards.cdb
+c83566162.lua,83566162,Reinzwurm Practice,written,mdpro3_scripts_named/Reinzwurm_Practice.lua,cards.cdb
 c83566725.lua,83566725,The Phantom Knights of Doomed Soleret,written,mdpro3_scripts_named/The_Phantom_Knights_of_Doomed_Soleret.lua,cards.cdb
 c83575471.lua,83575471,Advanced Crystal Beast Ruby Carbuncle,written,mdpro3_scripts_named/Advanced_Crystal_Beast_Ruby_Carbuncle.lua,cards.cdb
 c83584898.lua,83584898,Darkworld Shackles,written,mdpro3_scripts_named/Darkworld_Shackles.lua,cards.cdb
@@ -11606,6 +11721,7 @@ c84764038.lua,84764038,"Scarm, Malebranche of the Burning Abyss",written,"mdpro3
 c84766279.lua,84766279,Daigusto Gulldos,written,mdpro3_scripts_named/Daigusto_Gulldos.lua,cards.cdb
 c84769941.lua,84769941,Super Anti-Kaiju War Machine Mecha-Dogoran,written,mdpro3_scripts_named/Super_Anti-Kaiju_War_Machine_Mecha-Dogoran.lua,cards.cdb
 c84778110.lua,84778110,Flint Cragger,written,mdpro3_scripts_named/Flint_Cragger.lua,cards.cdb
+c84788710.lua,84788710,Reinzwurm Conquest,written,mdpro3_scripts_named/Reinzwurm_Conquest.lua,cards.cdb
 c84792926.lua,84792926,Therion Discolosseum,written,mdpro3_scripts_named/Therion_Discolosseum.lua,cards.cdb
 c84797028.lua,84797028,Clockwork Night,written,mdpro3_scripts_named/Clockwork_Night.lua,cards.cdb
 c84808313.lua,84808313,Big Evolution Pill,written,mdpro3_scripts_named/Big_Evolution_Pill.lua,cards.cdb
@@ -11655,6 +11771,7 @@ c85103922.lua,85103922,Artifact Moralltach,written,mdpro3_scripts_named/Artifact
 c85106525.lua,85106525,Bonfire,written,mdpro3_scripts_named/Bonfire.lua,cards.cdb
 c85115440.lua,85115440,Zoodiac Broadbull,written,mdpro3_scripts_named/Zoodiac_Broadbull.lua,cards.cdb
 c85119159.lua,85119159,Onomatopickup,written,mdpro3_scripts_named/Onomatopickup.lua,cards.cdb
+c85121747.lua,85121747,Final Journey of the Soul,written,mdpro3_scripts_named/Final_Journey_of_the_Soul.lua,cards.cdb
 c85121942.lua,85121942,Number C105: Battlin' Boxer Comet Cestus,written,mdpro3_scripts_named/Number_C105_Battlin'_Boxer_Comet_Cestus.lua,cards.cdb
 c85123771.lua,85123771,Goblin Freefall Squad,written,mdpro3_scripts_named/Goblin_Freefall_Squad.lua,cards.cdb
 c85136114.lua,85136114,Machina Possesstorage,written,mdpro3_scripts_named/Machina_Possesstorage.lua,cards.cdb
@@ -11744,6 +11861,7 @@ c85775486.lua,85775486,Reboot,written,mdpro3_scripts_named/Reboot.lua,cards.cdb
 c85787173.lua,85787173,Generation Next,written,mdpro3_scripts_named/Generation_Next.lua,cards.cdb
 c85800949.lua,85800949,Legendary Knight Critias,written,mdpro3_scripts_named/Legendary_Knight_Critias.lua,cards.cdb
 c85802526.lua,85802526,Cure Mermaid,written,mdpro3_scripts_named/Cure_Mermaid.lua,cards.cdb
+c85804398.lua,85804398,The Sun God Leading Down into Darkness,written,mdpro3_scripts_named/The_Sun_God_Leading_Down_into_Darkness.lua,cards.cdb
 c85808813.lua,85808813,Time Stream,written,mdpro3_scripts_named/Time_Stream.lua,cards.cdb
 c85821180.lua,85821180,Tuner's High,written,mdpro3_scripts_named/Tuner's_High.lua,cards.cdb
 c85827713.lua,85827713,Ghostrick Night,written,mdpro3_scripts_named/Ghostrick_Night.lua,cards.cdb
@@ -11815,6 +11933,7 @@ c86321248.lua,86321248,Ancient Gear Gadjiltron Chimera,written,mdpro3_scripts_na
 c86325573.lua,86325573,Battlin' Boxer Big Bandage,written,mdpro3_scripts_named/Battlin'_Boxer_Big_Bandage.lua,cards.cdb
 c86327225.lua,86327225,"Shinato, King of a Higher Plane",written,"mdpro3_scripts_named/Shinato,_King_of_a_Higher_Plane.lua",cards.cdb
 c86331741.lua,86331741,Gagagaga Magician,written,mdpro3_scripts_named/Gagagaga_Magician.lua,cards.cdb
+c86343295.lua,86343295,Archfiend of Gilfer - Flame Attack,written,mdpro3_scripts_named/Archfiend_of_Gilfer_-_Flame_Attack.lua,cards.cdb
 c86346363.lua,86346363,Time Reloader,written,mdpro3_scripts_named/Time_Reloader.lua,cards.cdb
 c86346643.lua,86346643,Rainbow Neos,written,mdpro3_scripts_named/Rainbow_Neos.lua,cards.cdb
 c86361354.lua,86361354,Tribe-Shocking Virus,written,mdpro3_scripts_named/Tribe-Shocking_Virus.lua,cards.cdb
@@ -11826,6 +11945,7 @@ c86401517.lua,86401517,Paladin of Storm Dragon,written,mdpro3_scripts_named/Pala
 c86442081.lua,86442081,Silent Abyss,written,mdpro3_scripts_named/Silent_Abyss.lua,cards.cdb
 c86445415.lua,86445415,Red Gadget,written,mdpro3_scripts_named/Red_Gadget.lua,cards.cdb
 c86449372.lua,86449372,TA.I. Strike,written,mdpro3_scripts_named/TA.I._Strike.lua,cards.cdb
+c86457955.lua,86457955,Angelechy Opposition,written,mdpro3_scripts_named/Angelechy_Opposition.lua,cards.cdb
 c86466163.lua,86466163,Satellarknight Capella,written,mdpro3_scripts_named/Satellarknight_Capella.lua,cards.cdb
 c86469231.lua,86469231,Black Mamba,written,mdpro3_scripts_named/Black_Mamba.lua,cards.cdb
 c86474024.lua,86474024,United Front,written,mdpro3_scripts_named/United_Front.lua,cards.cdb
@@ -11848,6 +11968,7 @@ c86605515.lua,86605515,Qardan the Clear-Sighted,written,mdpro3_scripts_named/Qar
 c86607583.lua,86607583,Limit Code,written,mdpro3_scripts_named/Limit_Code.lua,cards.cdb
 c86613346.lua,86613346,Starry Knight Flamel,written,mdpro3_scripts_named/Starry_Knight_Flamel.lua,cards.cdb
 c86643777.lua,86643777,Bug Matrix,written,mdpro3_scripts_named/Bug_Matrix.lua,cards.cdb
+c86673403.lua,86673403,Angelechy Seneschal,written,mdpro3_scripts_named/Angelechy_Seneschal.lua,cards.cdb
 c86676862.lua,86676862,Evil HERO Malicious Fiend,written,mdpro3_scripts_named/Evil_HERO_Malicious_Fiend.lua,cards.cdb
 c86682165.lua,86682165,Icejade Gymir Aegirine,written,mdpro3_scripts_named/Icejade_Gymir_Aegirine.lua,cards.cdb
 c86686671.lua,86686671,Cyber Repair Plant,written,mdpro3_scripts_named/Cyber_Repair_Plant.lua,cards.cdb
@@ -11932,11 +12053,13 @@ c87347365.lua,87347365,Revival Golem,written,mdpro3_scripts_named/Revival_Golem.
 c87350908.lua,87350908,Masked Chopper,written,mdpro3_scripts_named/Masked_Chopper.lua,cards.cdb
 c87390067.lua,87390067,Blackwing - Jetstream the Blue Sky,written,mdpro3_scripts_named/Blackwing_-_Jetstream_the_Blue_Sky.lua,cards.cdb
 c87390798.lua,87390798,Abyss Script - Fantasy Magic,written,mdpro3_scripts_named/Abyss_Script_-_Fantasy_Magic.lua,cards.cdb
+c87395095.lua,87395095,Half Slice of Nickeline,written,mdpro3_scripts_named/Half_Slice_of_Nickeline.lua,cards.cdb
 c87430304.lua,87430304,Chronomaly Moai,written,mdpro3_scripts_named/Chronomaly_Moai.lua,cards.cdb
 c87430998.lua,87430998,Forest,written,mdpro3_scripts_named/Forest.lua,cards.cdb
 c87451661.lua,87451661,Scarred Dragon Archfiend,written,mdpro3_scripts_named/Scarred_Dragon_Archfiend.lua,cards.cdb
 c87460579.lua,87460579,Flower Cardian Lightflare,written,mdpro3_scripts_named/Flower_Cardian_Lightflare.lua,cards.cdb
 c87462901.lua,87462901,Emissary from the House of Wax,written,mdpro3_scripts_named/Emissary_from_the_House_of_Wax.lua,cards.cdb
+c87465873.lua,87465873,Attribute Rejection,written,mdpro3_scripts_named/Attribute_Rejection.lua,cards.cdb
 c87468732.lua,87468732,Clock Arc,written,mdpro3_scripts_named/Clock_Arc.lua,cards.cdb
 c87473172.lua,87473172,Firebird,written,mdpro3_scripts_named/Firebird.lua,cards.cdb
 c87475570.lua,87475570,Crystal Master,written,mdpro3_scripts_named/Crystal_Master.lua,cards.cdb
@@ -12049,7 +12172,9 @@ c88264978.lua,88264978,Red-Eyes Darkness Metal Dragon,written,mdpro3_scripts_nam
 c88279736.lua,88279736,Robbin' Goblin,written,mdpro3_scripts_named/Robbin'_Goblin.lua,cards.cdb
 c88283496.lua,88283496,Garmr of the Nordic Beasts,written,mdpro3_scripts_named/Garmr_of_the_Nordic_Beasts.lua,cards.cdb
 c88284599.lua,88284599,"Sauravis, Dragon Sage of the Voiceless Voice",written,"mdpro3_scripts_named/Sauravis,_Dragon_Sage_of_the_Voiceless_Voice.lua",cards.cdb
+c88288421.lua,88288421,Field Power Bonus,written,mdpro3_scripts_named/Field_Power_Bonus.lua,cards.cdb
 c88289295.lua,88289295,Synchro Control,written,mdpro3_scripts_named/Synchro_Control.lua,cards.cdb
+c88300002.lua,88300002,Evil Dragon Cards - Earth Dragon,written,mdpro3_scripts_named/Evil_Dragon_Cards_-_Earth_Dragon.lua,cards.cdb
 c88301393.lua,88301393,Infernoid Attondel,written,mdpro3_scripts_named/Infernoid_Attondel.lua,cards.cdb
 c88301833.lua,88301833,Ascending Soul,written,mdpro3_scripts_named/Ascending_Soul.lua,cards.cdb
 c88305705.lua,88305705,Brave-Eyes Pendulum Dragon,written,mdpro3_scripts_named/Brave-Eyes_Pendulum_Dragon.lua,cards.cdb
@@ -12067,6 +12192,7 @@ c88406570.lua,88406570,Gouki Destroy Ogre,written,mdpro3_scripts_named/Gouki_Des
 c88409165.lua,88409165,Abyss Warrior,written,mdpro3_scripts_named/Abyss_Warrior.lua,cards.cdb
 c88412339.lua,88412339,Abyss Actor - Extras,written,mdpro3_scripts_named/Abyss_Actor_-_Extras.lua,cards.cdb
 c88413677.lua,88413677,Doyon @Ignister,written,mdpro3_scripts_named/Doyon_@Ignister.lua,cards.cdb
+c88421252.lua,88421252,"Counter Spell ""Negate Attack""",written,mdpro3_scripts_named/Counter_Spell_Negate_Attack.lua,cards.cdb
 c88438982.lua,88438982,Worm Dimikles,written,mdpro3_scripts_named/Worm_Dimikles.lua,cards.cdb
 c88453933.lua,88453933,Parlor Dragonmaid,written,mdpro3_scripts_named/Parlor_Dragonmaid.lua,cards.cdb
 c88472456.lua,88472456,Zombyra the Dark,written,mdpro3_scripts_named/Zombyra_the_Dark.lua,cards.cdb
@@ -12266,6 +12392,7 @@ c90098780.lua,90098780,Humhumming the Key Djinn,written,mdpro3_scripts_named/Hum
 c90122655.lua,90122655,Tenmataitei,written,mdpro3_scripts_named/Tenmataitei.lua,cards.cdb
 c90126061.lua,90126061,Number 5: Doom Chimera Dragon,written,mdpro3_scripts_named/Number_5_Doom_Chimera_Dragon.lua,cards.cdb
 c90135989.lua,90135989,Cloudian Squall,written,mdpro3_scripts_named/Cloudian_Squall.lua,cards.cdb
+c90139089.lua,90139089,Amazoness Swordmaster,written,mdpro3_scripts_named/Amazoness_Swordmaster.lua,cards.cdb
 c90140980.lua,90140980,Ojama King,written,mdpro3_scripts_named/Ojama_King.lua,cards.cdb
 c90147755.lua,90147755,Lady Assailant of Flames,written,mdpro3_scripts_named/Lady_Assailant_of_Flames.lua,cards.cdb
 c90156158.lua,90156158,Constellar Star Cradle,written,mdpro3_scripts_named/Constellar_Star_Cradle.lua,cards.cdb
@@ -12284,6 +12411,7 @@ c90241276.lua,90241276,Snake-Eyes Poplar,written,mdpro3_scripts_named/Snake-Eyes
 c90243945.lua,90243945,Wightprincess,written,mdpro3_scripts_named/Wightprincess.lua,cards.cdb
 c90246973.lua,90246973,Power Pickaxe,written,mdpro3_scripts_named/Power_Pickaxe.lua,cards.cdb
 c90247311.lua,90247311,Yellow Dragon Ninja,written,mdpro3_scripts_named/Yellow_Dragon_Ninja.lua,cards.cdb
+c90249148.lua,90249148,"Dark Necrofear, the Ruler of Demise",written,"mdpro3_scripts_named/Dark_Necrofear,_the_Ruler_of_Demise.lua",cards.cdb
 c90263923.lua,90263923,Leeching the Light,written,mdpro3_scripts_named/Leeching_the_Light.lua,cards.cdb
 c90276649.lua,90276649,Couplet the Melodious Songstress,written,mdpro3_scripts_named/Couplet_the_Melodious_Songstress.lua,cards.cdb
 c90290572.lua,90290572,Protector of The Agents - Moon,written,mdpro3_scripts_named/Protector_of_The_Agents_-_Moon.lua,cards.cdb
@@ -12373,6 +12501,7 @@ c90880453.lua,90880453,Elfnotes: A Plea for Help,written,mdpro3_scripts_named/El
 c90884403.lua,90884403,Phantasmal Lord Ultimitl Bishbaalkin,written,mdpro3_scripts_named/Phantasmal_Lord_Ultimitl_Bishbaalkin.lua,cards.cdb
 c90885155.lua,90885155,Qliphort Shell,written,mdpro3_scripts_named/Qliphort_Shell.lua,cards.cdb
 c90887783.lua,90887783,Draconnection,written,mdpro3_scripts_named/Draconnection.lua,cards.cdb
+c90917401.lua,90917401,Omega Vidolium the Power Patron of Heaven's End,written,mdpro3_scripts_named/Omega_Vidolium_the_Power_Patron_of_Heaven's_End.lua,cards.cdb
 c90925163.lua,90925163,Dancing Fairy,written,mdpro3_scripts_named/Dancing_Fairy.lua,cards.cdb
 c90928333.lua,90928333,Dark Factory of Mass Production,written,mdpro3_scripts_named/Dark_Factory_of_Mass_Production.lua,cards.cdb
 c90934570.lua,90934570,Infestation Terminus,written,mdpro3_scripts_named/Infestation_Terminus.lua,cards.cdb
@@ -12412,6 +12541,7 @@ c91228233.lua,91228233,Forest of Lost Flowers,written,mdpro3_scripts_named/Fores
 c91231901.lua,91231901,"""A"" Cell Recombination Device",written,mdpro3_scripts_named/A_Cell_Recombination_Device.lua,cards.cdb
 c91237821.lua,91237821,Clown Crew Fiends,written,mdpro3_scripts_named/Clown_Crew_Fiends.lua,cards.cdb
 c91250514.lua,91250514,Tongue Twister,written,mdpro3_scripts_named/Tongue_Twister.lua,cards.cdb
+c91251637.lua,91251637,Javelin Beetle of the Alliance,written,mdpro3_scripts_named/Javelin_Beetle_of_the_Alliance.lua,cards.cdb
 c91258852.lua,91258852,SPYRAL Master Plan,written,mdpro3_scripts_named/SPYRAL_Master_Plan.lua,cards.cdb
 c91262474.lua,91262474,Stardust Wurm,written,mdpro3_scripts_named/Stardust_Wurm.lua,cards.cdb
 c91269402.lua,91269402,Cyberse Beacon,written,mdpro3_scripts_named/Cyberse_Beacon.lua,cards.cdb
@@ -12443,9 +12573,11 @@ c91438994.lua,91438994,Genex Ally Bellflame,written,mdpro3_scripts_named/Genex_A
 c91444835.lua,91444835,Ashtra's Howl,written,mdpro3_scripts_named/Ashtra's_Howl.lua,cards.cdb
 c91449144.lua,91449144,"Caam, Serenity of Gusto",written,"mdpro3_scripts_named/Caam,_Serenity_of_Gusto.lua",cards.cdb
 c91449532.lua,91449532,Performapal Flip Hippo,written,mdpro3_scripts_named/Performapal_Flip_Hippo.lua,cards.cdb
+c91461780.lua,91461780,"Blue-Eyes Ultimate Dragon, the God-Surpassing Servant",written,"mdpro3_scripts_named/Blue-Eyes_Ultimate_Dragon,_the_God-Surpassing_Servant.lua",cards.cdb
 c91468551.lua,91468551,Temple of the Sun,written,mdpro3_scripts_named/Temple_of_the_Sun.lua,cards.cdb
 c91479482.lua,91479482,Courageous Crimson Chevalier Bradamante,written,mdpro3_scripts_named/Courageous_Crimson_Chevalier_Bradamante.lua,cards.cdb
 c91482773.lua,91482773,Gateway Dragon,written,mdpro3_scripts_named/Gateway_Dragon.lua,cards.cdb
+c91488070.lua,91488070,Ghostrick Garden,written,mdpro3_scripts_named/Ghostrick_Garden.lua,cards.cdb
 c91499077.lua,91499077,Gagaga Samurai,written,mdpro3_scripts_named/Gagaga_Samurai.lua,cards.cdb
 c91500017.lua,91500017,Toon Bookmark,written,mdpro3_scripts_named/Toon_Bookmark.lua,cards.cdb
 c91501248.lua,91501248,Pot of The Forbidden,written,mdpro3_scripts_named/Pot_of_The_Forbidden.lua,cards.cdb
@@ -12459,6 +12591,7 @@ c91557476.lua,91557476,Sunvine Thrasher,written,mdpro3_scripts_named/Sunvine_Thr
 c91559748.lua,91559748,Prickle Fairy,written,mdpro3_scripts_named/Prickle_Fairy.lua,cards.cdb
 c91575236.lua,91575236,Immortal Dragon,written,mdpro3_scripts_named/Immortal_Dragon.lua,cards.cdb
 c91580102.lua,91580102,Reptilianne Rage,written,mdpro3_scripts_named/Reptilianne_Rage.lua,cards.cdb
+c91583378.lua,91583378,Exodia the Obliterator,written,mdpro3_scripts_named/Exodia_the_Obliterator.lua,cards.cdb
 c91584698.lua,91584698,Performapal Trump Witch,written,mdpro3_scripts_named/Performapal_Trump_Witch.lua,cards.cdb
 c91588074.lua,91588074,"Tierra, Source of Destruction",written,"mdpro3_scripts_named/Tierra,_Source_of_Destruction.lua",cards.cdb
 c91592030.lua,91592030,Intimidating Ore - Summonite,written,mdpro3_scripts_named/Intimidating_Ore_-_Summonite.lua,cards.cdb
@@ -12554,6 +12687,7 @@ c92248362.lua,92248362,K9-17 Izuna,written,mdpro3_scripts_named/K9-17_Izuna.lua,
 c92266279.lua,92266279,Humid Winds,written,mdpro3_scripts_named/Humid_Winds.lua,cards.cdb
 c92269002.lua,92269002,Tri-Brigade Hammer,written,mdpro3_scripts_named/Tri-Brigade_Hammer.lua,cards.cdb
 c92300891.lua,92300891,"Karakuri Barrel mdl 96 ""Shinkuro""",written,mdpro3_scripts_named/Karakuri_Barrel_mdl_96_Shinkuro.lua,cards.cdb
+c92322106.lua,92322106,Marincess Reef Lagoon,written,mdpro3_scripts_named/Marincess_Reef_Lagoon.lua,cards.cdb
 c92327802.lua,92327802,Defect Compiler,written,mdpro3_scripts_named/Defect_Compiler.lua,cards.cdb
 c92332424.lua,92332424,"Majesty Pegasus, the Dracoslayer",written,"mdpro3_scripts_named/Majesty_Pegasus,_the_Dracoslayer.lua",cards.cdb
 c92341815.lua,92341815,Starlit Papillon,written,mdpro3_scripts_named/Starlit_Papillon.lua,cards.cdb
@@ -12598,6 +12732,7 @@ c92595545.lua,92595545,Plasma Ball,written,mdpro3_scripts_named/Plasma_Ball.lua,
 c92595643.lua,92595643,Fine,written,mdpro3_scripts_named/Fine.lua,cards.cdb
 c92595825.lua,92595825,Twilight Rose Black Knight,written,mdpro3_scripts_named/Twilight_Rose_Black_Knight.lua,cards.cdb
 c92597893.lua,92597893,"Feedran, the Winds of Mischief",written,"mdpro3_scripts_named/Feedran,_the_Winds_of_Mischief.lua",cards.cdb
+c92600528.lua,92600528,Ghostrick Lich,written,mdpro3_scripts_named/Ghostrick_Lich.lua,cards.cdb
 c92607427.lua,92607427,Toy Parade,written,mdpro3_scripts_named/Toy_Parade.lua,cards.cdb
 c92609670.lua,92609670,Heroic Challenger - Ambush Soldier,written,mdpro3_scripts_named/Heroic_Challenger_-_Ambush_Soldier.lua,cards.cdb
 c92610868.lua,92610868,ReSolfachord Dreamia,written,mdpro3_scripts_named/ReSolfachord_Dreamia.lua,cards.cdb
@@ -12649,6 +12784,7 @@ c92958307.lua,92958307,Performapal Show Down,written,mdpro3_scripts_named/Perfor
 c92962242.lua,92962242,Jioh the Gravity Ninja,written,mdpro3_scripts_named/Jioh_the_Gravity_Ninja.lua,cards.cdb
 c92964816.lua,92964816,Glow-Up Bloom,written,mdpro3_scripts_named/Glow-Up_Bloom.lua,cards.cdb
 c92970404.lua,92970404,Subterror Behemoth Ultramafus,written,mdpro3_scripts_named/Subterror_Behemoth_Ultramafus.lua,cards.cdb
+c92990170.lua,92990170,Alditia Hell Blaze the Burning Cubic Lord,written,mdpro3_scripts_named/Alditia_Hell_Blaze_the_Burning_Cubic_Lord.lua,cards.cdb
 c92998610.lua,92998610,Aloof Lupine,written,mdpro3_scripts_named/Aloof_Lupine.lua,cards.cdb
 c93013676.lua,93013676,Maha Vailo,written,mdpro3_scripts_named/Maha_Vailo.lua,cards.cdb
 c93014827.lua,93014827,Zero-Day Blaster,written,mdpro3_scripts_named/Zero-Day_Blaster.lua,cards.cdb
@@ -12729,6 +12865,7 @@ c93507434.lua,93507434,Dinowrestler Capaptera,written,mdpro3_scripts_named/Dinow
 c93509766.lua,93509766,Kyoro Ryu-Ge Kaiva,written,mdpro3_scripts_named/Kyoro_Ryu-Ge_Kaiva.lua,cards.cdb
 c93542102.lua,93542102,Morphtronic Celfon,written,mdpro3_scripts_named/Morphtronic_Celfon.lua,cards.cdb
 c93543806.lua,93543806,Chronomaly Sol Monolith,written,mdpro3_scripts_named/Chronomaly_Sol_Monolith.lua,cards.cdb
+c93545757.lua,93545757,Aqua Leviathan @Marincess,written,mdpro3_scripts_named/Aqua_Leviathan_@Marincess.lua,cards.cdb
 c93554166.lua,93554166,Dark World Lightning,written,mdpro3_scripts_named/Dark_World_Lightning.lua,cards.cdb
 c93568288.lua,93568288,Number 80: Rhapsody in Berserk,written,mdpro3_scripts_named/Number_80_Rhapsody_in_Berserk.lua,cards.cdb
 c93581434.lua,93581434,Gouki Ringtrainer,written,mdpro3_scripts_named/Gouki_Ringtrainer.lua,cards.cdb
@@ -12795,6 +12932,7 @@ c94046012.lua,94046012,Orcust Brass Bombard,written,mdpro3_scripts_named/Orcust_
 c94068856.lua,94068856,Time Passage,written,mdpro3_scripts_named/Time_Passage.lua,cards.cdb
 c94073244.lua,94073244,"Donpa, Marksman Fur Hire",written,"mdpro3_scripts_named/Donpa,_Marksman_Fur_Hire.lua",cards.cdb
 c94076521.lua,94076521,Cartorhyn the Hidden Gem of the Seafront,written,mdpro3_scripts_named/Cartorhyn_the_Hidden_Gem_of_the_Seafront.lua,cards.cdb
+c94078362.lua,94078362,Teardrop the Rikka Sacred Queen,written,mdpro3_scripts_named/Teardrop_the_Rikka_Sacred_Queen.lua,cards.cdb
 c94079037.lua,94079037,Mine Mole,written,mdpro3_scripts_named/Mine_Mole.lua,cards.cdb
 c94081496.lua,94081496,"Shiny Black ""C""",written,mdpro3_scripts_named/Shiny_Black_C.lua,cards.cdb
 c94092230.lua,94092230,Steelswarm Hercules,written,mdpro3_scripts_named/Steelswarm_Hercules.lua,cards.cdb
@@ -12969,6 +13107,7 @@ c95281259.lua,95281259,The Warrior Returning Alive,written,mdpro3_scripts_named/
 c95283172.lua,95283172,Gold Pride - The Crowd Goes Wild!,written,mdpro3_scripts_named/Gold_Pride_-_The_Crowd_Goes_Wild!.lua,cards.cdb
 c95286165.lua,95286165,De-Fusion,written,mdpro3_scripts_named/De-Fusion.lua,cards.cdb
 c95291684.lua,95291684,D.D. Unicorn Knight,written,mdpro3_scripts_named/D.D._Unicorn_Knight.lua,cards.cdb
+c95294854.lua,95294854,"Aitvaras, Knight of the Winter Raven",written,"mdpro3_scripts_named/Aitvaras,_Knight_of_the_Winter_Raven.lua",cards.cdb
 c95308449.lua,95308449,Final Countdown,written,mdpro3_scripts_named/Final_Countdown.lua,cards.cdb
 c95326659.lua,95326659,Crystal Beacon,written,mdpro3_scripts_named/Crystal_Beacon.lua,cards.cdb
 c95352218.lua,95352218,Unification,written,mdpro3_scripts_named/Unification.lua,cards.cdb
@@ -13021,6 +13160,7 @@ c95612049.lua,95612049,Turning of the World,written,mdpro3_scripts_named/Turning
 c95614612.lua,95614612,Cannonball Spear Shellfish,written,mdpro3_scripts_named/Cannonball_Spear_Shellfish.lua,cards.cdb
 c95621257.lua,95621257,Flamvell Magician,written,mdpro3_scripts_named/Flamvell_Magician.lua,cards.cdb
 c95626382.lua,95626382,DoomZ XII End - Drastrius,written,mdpro3_scripts_named/DoomZ_XII_End_-_Drastrius.lua,cards.cdb
+c95627840.lua,95627840,Codaedalus,written,mdpro3_scripts_named/Codaedalus.lua,cards.cdb
 c95637655.lua,95637655,Backup Warrior,written,mdpro3_scripts_named/Backup_Warrior.lua,cards.cdb
 c95638658.lua,95638658,Shooting Star Bow - Ceal,written,mdpro3_scripts_named/Shooting_Star_Bow_-_Ceal.lua,cards.cdb
 c95642274.lua,95642274,The Humble Sentry,written,mdpro3_scripts_named/The_Humble_Sentry.lua,cards.cdb
@@ -13167,6 +13307,7 @@ c96708940.lua,96708940,Speedroid Marble Machine,written,mdpro3_scripts_named/Spe
 c96729612.lua,96729612,Preparation of Rites,written,mdpro3_scripts_named/Preparation_of_Rites.lua,cards.cdb
 c96733134.lua,96733134,Supreme King Dragon Odd-Eyes,written,mdpro3_scripts_named/Supreme_King_Dragon_Odd-Eyes.lua,cards.cdb
 c96746083.lua,96746083,"True King Agnimazud, the Vanisher",written,"mdpro3_scripts_named/True_King_Agnimazud,_the_Vanisher.lua",cards.cdb
+c96749437.lua,96749437,Ars Magna DoomZ,written,mdpro3_scripts_named/Ars_Magna_DoomZ.lua,cards.cdb
 c96765646.lua,96765646,Swing of Memories,written,mdpro3_scripts_named/Swing_of_Memories.lua,cards.cdb
 c96782886.lua,96782886,Mind Master,written,mdpro3_scripts_named/Mind_Master.lua,cards.cdb
 c96789758.lua,96789758,Aromage Jasmine,written,mdpro3_scripts_named/Aromage_Jasmine.lua,cards.cdb
@@ -13381,6 +13522,7 @@ c98494543.lua,98494543,Magical Stone Excavation,written,mdpro3_scripts_named/Mag
 c98495314.lua,98495314,Sword of Deep-Seated,written,mdpro3_scripts_named/Sword_of_Deep-Seated.lua,cards.cdb
 c98502113.lua,98502113,Dark Paladin,written,mdpro3_scripts_named/Dark_Paladin.lua,cards.cdb
 c98506199.lua,98506199,Wind Pegasus @Ignister,written,mdpro3_scripts_named/Wind_Pegasus_@Ignister.lua,cards.cdb
+c98518633.lua,98518633,Kerolia the Frolicsome,written,mdpro3_scripts_named/Kerolia_the_Frolicsome.lua,cards.cdb
 c98520301.lua,98520301,Asset Mountis,written,mdpro3_scripts_named/Asset_Mountis.lua,cards.cdb
 c98535702.lua,98535702,Damage Vaccine Ω MAX,written,mdpro3_scripts_named/Damage_Vaccine_Ω_MAX.lua,cards.cdb
 c98552723.lua,98552723,Restoration of the Monarchs,written,mdpro3_scripts_named/Restoration_of_the_Monarchs.lua,cards.cdb
@@ -13512,6 +13654,7 @@ c99471856.lua,99471856,Crystron Tristaros,written,mdpro3_scripts_named/Crystron_
 c99505609.lua,99505609,Bingo!,written,mdpro3_scripts_named/Bingo!.lua,cards.cdb
 c99517131.lua,99517131,The Spell Absorbing Life,written,mdpro3_scripts_named/The_Spell_Absorbing_Life.lua,cards.cdb
 c99518961.lua,99518961,Restructer Revolution,written,mdpro3_scripts_named/Restructer_Revolution.lua,cards.cdb
+c99522650.lua,99522650,"Silent Magician, the Silent Fighter",written,"mdpro3_scripts_named/Silent_Magician,_the_Silent_Fighter.lua",cards.cdb
 c99523325.lua,99523325,Gravekeeper's Stele,written,mdpro3_scripts_named/Gravekeeper's_Stele.lua,cards.cdb
 c99529628.lua,99529628,"Keaf, Murk of the Ghoti",written,"mdpro3_scripts_named/Keaf,_Murk_of_the_Ghoti.lua",cards.cdb
 c99531088.lua,99531088,Jurassic Power,written,mdpro3_scripts_named/Jurassic_Power.lua,cards.cdb
@@ -13526,6 +13669,7 @@ c99594764.lua,99594764,Dragunity Corsesca,written,mdpro3_scripts_named/Dragunity
 c99597615.lua,99597615,Malevolent Nuzzler,written,mdpro3_scripts_named/Malevolent_Nuzzler.lua,cards.cdb
 c99599062.lua,99599062,Earthbound Fusion,written,mdpro3_scripts_named/Earthbound_Fusion.lua,cards.cdb
 c99628747.lua,99628747,Megalith Bethor,written,mdpro3_scripts_named/Megalith_Bethor.lua,cards.cdb
+c99630221.lua,99630221,Tigress in Silent Repose,written,mdpro3_scripts_named/Tigress_in_Silent_Repose.lua,cards.cdb
 c99634927.lua,99634927,Abyss Actor - Funky Comedian,written,mdpro3_scripts_named/Abyss_Actor_-_Funky_Comedian.lua,cards.cdb
 c99641328.lua,99641328,Sylvan Komushroomo,written,mdpro3_scripts_named/Sylvan_Komushroomo.lua,cards.cdb
 c99657399.lua,99657399,Asleep at the Switch,written,mdpro3_scripts_named/Asleep_at_the_Switch.lua,cards.cdb
@@ -13571,180 +13715,87 @@ c99984170.lua,99984170,RESCUE!,written,mdpro3_scripts_named/RESCUE!.lua,cards.cd
 c99989863.lua,99989863,Fiendsmith in Paradise,written,mdpro3_scripts_named/Fiendsmith_in_Paradise.lua,cards.cdb
 c99991455.lua,99991455,Raijin the Breakbolt Star,written,mdpro3_scripts_named/Raijin_the_Breakbolt_Star.lua,cards.cdb
 c99995595.lua,99995595,Recycling Batteries,written,mdpro3_scripts_named/Recycling_Batteries.lua,cards.cdb
-c100200298.lua,100200298,"Counter Spell ""Negate Attack""",written,mdpro3_scripts_named/Counter_Spell_Negate_Attack.lua,test-release.cdb
-c100200299.lua,100200299,B.L.A.C.K. Parfait,written,mdpro3_scripts_named/B.L.A.C.K._Parfait.lua,test-release.cdb
+c100200300.lua,100200300,The Three Skyblaster Musketeers of Summoning God,written,mdpro3_scripts_named/The_Three_Skyblaster_Musketeers_of_Summoning_God.lua,test-release.cdb
+c100264005.lua,100264005,Counterattack Hand,written,mdpro3_scripts_named/Counterattack_Hand.lua,test-release.cdb
+c100264006.lua,100264006,Lightning Blast,written,mdpro3_scripts_named/Lightning_Blast.lua,test-release.cdb
 c100265003.lua,100265003,Spellbook Genius of Prophecy,written,mdpro3_scripts_named/Spellbook_Genius_of_Prophecy.lua,test-release.cdb
-c100268001.lua,100268001,Exodia the Obliterator,written,mdpro3_scripts_named/Exodia_the_Obliterator.lua,test-release.cdb
-c100268002.lua,100268002,Perfect Eclosion - Perfectly Ultimate Great Moth,written,mdpro3_scripts_named/Perfect_Eclosion_-_Perfectly_Ultimate_Great_Moth.lua,test-release.cdb
-c100268003.lua,100268003,Harpie Lady - Elegant Egotist,written,mdpro3_scripts_named/Harpie_Lady_-_Elegant_Egotist.lua,test-release.cdb
-c100268004.lua,100268004,"Blue-Eyes Ultimate Dragon, the God-Surpassing Servant",written,"mdpro3_scripts_named/Blue-Eyes_Ultimate_Dragon,_the_God-Surpassing_Servant.lua",test-release.cdb
-c100268005.lua,100268005,Barrel Dragon the Machine Dragon,written,mdpro3_scripts_named/Barrel_Dragon_the_Machine_Dragon.lua,test-release.cdb
-c100268006.lua,100268006,Relinquished the Wicked Eye of Illusion,written,mdpro3_scripts_named/Relinquished_the_Wicked_Eye_of_Illusion.lua,test-release.cdb
-c100268007.lua,100268007,"Dark Necrofear, the Ruler of Demise",written,"mdpro3_scripts_named/Dark_Necrofear,_the_Ruler_of_Demise.lua",test-release.cdb
-c100268008.lua,100268008,"Gilford the Lightning, the Warrior of Thunderbolts",written,"mdpro3_scripts_named/Gilford_the_Lightning,_the_Warrior_of_Thunderbolts.lua",test-release.cdb
-c100268010.lua,100268010,"Silent Magician, the Silent Fighter",written,"mdpro3_scripts_named/Silent_Magician,_the_Silent_Fighter.lua",test-release.cdb
-c100268011.lua,100268011,"Penalty Game ""GREED, the Illusion of Avarice""",written,"mdpro3_scripts_named/Penalty_Game_GREED,_the_Illusion_of_Avarice.lua",test-release.cdb
-c100268012.lua,100268012,Zombyra,written,mdpro3_scripts_named/Zombyra.lua,test-release.cdb
-c100268013.lua,100268013,Evil Dragon Cards - Earth Dragon,written,mdpro3_scripts_named/Evil_Dragon_Cards_-_Earth_Dragon.lua,test-release.cdb
-c100268014.lua,100268014,Evil Dragon Cards - Metal Dragon,written,mdpro3_scripts_named/Evil_Dragon_Cards_-_Metal_Dragon.lua,test-release.cdb
-c100268015.lua,100268015,Super Critical,written,mdpro3_scripts_named/Super_Critical.lua,test-release.cdb
-c100268016.lua,100268016,Field Power Bonus,written,mdpro3_scripts_named/Field_Power_Bonus.lua,test-release.cdb
-c100268017.lua,100268017,Aroma Strategy,written,mdpro3_scripts_named/Aroma_Strategy.lua,test-release.cdb
-c100268018.lua,100268018,King of Yamimado,written,mdpro3_scripts_named/King_of_Yamimado.lua,test-release.cdb
-c100268019.lua,100268019,Attribute Rejection,written,mdpro3_scripts_named/Attribute_Rejection.lua,test-release.cdb
-c100268020.lua,100268020,Knight of Twin Swords,written,mdpro3_scripts_named/Knight_of_Twin_Swords.lua,test-release.cdb
-c100268021.lua,100268021,Flashforce Sword,written,mdpro3_scripts_named/Flashforce_Sword.lua,test-release.cdb
-c100268022.lua,100268022,Archfiend of Gilfer - Flame Attack,written,mdpro3_scripts_named/Archfiend_of_Gilfer_-_Flame_Attack.lua,test-release.cdb
-c100268023.lua,100268023,Gearfried the Steel Knight,written,mdpro3_scripts_named/Gearfried_the_Steel_Knight.lua,test-release.cdb
-c100268024.lua,100268024,"Spell Card ""Enemy Controller""",written,mdpro3_scripts_named/Spell_Card_Enemy_Controller.lua,test-release.cdb
-c100268025.lua,100268025,Final Journey of the Soul,written,mdpro3_scripts_named/Final_Journey_of_the_Soul.lua,test-release.cdb
-c100268201.lua,100268201,Dark Paladin - Wave-Motion,written,mdpro3_scripts_named/Dark_Paladin_-_Wave-Motion.lua,test-release.cdb
 c100270002.lua,100270002,Wicked Canon,written,mdpro3_scripts_named/Wicked_Canon.lua,test-release.cdb
 c100270003.lua,100270003,Hope for the Future,written,mdpro3_scripts_named/Hope_for_the_Future.lua,test-release.cdb
 c100270201.lua,100270201,Arcana Force VIII - The Strength,written,mdpro3_scripts_named/Arcana_Force_VIII_-_The_Strength.lua,test-release.cdb
 c100271000.lua,100271000,"Diabellstar, the Seeker of Sinful Spoils",written,"mdpro3_scripts_named/Diabellstar,_the_Seeker_of_Sinful_Spoils.lua",test-release.cdb
-c100272001.lua,100272001,Pritima the Infinity Cubic Vessel,written,mdpro3_scripts_named/Pritima_the_Infinity_Cubic_Vessel.lua,test-release.cdb
-c100272002.lua,100272002,Alditia Hell Blaze the Burning Cubic Lord,written,mdpro3_scripts_named/Alditia_Hell_Blaze_the_Burning_Cubic_Lord.lua,test-release.cdb
-c100272003.lua,100272003,Abyss Vagrada the Abyssal Cubic Lord,written,mdpro3_scripts_named/Abyss_Vagrada_the_Abyssal_Cubic_Lord.lua,test-release.cdb
-c100272004.lua,100272004,Divine Anima Infinity the Creation Cubic Overlord,written,mdpro3_scripts_named/Divine_Anima_Infinity_the_Creation_Cubic_Overlord.lua,test-release.cdb
-c100272005.lua,100272005,Cubic Dimension,written,mdpro3_scripts_named/Cubic_Dimension.lua,test-release.cdb
-c100272006.lua,100272006,Cubic Bodhi,written,mdpro3_scripts_named/Cubic_Bodhi.lua,test-release.cdb
-c100272007.lua,100272007,Cubic Defense,written,mdpro3_scripts_named/Cubic_Defense.lua,test-release.cdb
-c100272026.lua,100272026,Marincess Azuri,written,mdpro3_scripts_named/Marincess_Azuri.lua,test-release.cdb
-c100272027.lua,100272027,Marincess Ulpis,written,mdpro3_scripts_named/Marincess_Ulpis.lua,test-release.cdb
-c100272028.lua,100272028,Aqua Leviathan @Marincess,written,mdpro3_scripts_named/Aqua_Leviathan_@Marincess.lua,test-release.cdb
-c100272029.lua,100272029,Marincess Blue Crystal Heart,written,mdpro3_scripts_named/Marincess_Blue_Crystal_Heart.lua,test-release.cdb
-c100272030.lua,100272030,Marincess Truth Heart,written,mdpro3_scripts_named/Marincess_Truth_Heart.lua,test-release.cdb
-c100272031.lua,100272031,Marincess Reef Lagoon,written,mdpro3_scripts_named/Marincess_Reef_Lagoon.lua,test-release.cdb
-c100272032.lua,100272032,Marincess Overflow,written,mdpro3_scripts_named/Marincess_Overflow.lua,test-release.cdb
-c100272049.lua,100272049,Ghostrick Spunkie,written,mdpro3_scripts_named/Ghostrick_Spunkie.lua,test-release.cdb
-c100272050.lua,100272050,Ghostrick Lich,written,mdpro3_scripts_named/Ghostrick_Lich.lua,test-release.cdb
-c100272051.lua,100272051,Ghostrick Yoko,written,mdpro3_scripts_named/Ghostrick_Yoko.lua,test-release.cdb
-c100272052.lua,100272052,Ghostrick Master Alucard,written,mdpro3_scripts_named/Ghostrick_Master_Alucard.lua,test-release.cdb
-c100272053.lua,100272053,Ghostrick Garden,written,mdpro3_scripts_named/Ghostrick_Garden.lua,test-release.cdb
-c100272054.lua,100272054,Ghostrick Art,written,mdpro3_scripts_named/Ghostrick_Art.lua,test-release.cdb
-c100272055.lua,100272055,Ghostrick Freeze,written,mdpro3_scripts_named/Ghostrick_Freeze.lua,test-release.cdb
-c100273001.lua,100273001,"Buster Blader, the One Who Surpasses the Limits",written,"mdpro3_scripts_named/Buster_Blader,_the_One_Who_Surpasses_the_Limits.lua",test-release.cdb
+c100273001.lua,100273001,"Buster Blader, the Breaker of Limits",written,"mdpro3_scripts_named/Buster_Blader,_the_Breaker_of_Limits.lua",test-release.cdb
 c100274001.lua,100274001,Trinitas Magistus,written,mdpro3_scripts_named/Trinitas_Magistus.lua,test-release.cdb
 c100274002.lua,100274002,Invoked Magistus Heruvim,written,mdpro3_scripts_named/Invoked_Magistus_Heruvim.lua,test-release.cdb
 c100274003.lua,100274003,"Endymion, the Lord of Magistus",written,"mdpro3_scripts_named/Endymion,_the_Lord_of_Magistus.lua",test-release.cdb
 c100274004.lua,100274004,Magistus Witchcrafter Aruru,written,mdpro3_scripts_named/Magistus_Witchcrafter_Aruru.lua,test-release.cdb
 c100274005.lua,100274005,Wisprath Magistus,written,mdpro3_scripts_named/Wisprath_Magistus.lua,test-release.cdb
+c100274027.lua,100274027,Epistle Magistus,written,mdpro3_scripts_named/Epistle_Magistus.lua,test-release.cdb
 c100274028.lua,100274028,Dunamis Magistus,written,mdpro3_scripts_named/Dunamis_Magistus.lua,test-release.cdb
+c100274201.lua,100274201,Apprentice Magician of the Lamp,written,mdpro3_scripts_named/Apprentice_Magician_of_the_Lamp.lua,test-release.cdb
 c100275001.lua,100275001,"Obelisk the Tormentor, the Pharaoh's Memory",written,"mdpro3_scripts_named/Obelisk_the_Tormentor,_the_Pharaoh's_Memory.lua",test-release.cdb
 c100275002.lua,100275002,Gandora-X the Blackmetal Rampaging Dragon,written,mdpro3_scripts_named/Gandora-X_the_Blackmetal_Rampaging_Dragon.lua,test-release.cdb
+c100275003.lua,100275003,Illusion Palladium Oracle Mahad,written,mdpro3_scripts_named/Illusion_Palladium_Oracle_Mahad.lua,test-release.cdb
+c100275004.lua,100275004,Cubic Vajra,written,mdpro3_scripts_named/Cubic_Vajra.lua,test-release.cdb
 c100275005.lua,100275005,Time Chain,written,mdpro3_scripts_named/Time_Chain.lua,test-release.cdb
 c100275006.lua,100275006,Enhanced Counter,written,mdpro3_scripts_named/Enhanced_Counter.lua,test-release.cdb
 c100275007.lua,100275007,Dragon's Orb,written,mdpro3_scripts_named/Dragon's_Orb.lua,test-release.cdb
 c100275008.lua,100275008,Warrior's Devotion,written,mdpro3_scripts_named/Warrior's_Devotion.lua,test-release.cdb
+c100275009.lua,100275009,High Speed Aria,written,mdpro3_scripts_named/High_Speed_Aria.lua,test-release.cdb
 c100276002.lua,100276002,Black Shasta,written,mdpro3_scripts_named/Black_Shasta.lua,test-release.cdb
 c100276003.lua,100276003,Craydeath the Four Dimensional Dragon,written,mdpro3_scripts_named/Craydeath_the_Four_Dimensional_Dragon.lua,test-release.cdb
 c100276004.lua,100276004,Triad Proteus,written,mdpro3_scripts_named/Triad_Proteus.lua,test-release.cdb
 c100276005.lua,100276005,Finger Game,written,mdpro3_scripts_named/Finger_Game.lua,test-release.cdb
 c100277001.lua,100277001,Conviction of the Unchained,written,mdpro3_scripts_named/Conviction_of_the_Unchained.lua,test-release.cdb
-c101306082.lua,101306082,Tigress in Silent Repose,written,mdpro3_scripts_named/Tigress_in_Silent_Repose.lua,test-release.cdb
-c101306083.lua,101306083,Just Flip a Coin,written,mdpro3_scripts_named/Just_Flip_a_Coin.lua,test-release.cdb
-c101306084.lua,101306084,"Kumenyo, the Nine-Hued Deer",written,"mdpro3_scripts_named/Kumenyo,_the_Nine-Hued_Deer.lua",test-release.cdb
-c101306085.lua,101306085,Kerolia the Frolicsome,written,mdpro3_scripts_named/Kerolia_the_Frolicsome.lua,test-release.cdb
-c101306086.lua,101306086,"Archidux, the Squid Sorcerer",written,"mdpro3_scripts_named/Archidux,_the_Squid_Sorcerer.lua",test-release.cdb
-c101306087.lua,101306087,Skyborne Blue Cularsaw,written,mdpro3_scripts_named/Skyborne_Blue_Cularsaw.lua,test-release.cdb
-c101306088.lua,101306088,Half Slice of Nickeline,written,mdpro3_scripts_named/Half_Slice_of_Nickeline.lua,test-release.cdb
-c101306089.lua,101306089,Chaospawn Bishop,written,mdpro3_scripts_named/Chaospawn_Bishop.lua,test-release.cdb
-c101306090.lua,101306090,Angelechy Castellan,written,mdpro3_scripts_named/Angelechy_Castellan.lua,test-release.cdb
-c101306091.lua,101306091,Angelechy Seneschal,written,mdpro3_scripts_named/Angelechy_Seneschal.lua,test-release.cdb
-c101306092.lua,101306092,Angelechy Strategy Score,written,mdpro3_scripts_named/Angelechy_Strategy_Score.lua,test-release.cdb
-c101306093.lua,101306093,Angelechy Brilliant Move,written,mdpro3_scripts_named/Angelechy_Brilliant_Move.lua,test-release.cdb
-c101306094.lua,101306094,Angelechy Opposition,written,mdpro3_scripts_named/Angelechy_Opposition.lua,test-release.cdb
-c101306095.lua,101306095,Angelechy Endgame Problem,written,mdpro3_scripts_named/Angelechy_Endgame_Problem.lua,test-release.cdb
-c101306096.lua,101306096,Angelechy Verdict,written,mdpro3_scripts_named/Angelechy_Verdict.lua,test-release.cdb
-c101306281.lua,101306281,"Audhumla, Progenitor of the Frozen Expanse",written,"mdpro3_scripts_named/Audhumla,_Progenitor_of_the_Frozen_Expanse.lua",test-release.cdb
-c101307001.lua,101307001,"Helpoemer, Chanter of the Sun God",written,"mdpro3_scripts_named/Helpoemer,_Chanter_of_the_Sun_God.lua",test-release.cdb
-c101307002.lua,101307002,"Makyura, Destructor of the Sun God",written,"mdpro3_scripts_named/Makyura,_Destructor_of_the_Sun_God.lua",test-release.cdb
-c101307003.lua,101307003,"Gil Garth, Exterminator of the Sun God",written,"mdpro3_scripts_named/Gil_Garth,_Exterminator_of_the_Sun_God.lua",test-release.cdb
-c101307004.lua,101307004,"Viser Des Shock, Tormentor of the Sun God",written,"mdpro3_scripts_named/Viser_Des_Shock,_Tormentor_of_the_Sun_God.lua",test-release.cdb
-c101307005.lua,101307005,Amazoness Chain Master - Brink of Death Chain Dance,written,mdpro3_scripts_named/Amazoness_Chain_Master_-_Brink_of_Death_Chain_Dance.lua,test-release.cdb
-c101307006.lua,101307006,Amazoness Fighter - Instant Kill Dance,written,mdpro3_scripts_named/Amazoness_Fighter_-_Instant_Kill_Dance.lua,test-release.cdb
-c101307007.lua,101307007,Amazoness Spellcaster - Forbidden Spell Dance,written,mdpro3_scripts_named/Amazoness_Spellcaster_-_Forbidden_Spell_Dance.lua,test-release.cdb
-c101307008.lua,101307008,Harpie Lady - Alluring Dance,written,mdpro3_scripts_named/Harpie_Lady_-_Alluring_Dance.lua,test-release.cdb
-c101307009.lua,101307009,Purifire of the Winter Raven's Forest,written,mdpro3_scripts_named/Purifire_of_the_Winter_Raven's_Forest.lua,test-release.cdb
-c101307010.lua,101307010,"Mart, Knight of the Winter Raven",written,"mdpro3_scripts_named/Mart,_Knight_of_the_Winter_Raven.lua",test-release.cdb
-c101307011.lua,101307011,"Anu, Knight of the Winter Raven",written,"mdpro3_scripts_named/Anu,_Knight_of_the_Winter_Raven.lua",test-release.cdb
-c101307012.lua,101307012,Sinful Spoils of the Winter Raven's Forest,written,mdpro3_scripts_named/Sinful_Spoils_of_the_Winter_Raven's_Forest.lua,test-release.cdb
-c101307013.lua,101307013,Salamangreat Markhor,written,mdpro3_scripts_named/Salamangreat_Markhor.lua,test-release.cdb
-c101307014.lua,101307014,Salamangreat Bastella,written,mdpro3_scripts_named/Salamangreat_Bastella.lua,test-release.cdb
-c101307015.lua,101307015,Primrose the Rikka Fairy Duo,written,mdpro3_scripts_named/Primrose_the_Rikka_Fairy_Duo.lua,test-release.cdb
-c101307016.lua,101307016,Rikka Black Princess,written,mdpro3_scripts_named/Rikka_Black_Princess.lua,test-release.cdb
-c101307017.lua,101307017,Invincible Rocket Warrior,written,mdpro3_scripts_named/Invincible_Rocket_Warrior.lua,test-release.cdb
-c101307018.lua,101307018,Ashtrata Tamayori,written,mdpro3_scripts_named/Ashtrata_Tamayori.lua,test-release.cdb
-c101307019.lua,101307019,Rampant Wings of Atlantis,written,mdpro3_scripts_named/Rampant_Wings_of_Atlantis.lua,test-release.cdb
-c101307020.lua,101307020,Bunnillin: Mocha MOD,written,mdpro3_scripts_named/Bunnillin_Mocha_MOD.lua,test-release.cdb
-c101307021.lua,101307021,Heretic Eradicator,written,mdpro3_scripts_named/Heretic_Eradicator.lua,test-release.cdb
-c101307022.lua,101307022,Nightmare Twinkle,written,mdpro3_scripts_named/Nightmare_Twinkle.lua,test-release.cdb
-c101307023.lua,101307023,The Secret Crane Princess Who Returns A Favor,written,mdpro3_scripts_named/The_Secret_Crane_Princess_Who_Returns_A_Favor.lua,test-release.cdb
-c101307024.lua,101307024,Reindsurm Amurusa,written,mdpro3_scripts_named/Reindsurm_Amurusa.lua,test-release.cdb
-c101307025.lua,101307025,Reindsurm Luvian,written,mdpro3_scripts_named/Reindsurm_Luvian.lua,test-release.cdb
-c101307026.lua,101307026,Reindsurm Carcasas,written,mdpro3_scripts_named/Reindsurm_Carcasas.lua,test-release.cdb
-c101307027.lua,101307027,Reindsurm Gigalovendra,written,mdpro3_scripts_named/Reindsurm_Gigalovendra.lua,test-release.cdb
-c101307028.lua,101307028,Reindsurm Giriakarma,written,mdpro3_scripts_named/Reindsurm_Giriakarma.lua,test-release.cdb
-c101307029.lua,101307029,Javelin Beetle of the Alliance,written,mdpro3_scripts_named/Javelin_Beetle_of_the_Alliance.lua,test-release.cdb
-c101307030.lua,101307030,"The Winged Dragon of Ra, Sun God of Darkness",written,"mdpro3_scripts_named/The_Winged_Dragon_of_Ra,_Sun_God_of_Darkness.lua",test-release.cdb
-c101307031.lua,101307031,"Lava Golem, Steelcage of the Sun God",written,"mdpro3_scripts_named/Lava_Golem,_Steelcage_of_the_Sun_God.lua",test-release.cdb
-c101307032.lua,101307032,Amazoness Swordmaster,written,mdpro3_scripts_named/Amazoness_Swordmaster.lua,test-release.cdb
-c101307033.lua,101307033,Triangle Ecstasy Harpie Lady Sisters,written,mdpro3_scripts_named/Triangle_Ecstasy_Harpie_Lady_Sisters.lua,test-release.cdb
-c101307034.lua,101307034,"Diabellze, Heiress of the Winter Raven's Forest",written,"mdpro3_scripts_named/Diabellze,_Heiress_of_the_Winter_Raven's_Forest.lua",test-release.cdb
-c101307035.lua,101307035,Omega Vidolium the Power Patron of Heaven's End,written,mdpro3_scripts_named/Omega_Vidolium_the_Power_Patron_of_Heaven's_End.lua,test-release.cdb
-c101307036.lua,101307036,The Legendary Insect Queen,written,mdpro3_scripts_named/The_Legendary_Insect_Queen.lua,test-release.cdb
-c101307037.lua,101307037,"Zaltys, Knight of the Winter Raven",written,"mdpro3_scripts_named/Zaltys,_Knight_of_the_Winter_Raven.lua",test-release.cdb
-c101307038.lua,101307038,"Aitvaras, Knight of the Winter Raven",written,"mdpro3_scripts_named/Aitvaras,_Knight_of_the_Winter_Raven.lua",test-release.cdb
-c101307039.lua,101307039,Ashtrama Yoami,written,mdpro3_scripts_named/Ashtrama_Yoami.lua,test-release.cdb
-c101307040.lua,101307040,Lethargisaurus,written,mdpro3_scripts_named/Lethargisaurus.lua,test-release.cdb
-c101307041.lua,101307041,Teardrop the Rikka Sacred Queen,written,mdpro3_scripts_named/Teardrop_the_Rikka_Sacred_Queen.lua,test-release.cdb
-c101307042.lua,101307042,Rikka Sacred Queen Strenna,written,mdpro3_scripts_named/Rikka_Sacred_Queen_Strenna.lua,test-release.cdb
-c101307043.lua,101307043,Number 96: Dark Manipulator,written,mdpro3_scripts_named/Number_96_Dark_Manipulator.lua,test-release.cdb
-c101307044.lua,101307044,Karin the Celestial Sage of the Highest Heights,written,mdpro3_scripts_named/Karin_the_Celestial_Sage_of_the_Highest_Heights.lua,test-release.cdb
-c101307045.lua,101307045,Ars Magna Artmage,written,mdpro3_scripts_named/Ars_Magna_Artmage.lua,test-release.cdb
-c101307046.lua,101307046,Ars Magna DoomZ,written,mdpro3_scripts_named/Ars_Magna_DoomZ.lua,test-release.cdb
-c101307047.lua,101307047,Ars Magna Elfnote,written,mdpro3_scripts_named/Ars_Magna_Elfnote.lua,test-release.cdb
-c101307048.lua,101307048,"King of Beasts, Risen from the Valley of Flames",written,"mdpro3_scripts_named/King_of_Beasts,_Risen_from_the_Valley_of_Flames.lua",test-release.cdb
-c101307049.lua,101307049,Codaedalus,written,mdpro3_scripts_named/Codaedalus.lua,test-release.cdb
-c101307050.lua,101307050,Necromancer of Dragon Magic,written,mdpro3_scripts_named/Necromancer_of_Dragon_Magic.lua,test-release.cdb
-c101307051.lua,101307051,The Immortal Sun God,written,mdpro3_scripts_named/The_Immortal_Sun_God.lua,test-release.cdb
-c101307052.lua,101307052,The Sun God Leading Down into Darkness,written,mdpro3_scripts_named/The_Sun_God_Leading_Down_into_Darkness.lua,test-release.cdb
-c101307053.lua,101307053,Elegant Tri-Mirror,written,mdpro3_scripts_named/Elegant_Tri-Mirror.lua,test-release.cdb
-c101307054.lua,101307054,Harpie & Amazoness Rakshasa Formation,written,mdpro3_scripts_named/Harpie_&_Amazoness_Rakshasa_Formation.lua,test-release.cdb
-c101307055.lua,101307055,Reindsurm Conquest,written,mdpro3_scripts_named/Reindsurm_Conquest.lua,test-release.cdb
-c101307056.lua,101307056,Reindsurm Carnation,written,mdpro3_scripts_named/Reindsurm_Carnation.lua,test-release.cdb
-c101307057.lua,101307057,Reindsurm Butterfly,written,mdpro3_scripts_named/Reindsurm_Butterfly.lua,test-release.cdb
-c101307058.lua,101307058,Reindsurm Practice,written,mdpro3_scripts_named/Reindsurm_Practice.lua,test-release.cdb
-c101307059.lua,101307059,Deep Forest of the Winter Raven,written,mdpro3_scripts_named/Deep_Forest_of_the_Winter_Raven.lua,test-release.cdb
-c101307060.lua,101307060,Power Patron Portal Plugging -Sword of Mutual Destruction-,written,mdpro3_scripts_named/Power_Patron_Portal_Plugging_-Sword_of_Mutual_Destruction-.lua,test-release.cdb
-c101307061.lua,101307061,Ars Magna Academic Arcane Apparition Acropolis,written,mdpro3_scripts_named/Ars_Magna_Academic_Arcane_Apparition_Acropolis.lua,test-release.cdb
-c101307062.lua,101307062,Salamangreat Shrine,written,mdpro3_scripts_named/Salamangreat_Shrine.lua,test-release.cdb
-c101307063.lua,101307063,Salamangreat Gearblade,written,mdpro3_scripts_named/Salamangreat_Gearblade.lua,test-release.cdb
-c101307064.lua,101307064,Rikka Moonlit Waters,written,mdpro3_scripts_named/Rikka_Moonlit_Waters.lua,test-release.cdb
-c101307065.lua,101307065,Chaos Barian's Change,written,mdpro3_scripts_named/Chaos_Barian's_Change.lua,test-release.cdb
-c101307066.lua,101307066,Bunnillin Extract,written,mdpro3_scripts_named/Bunnillin_Extract.lua,test-release.cdb
-c101307067.lua,101307067,Power of the Duelist,written,mdpro3_scripts_named/Power_of_the_Duelist.lua,test-release.cdb
-c101307068.lua,101307068,The Pyramid of Kepher,written,mdpro3_scripts_named/The_Pyramid_of_Kepher.lua,test-release.cdb
-c101307069.lua,101307069,Card Crawl,written,mdpro3_scripts_named/Card_Crawl.lua,test-release.cdb
-c101307070.lua,101307070,Castle of Vampire,written,mdpro3_scripts_named/Castle_of_Vampire.lua,test-release.cdb
-c101307071.lua,101307071,Autumn,written,mdpro3_scripts_named/Autumn.lua,test-release.cdb
-c101307072.lua,101307072,Sun God Domination,written,mdpro3_scripts_named/Sun_God_Domination.lua,test-release.cdb
-c101307073.lua,101307073,"Egyptian God Slime, Protector of the Sun God",written,"mdpro3_scripts_named/Egyptian_God_Slime,_Protector_of_the_Sun_God.lua",test-release.cdb
-c101307074.lua,101307074,Amazoness Dramatic Rescue,written,mdpro3_scripts_named/Amazoness_Dramatic_Rescue.lua,test-release.cdb
-c101307075.lua,101307075,Eyelluring Mirror Wall,written,mdpro3_scripts_named/Eyelluring_Mirror_Wall.lua,test-release.cdb
-c101307076.lua,101307076,Reindsurm Encounter,written,mdpro3_scripts_named/Reindsurm_Encounter.lua,test-release.cdb
-c101307077.lua,101307077,Splendor of the Winter Raven Witch,written,mdpro3_scripts_named/Splendor_of_the_Winter_Raven_Witch.lua,test-release.cdb
-c101307078.lua,101307078,Illusion of the Winter Raven Witch,written,mdpro3_scripts_named/Illusion_of_the_Winter_Raven_Witch.lua,test-release.cdb
-c101307079.lua,101307079,Theorealize Ephemeral Lull,written,mdpro3_scripts_named/Theorealize_Ephemeral_Lull.lua,test-release.cdb
-c101307080.lua,101307080,Bunnillin Soft,written,mdpro3_scripts_named/Bunnillin_Soft.lua,test-release.cdb
+c100278001.lua,100278001,Bau the Black Dog Beast,written,mdpro3_scripts_named/Bau_the_Black_Dog_Beast.lua,test-release.cdb
+c100278002.lua,100278002,Stairway to the Underworld,written,mdpro3_scripts_named/Stairway_to_the_Underworld.lua,test-release.cdb
+c100278003.lua,100278003,Domain of the Dark Ruler,written,mdpro3_scripts_named/Domain_of_the_Dark_Ruler.lua,test-release.cdb
+c100278004.lua,100278004,Cyber Struve,written,mdpro3_scripts_named/Cyber_Struve.lua,test-release.cdb
+c100278005.lua,100278005,Cyber Thuban,written,mdpro3_scripts_named/Cyber_Thuban.lua,test-release.cdb
+c100278006.lua,100278006,Cyber Alnair,written,mdpro3_scripts_named/Cyber_Alnair.lua,test-release.cdb
+c100278007.lua,100278007,Cyber Alsafi,written,mdpro3_scripts_named/Cyber_Alsafi.lua,test-release.cdb
+c100278008.lua,100278008,Infernity Spear Bearer,written,mdpro3_scripts_named/Infernity_Spear_Bearer.lua,test-release.cdb
+c100278009.lua,100278009,Infernity Shield Bearer,written,mdpro3_scripts_named/Infernity_Shield_Bearer.lua,test-release.cdb
+c100278010.lua,100278010,Void Ogre Dragon Zero,written,mdpro3_scripts_named/Void_Ogre_Dragon_Zero.lua,test-release.cdb
+c100278011.lua,100278011,Zero Gate of the Void,written,mdpro3_scripts_named/Zero_Gate_of_the_Void.lua,test-release.cdb
+c100278012.lua,100278012,Rainbow Spider,written,mdpro3_scripts_named/Rainbow_Spider.lua,test-release.cdb
+c100278013.lua,100278013,Beetle Gardna,written,mdpro3_scripts_named/Beetle_Gardna.lua,test-release.cdb
+c100278014.lua,100278014,Arachno-Cannibalism,written,mdpro3_scripts_named/Arachno-Cannibalism.lua,test-release.cdb
+c100278015.lua,100278015,White Prosperity,written,mdpro3_scripts_named/White_Prosperity.lua,test-release.cdb
+c100278016.lua,100278016,White Nightmare,written,mdpro3_scripts_named/White_Nightmare.lua,test-release.cdb
+c100278017.lua,100278017,White Line,written,mdpro3_scripts_named/White_Line.lua,test-release.cdb
+c100278018.lua,100278018,Ancient Dragon Priestess,written,mdpro3_scripts_named/Ancient_Dragon_Priestess.lua,test-release.cdb
+c100278019.lua,100278019,"Rogue, the Dagger of Endymion",written,"mdpro3_scripts_named/Rogue,_the_Dagger_of_Endymion.lua",test-release.cdb
+c100278020.lua,100278020,Protector of the Grand Tower,written,mdpro3_scripts_named/Protector_of_the_Grand_Tower.lua,test-release.cdb
+c101307081.lua,101307081,"Nahar-Dex, Driver of the Seven Swords",written,"mdpro3_scripts_named/Nahar-Dex,_Driver_of_the_Seven_Swords.lua",test-release.cdb
 c101308001.lua,101308001,"Blue-Eyes Alternative White Dragon, the Guided Phantom Beast",written,"mdpro3_scripts_named/Blue-Eyes_Alternative_White_Dragon,_the_Guided_Phantom_Beast.lua",test-release.cdb
 c101308002.lua,101308002,Krystal Cloud Dragon,written,mdpro3_scripts_named/Krystal_Cloud_Dragon.lua,test-release.cdb
 c101308003.lua,101308003,Assault Slash Wyvern,written,mdpro3_scripts_named/Assault_Slash_Wyvern.lua,test-release.cdb
 c101308004.lua,101308004,Saggi the Dark Sacrifice Clown,written,mdpro3_scripts_named/Saggi_the_Dark_Sacrifice_Clown.lua,test-release.cdb
+c101308010.lua,101308010,Infernity Dwarf ZERO,written,mdpro3_scripts_named/Infernity_Dwarf_ZERO.lua,test-release.cdb
+c101308011.lua,101308011,Infernity Necromancer ZERO,written,mdpro3_scripts_named/Infernity_Necromancer_ZERO.lua,test-release.cdb
+c101308012.lua,101308012,Infernity Archfiend ZERO,written,mdpro3_scripts_named/Infernity_Archfiend_ZERO.lua,test-release.cdb
+c101308013.lua,101308013,Infernity Destroyer ZERO,written,mdpro3_scripts_named/Infernity_Destroyer_ZERO.lua,test-release.cdb
+c101308014.lua,101308014,Piña Punicore,written,mdpro3_scripts_named/Piña_Punicore.lua,test-release.cdb
+c101308015.lua,101308015,Piña Peroro,written,mdpro3_scripts_named/Piña_Peroro.lua,test-release.cdb
+c101308016.lua,101308016,Piña Rapapan,written,mdpro3_scripts_named/Piña_Rapapan.lua,test-release.cdb
+c101308017.lua,101308017,Piña Poppom,written,mdpro3_scripts_named/Piña_Poppom.lua,test-release.cdb
+c101308022.lua,101308022,White-Horned Buster Dragon,written,mdpro3_scripts_named/White-Horned_Buster_Dragon.lua,test-release.cdb
+c101308024.lua,101308024,Agnus Dia the Sheep Sorcery,written,mdpro3_scripts_named/Agnus_Dia_the_Sheep_Sorcery.lua,test-release.cdb
 c101308027.lua,101308027,Blue-Eyes Chaos MAXIMUM Dragon,written,mdpro3_scripts_named/Blue-Eyes_Chaos_MAXIMUM_Dragon.lua,test-release.cdb
 c101308029.lua,101308029,Neo Blue-Eyes Hyper Ultimate Dragon,written,mdpro3_scripts_named/Neo_Blue-Eyes_Hyper_Ultimate_Dragon.lua,test-release.cdb
+c101308031.lua,101308031,Happiña! Papaparty!!,written,mdpro3_scripts_named/Happiña!_Papaparty!!.lua,test-release.cdb
+c101308036.lua,101308036,Hundred Eyes Dragon the Eyes of the Underworld,written,mdpro3_scripts_named/Hundred_Eyes_Dragon_the_Eyes_of_the_Underworld.lua,test-release.cdb
+c101308037.lua,101308037,Dark Tuner Infernity Nightmare,written,mdpro3_scripts_named/Dark_Tuner_Infernity_Nightmare.lua,test-release.cdb
+c101308038.lua,101308038,Earthbound Titan Ccapac Apu,written,mdpro3_scripts_named/Earthbound_Titan_Ccapac_Apu.lua,test-release.cdb
+c101308039.lua,101308039,Happiña! Papaparade!!,written,mdpro3_scripts_named/Happiña!_Papaparade!!.lua,test-release.cdb
+c101308040.lua,101308040,Happiña! Pupupunicore!!,written,mdpro3_scripts_named/Happiña!_Pupupunicore!!.lua,test-release.cdb
 c101308049.lua,101308049,Endless Darkness,written,mdpro3_scripts_named/Endless_Darkness.lua,test-release.cdb
 c101308050.lua,101308050,Neo Chaos Form,written,mdpro3_scripts_named/Neo_Chaos_Form.lua,test-release.cdb
 c101308051.lua,101308051,Dimensional Ascension,written,mdpro3_scripts_named/Dimensional_Ascension.lua,test-release.cdb
+c101308054.lua,101308054,Satisfaction Pride,written,mdpro3_scripts_named/Satisfaction_Pride.lua,test-release.cdb
+c101308055.lua,101308055,Zero Satisfaction,written,mdpro3_scripts_named/Zero_Satisfaction.lua,test-release.cdb
+c101308056.lua,101308056,Piña Planet,written,mdpro3_scripts_named/Piña_Planet.lua,test-release.cdb
+c101308057.lua,101308057,Piña Circle,written,mdpro3_scripts_named/Piña_Circle.lua,test-release.cdb
 c101308071.lua,101308071,Pandemic Infection,written,mdpro3_scripts_named/Pandemic_Infection.lua,test-release.cdb
+c101308074.lua,101308074,Max Satisfaction,written,mdpro3_scripts_named/Max_Satisfaction.lua,test-release.cdb
+c101308075.lua,101308075,Piña Dive,written,mdpro3_scripts_named/Piña_Dive.lua,test-release.cdb

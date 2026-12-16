@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Perfect Eclosion - Perfectly Ultimate Great Moth  (ID: 100268002)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Perfect Eclosion - Perfectly Ultimate Great Moth  (ID: 38578076)
 -- Type: Monster / Effect / Special Summon
 -- Attribute: EARTH
 -- Race: Insect
@@ -10,13 +10,15 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by having 6 or more Insect
--- monsters in your GY. You can only Special Summon "Perfect Eclosion - Perfectly Ultimate Great Moth"
--- once per turn this way. If this card is Special Summoned: You can return as many cards your opponent
--- controls as possible to the hand, then if you have a Normal Monster in your GY, you can make this
--- card gain 300 ATK for each Insect monster in your GY. Each time your opponent Normal or Special
--- Summons a monster(s): All monsters your opponent currently controls lose ATK equal to their own
--- Level x 100.
+-- Cannot be Normal Summoned/Set.
+-- Must be Special Summoned (from your hand) by having 6 or more Insect monsters in your GY.
+-- You can only Special Summon "Perfect Eclosion - Perfectly Ultimate Great Moth" once per turn this
+-- way.
+-- If this card is Special Summoned: You can return as many cards your opponent controls as possible to
+-- the hand, then if you have a Normal Monster in your GY, you can make this card gain 300 ATK for each
+-- Insect monster in your GY.
+-- Each time your opponent Normal or Special Summons a monster(s): All monsters your opponent currently
+-- controls lose ATK equal to their own Level x 100.
 --[[ __CARD_HEADER_END__ ]]
 
 --完全なる羽化－究極完全態・グレート・モス

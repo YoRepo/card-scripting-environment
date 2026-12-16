@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:44
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Amazoness Augusta  (ID: 23965033)
 -- Type: Monster / Effect / Fusion
@@ -22,6 +22,7 @@
 
 --アマゾネス女帝王
 function c23965033.initial_effect(c)
+	aux.AddCodeList(c,4591250,15951532)
 	--fusion material
 	c:EnableReviveLimit()
 	aux.AddFusionProcFun2(c,c23965033.matfilter,aux.FilterBoolFunction(Card.IsFusionSetCard,0x4),true)

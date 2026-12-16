@@ -1,22 +1,24 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Evil Dragon Cards - Metal Dragon  (ID: 100268014)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Evil Dragon Cards - Metal Dragon  (ID: 25799717)
 -- Type: Monster / Effect / Special Summon
 -- Attribute: LIGHT
 -- Race: Dragon
 -- Level: 5
 -- ATK 2100 | DEF 1500
--- Setcode: 0x2ee
+-- Setcode: 0x1ee
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by revealing 3 LIGHT
--- monsters in your hand, including this card. You can reveal this card in your hand; add 1 "Dragon
--- Card" card from your Deck to your hand, then discard 1 card. During the Main Phase (Quick Effect):
--- You can destroy 1 monster your opponent controls, and if you do, send this card to the GY, then if
--- an EARTH monster is on the field, you can draw 1 card. You can only use each effect of "Evil Dragon
--- Cards - Metal Dragon" once per turn.
+-- Cannot be Normal Summoned/Set.
+-- Must first be Special Summoned (from your hand) by revealing 3 LIGHT monsters in your hand,
+-- including this card.
+-- You can reveal this card in your hand; add 1 "Dragon Card" card from your Deck to your hand, then
+-- discard 1 card.
+-- During the Main Phase (Quick Effect): You can destroy 1 monster your opponent controls, and if you
+-- do, send this card to the GY, then if an EARTH monster is on the field, you can draw 1 card.
+-- You can only use each effect of "Evil Dragon Cards - Metal Dragon" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --魔の龍札－金龍

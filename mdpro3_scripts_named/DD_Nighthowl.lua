@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:47
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: D/D Nighthowl  (ID: 48210156)
 -- Type: Monster / Effect / Tuner
@@ -57,6 +57,7 @@ function c48210156.spop(e,tp,eg,ep,ev,re,r,rp)
 		local e3=Effect.CreateEffect(c)
 		e3:SetType(EFFECT_TYPE_FIELD+EFFECT_TYPE_CONTINUOUS)
 		e3:SetCode(EVENT_DESTROYED)
+		e3:SetProperty(EFFECT_FLAG_DELAY)
 		e3:SetCondition(c48210156.damcon)
 		e3:SetOperation(c48210156.damop)
 		Duel.RegisterEffect(e3,tp)

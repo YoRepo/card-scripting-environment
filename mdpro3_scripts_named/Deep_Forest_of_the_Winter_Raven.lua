@@ -1,17 +1,17 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Deep Forest of the Winter Raven  (ID: 101307059)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Deep Forest of the Winter Raven  (ID: 19954877)
 -- Type: Spell / Field
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
 -- When this card is activated: You can add 1 "Winter Raven" monster from your Deck to your hand.
--- "Winter Raven" Monster Cards you control cannot be destroyed by card effects. During your End Phase:
--- You can Set 1 "Winter Raven" Trap from your Deck or GY. You can only use this effect of "Deep Forest
--- of the Winter Raven" once per turn. You can only activate 1 "Deep Forest of the Winter Raven" per
--- turn.
+-- "Winter Raven" Monster Cards you control cannot be destroyed by card effects.
+-- During your End Phase: You can Set 1 "Winter Raven" Trap from your Deck or GY.
+-- You can only use this effect of "Deep Forest of the Winter Raven" once per turn.
+-- You can only activate 1 "Deep Forest of the Winter Raven" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --白鴉の深き森
@@ -48,7 +48,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e3)
 end
 function s.thfilter(c)
-	return c:IsType(TYPE_MONSTER) and c:IsSetCard(0x2f2) and c:IsAbleToHand()
+	return c:IsType(TYPE_MONSTER) and c:IsSetCard(0x1f1) and c:IsAbleToHand()
 end
 function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	local g=Duel.GetMatchingGroup(s.thfilter,tp,LOCATION_DECK,0,nil)
@@ -60,13 +60,13 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.indtg(e,c)
-	return c:IsFaceup() and c:IsSetCard(0x2f2) and c:IsCardType(TYPE_MONSTER)
+	return c:IsFaceup() and c:IsSetCard(0x1f1) and c:IsCardType(TYPE_MONSTER)
 end
 function s.setcon(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.GetTurnPlayer()==tp
 end
 function s.setfilter(c)
-	return c:IsSetCard(0x2f2) and c:IsType(TYPE_TRAP) and c:IsSSetable()
+	return c:IsSetCard(0x1f1) and c:IsType(TYPE_TRAP) and c:IsSSetable()
 end
 function s.settg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.setfilter,tp,LOCATION_DECK+LOCATION_GRAVE,0,1,nil) end

@@ -1,14 +1,15 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Aroma Strategy  (ID: 100268017)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Aroma Strategy  (ID: 24672129)
 -- Type: Trap / Continuous
 -- Setcode: 0xc9
 -- Scope: OCG
 --
 -- Effect Text:
 -- Once per turn: You can declare 1 card name; reveal the top card of your Deck, and if it is the
--- declared card, you can apply this effect based on its card type. If it is not, destroy this card.
+-- declared card, you can apply this effect based on its card type.
+-- If it is not, destroy this card.
 -- ● Monster: Special Summon it.
 -- ● Spell/Trap: Set it.
 -- If this card is destroyed by card effect: You can Special Summon 1 "Harpie" monster from your Deck

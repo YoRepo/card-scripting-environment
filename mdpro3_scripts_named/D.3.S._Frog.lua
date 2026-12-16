@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:54
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: D.3.S. Frog  (ID: 9910360)
 -- Type: Monster / Effect / Fusion
@@ -18,6 +18,7 @@
 
 --ガエル・サンデス
 function c9910360.initial_effect(c)
+	aux.AddCodeList(c,12538374)
 	--fusion material
 	c:EnableReviveLimit()
 	aux.AddFusionProcCodeRep(c,84451804,3,false,false)

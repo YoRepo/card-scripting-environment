@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Kerolia the Frolicsome  (ID: 101306085)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Kerolia the Frolicsome  (ID: 98518633)
 -- Type: Monster / Effect / Tuner
 -- Attribute: WATER
 -- Race: Aqua
@@ -13,9 +13,10 @@
 -- If a Spell/Trap(s) on the field is returned to the hand (except during the Damage Step): You can
 -- Special Summon this card from your GY (if it was there when that card was returned) or hand (even if
 -- not), in face-up or face-down Defense Position, but if you Summoned it from the GY, banish it when
--- it leaves the field. If another card(s) on the field is returned to the hand, while this card is in
--- the Monster Zone (except during the Damage Step): You can target 1 of your banished Normal Traps;
--- Set it. You can only use each effect of "Kerolia the Frolicsome" once per turn.
+-- it leaves the field.
+-- If another card(s) on the field is returned to the hand, while this card is in the Monster Zone
+-- (except during the Damage Step): You can target 1 of your banished Normal Traps; Set it.
+-- You can only use each effect of "Kerolia the Frolicsome" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Kerolia the Frolicsome

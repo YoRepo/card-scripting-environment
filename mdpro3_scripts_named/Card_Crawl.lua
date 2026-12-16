@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Card Crawl  (ID: 101307069)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Card Crawl  (ID: 43382198)
 -- Type: Spell / Continuous
 -- Scope: OCG
 --

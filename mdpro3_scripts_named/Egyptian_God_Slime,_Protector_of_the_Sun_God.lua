@@ -1,9 +1,9 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Egyptian God Slime, Protector of the Sun God  (ID: 101307073)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Egyptian God Slime, Protector of the Sun God  (ID: 79654215)
 -- Type: Trap / Continuous
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
@@ -53,13 +53,13 @@ end
 function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return e:IsCostChecked()
 		and Duel.GetLocationCount(tp,LOCATION_MZONE)>0
-		and Duel.IsPlayerCanSpecialSummonMonster(tp,id,0x2ef,TYPES_EFFECT_TRAP_MONSTER,3000,3000,10,RACE_AQUA,ATTRIBUTE_WATER) end
+		and Duel.IsPlayerCanSpecialSummonMonster(tp,id,0x1ef,TYPES_EFFECT_TRAP_MONSTER,3000,3000,10,RACE_AQUA,ATTRIBUTE_WATER) end
 	Duel.SetOperationInfo(0,CATEGORY_SPECIAL_SUMMON,e:GetHandler(),1,0,0)
 end
 function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	local c=e:GetHandler()
 	if not c:IsRelateToChain() then return end
-	if not Duel.IsPlayerCanSpecialSummonMonster(tp,id,0x2ef,TYPES_EFFECT_TRAP_MONSTER,3000,3000,10,RACE_AQUA,ATTRIBUTE_WATER) then return end
+	if not Duel.IsPlayerCanSpecialSummonMonster(tp,id,0x1ef,TYPES_EFFECT_TRAP_MONSTER,3000,3000,10,RACE_AQUA,ATTRIBUTE_WATER) then return end
 	c:AddMonsterAttribute(TYPE_EFFECT+TYPE_TRAP)
 	Duel.SpecialSummon(c,SUMMON_VALUE_SELF,tp,tp,true,false,POS_FACEUP_DEFENSE)
 end
@@ -67,7 +67,7 @@ function s.condition(e)
 	return e:GetHandler():GetSummonType()==SUMMON_TYPE_SPECIAL+SUMMON_VALUE_SELF
 end
 function s.thfilter(c)
-	return c:IsSetCard(0x2ef) and c:IsAbleToHand()
+	return c:IsSetCard(0x1ef) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	--a Trap Monster is a monster only in the Monster Zone: back in the Spell & Trap Zone it has no monster effect

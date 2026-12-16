@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:43
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Nimble Momonga  (ID: 22567609)
 -- Type: Monster / Effect
@@ -20,7 +20,7 @@ function c22567609.initial_effect(c)
 	--battle destroyed
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(22567609,0))
-	e1:SetCategory(CATEGORY_RECOVER+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_MSET)
+	e1:SetCategory(CATEGORY_RECOVER+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_DECK_SPSUMMON+CATEGORY_MSET)
 	e1:SetType(EFFECT_TYPE_SINGLE+EFFECT_TYPE_TRIGGER_F)
 	e1:SetCode(EVENT_BATTLE_DESTROYED)
 	e1:SetCondition(c22567609.condition)

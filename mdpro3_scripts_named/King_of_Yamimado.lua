@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: King of Yamimado  (ID: 100268018)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: King of Yamimado  (ID: 50071178)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Fiend
@@ -12,11 +12,12 @@
 --
 -- Effect Text:
 -- While you control a face-down card, this card cannot be destroyed by your opponent's card effects,
--- also your opponent cannot target it with card effects. You can only use each of the following
--- effects of "King of Yamimado" once per turn. If this card is in your hand, and "Yami" and/or 2 or
--- more face-down cards are on the field: You can Special Summon this card. When a monster on the field
--- with less ATK than this card activates its effect or declares an attack (Quick Effect): You can
--- destroy that monster.
+-- also your opponent cannot target it with card effects.
+-- You can only use each of the following effects of "King of Yamimado" once per turn.
+-- If this card is in your hand, and "Yami" and/or 2 or more face-down cards are on the field: You can
+-- Special Summon this card.
+-- When a monster on the field with less ATK than this card activates its effect or declares an attack
+-- (Quick Effect): You can destroy that monster.
 --[[ __CARD_HEADER_END__ ]]
 
 --闇魔導の覇王

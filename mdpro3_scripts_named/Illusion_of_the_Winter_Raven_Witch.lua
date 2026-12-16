@@ -1,18 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Illusion of the Winter Raven Witch  (ID: 101307078)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Illusion of the Winter Raven Witch  (ID: 31321471)
 -- Type: Trap
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
 -- Fusion Summon 1 Illusion Fusion Monster from your Extra Deck, using monsters from your Extra Deck
 -- and/or field, also you cannot activate monster effects in the hand or GY for the rest of this turn
--- after this card resolves, except Illusion monsters'. If the activation of this card in its owner's
--- possession was negated by an opponent's card effect and sent to your GY: You can Set this card, and
--- if you do, return all cards your opponent controls to the hand. You can only activate 1 "llusion of
--- the Winter Raven Witch" per turn.
+-- after this card resolves, except Illusion monsters'.
+-- If the activation of this card in its owner's possession was negated by an opponent's card effect
+-- and sent to your GY: You can Set this card, and if you do, return all cards your opponent controls
+-- to the hand.
+-- You can only activate 1 "llusion of the Winter Raven Witch" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --白鴉の魔女の幻姿

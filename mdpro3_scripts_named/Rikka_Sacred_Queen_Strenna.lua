@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Rikka Sacred Queen Strenna  (ID: 101307042)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Rikka Sacred Queen Strenna  (ID: 20477370)
 -- Type: Monster / Effect / Xyz
 -- Attribute: WATER
 -- Race: Plant
@@ -14,9 +14,10 @@
 -- 2 Level 6 Plant monsters
 -- You can detach 2 materials from this card; Special Summon 1 Plant Xyz Monster from your Extra Deck
 -- in Defense Position, except "Rikka Sacred Queen Strenna", then if you Special Summoned a "Rikka" Xyz
--- Monster, you can attach 1 "Rikka" monster from your Deck to it. If a monster(s) is Tributed (except
--- during the Damage Step): You can Set 1 "Rikka" Trap from your Deck or GY. You can only use each
--- effect of "Rikka Sacred Queen Strenna" once per turn.
+-- Monster, you can attach 1 "Rikka" monster from your Deck to it.
+-- If a monster(s) is Tributed (except during the Damage Step): You can Set 1 "Rikka" Trap from your
+-- Deck or GY.
+-- You can only use each effect of "Rikka Sacred Queen Strenna" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --六花深聖ストレナエ

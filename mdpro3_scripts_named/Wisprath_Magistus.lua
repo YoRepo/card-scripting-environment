@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: test-release.cdb
 -- Card: Wisprath Magistus  (ID: 100274005)
 -- Type: Spell / Quick-Play
@@ -25,6 +25,7 @@ function s.initial_effect(c)
 	e1:SetCode(EVENT_FREE_CHAIN)
 	e1:SetHintTiming(TIMING_DAMAGE_STEP,TIMING_DAMAGE_STEP+TIMING_END_PHASE)
 	e1:SetCountLimit(1,id)
+	e1:SetCondition(aux.dscon)
 	e1:SetTarget(s.target)
 	e1:SetOperation(s.activate)
 	c:RegisterEffect(e1)
@@ -61,30 +62,34 @@ function s.target(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
 end
 function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	local tc=e:GetLabelObject()
-	local tg=Duel.GetTargetsRelateToChain()
-	if #tg~=2 then return end
+	--both targets, related to the chain or not: with my monster gone, the opponent's monster still goes to the GY
+	local tg=Duel.GetChainInfo(0,CHAININFO_TARGET_CARDS)
 	local lc=tg:GetFirst()
 	if lc==tc then lc=tg:GetNext() end
-	if tc:IsFaceup() and tc:IsRelateToChain() and tc:IsControler(tp)
-		and lc:IsFaceup() and lc:IsRelateToChain() and lc:IsControler(1-tp) then
-		if not Duel.Equip(tp,lc,tc,false) then return end
-		local e1=Effect.CreateEffect(tc)
-		e1:SetType(EFFECT_TYPE_SINGLE)
-		e1:SetProperty(EFFECT_FLAG_OWNER_RELATE)
-		e1:SetCode(EFFECT_EQUIP_LIMIT)
-		e1:SetReset(RESET_EVENT+RESETS_STANDARD)
-		e1:SetValue(s.eqlimit)
-		lc:RegisterEffect(e1)
-		local e2=Effect.CreateEffect(lc)
-		e2:SetType(EFFECT_TYPE_EQUIP)
-		e2:SetCode(EFFECT_UPDATE_ATTACK)
-		e2:SetValue(500)
-		e2:SetReset(RESET_EVENT+RESETS_STANDARD)
-		lc:RegisterEffect(e2)
+	if lc:IsFaceup() and lc:IsRelateToChain() and lc:IsControler(1-tp) then
+		if tc:IsFaceup() and tc:IsRelateToChain() and tc:IsControler(tp) then
+			if not Duel.Equip(tp,lc,tc,false) then return end
+			local e1=Effect.CreateEffect(lc)
+			e1:SetType(EFFECT_TYPE_SINGLE)
+			e1:SetProperty(EFFECT_FLAG_CANNOT_DISABLE)
+			e1:SetCode(EFFECT_EQUIP_LIMIT)
+			e1:SetReset(RESET_EVENT+RESETS_STANDARD)
+			e1:SetLabelObject(tc)
+			e1:SetValue(s.eqlimit)
+			lc:RegisterEffect(e1)
+			local e2=Effect.CreateEffect(lc)
+			e2:SetType(EFFECT_TYPE_EQUIP)
+			e2:SetCode(EFFECT_UPDATE_ATTACK)
+			e2:SetValue(500)
+			e2:SetReset(RESET_EVENT+RESETS_STANDARD)
+			lc:RegisterEffect(e2)
+		else
+			Duel.SendtoGrave(lc,REASON_RULE)
+		end
 	end
 end
 function s.eqlimit(e,c)
-	return e:GetOwner()==c
+	return e:GetLabelObject()==c
 end
 function s.tdfilter(c)
 	return c:IsType(TYPE_FUSION+TYPE_SYNCHRO+TYPE_XYZ+TYPE_LINK) and c:IsAbleToDeck()
@@ -101,8 +106,9 @@ end
 function s.tdop(e,tp,eg,ep,ev,re,r,rp)
 	local c=e:GetHandler()
 	local tc=Duel.GetFirstTarget()
-	if c:IsRelateToChain() and aux.NecroValleyFilter()(c)
-		and tc:IsRelateToChain() and aux.NecroValleyFilter()(tc) then
+	--"that monster and this card": if either cannot be returned, neither is (one unaffected, the other still goes)
+	if c:IsRelateToChain() and aux.NecroValleyFilter()(c) and c:IsAbleToDeck()
+		and tc:IsRelateToChain() and aux.NecroValleyFilter()(tc) and tc:IsAbleToDeck() then
 		local g=Group.FromCards(c,tc)
 		Duel.SendtoDeck(g,nil,SEQ_DECKSHUFFLE,REASON_EFFECT)
 	end

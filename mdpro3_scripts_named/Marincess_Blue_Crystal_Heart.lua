@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Marincess Blue Crystal Heart  (ID: 100272029)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Marincess Blue Crystal Heart  (ID: 30933452)
 -- Type: Monster / Effect / Link
 -- Attribute: WATER
 -- Race: Cyberse
@@ -16,9 +16,10 @@
 -- 2 "Marincess" monsters
 -- (This card is always treated as "Marincess Crystal Heart".)
 -- You can target 1 "Marincess" Link Monster in your GY; Special Summon it to your zone this card
--- points to. If this card is sent to the GY as material for a Link-3 or higher "Marincess" Link
--- Monster: You can send 1 "Marincess" card from your Deck to the GY. You can only use each effect of
--- "Marincess Blue Crystal Heart" once per turn.
+-- points to.
+-- If this card is sent to the GY as material for a Link-3 or higher "Marincess" Link Monster: You can
+-- send 1 "Marincess" card from your Deck to the GY.
+-- You can only use each effect of "Marincess Blue Crystal Heart" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --海晶乙女ブルークリスタルハート

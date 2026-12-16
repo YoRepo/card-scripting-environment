@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:52
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Hysteric Party  (ID: 77778835)
 -- Type: Trap / Continuous
@@ -13,6 +13,7 @@
 
 --ヒステリック・パーティー
 function c77778835.initial_effect(c)
+	aux.AddCodeList(c,76812113)
 	--Activate
 	local e1=Effect.CreateEffect(c)
 	e1:SetCategory(CATEGORY_SPECIAL_SUMMON)

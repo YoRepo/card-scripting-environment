@@ -1,17 +1,17 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Butterfly  (ID: 101307057)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Butterfly  (ID: 57561463)
 -- Type: Spell
--- Setcode: 0x2f1
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
 -- Send 2 monsters from your Deck to the GY, including an Insect monster, also you cannot Special
--- Summon until the end of the next turn after this card resolves, except Insect monsters. If you
--- Ritual Summon an Insect monster(s) while this card is in your GY: You can banish this card; all
--- "Reindsurm" monsters you currently control gain 800 ATK/DEF. You can only use 1 "Reindsurm
--- Butterfly" effect per turn, and only once that turn.
+-- Summon until the end of the next turn after this card resolves, except Insect monsters.
+-- If you Ritual Summon an Insect monster(s) while this card is in your GY: You can banish this card;
+-- all "Reinzwurm" monsters you currently control gain 800 ATK/DEF.
+-- You can only use 1 "Reinzwurm Butterfly" effect per turn, and only once that turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --翅竜の羽撃
@@ -85,7 +85,7 @@ function s.atkcon(e,tp,eg,ep,ev,re,r,rp)
 	return eg:IsExists(s.cfilter,1,nil,tp)
 end
 function s.adfilter(c)
-	return c:IsFaceup() and c:IsSetCard(0x2f1)
+	return c:IsFaceup() and c:IsSetCard(0x1f3)
 end
 function s.atktg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.adfilter,tp,LOCATION_MZONE,0,1,nil) end

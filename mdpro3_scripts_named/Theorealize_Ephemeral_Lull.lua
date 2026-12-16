@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Theorealize Ephemeral Lull  (ID: 101307079)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Theorealize Ephemeral Lull  (ID: 78716089)
 -- Type: Trap
 -- Setcode: 0x1e0, 0x1ce
 -- Scope: OCG
@@ -10,9 +10,10 @@
 -- (This card is always treated as a "Power Patron" card.)
 -- Banish 1 "Medius" monster from your hand or face-up field; banish as many monsters on the field as
 -- possible that were Special Summoned from the Extra Deck, then you can Special Summon 1 "Artmage"
--- monster from your GY. If you have 3 or more different Monster Types on your field: You can banish
--- this card from your GY; Special Summon 1 of your banished "Medius" monsters. You can only use each
--- effect of "Theorealize Ephemeral Lull" once per turn.
+-- monster from your GY.
+-- If you have 3 or more different Monster Types on your field: You can banish this card from your GY;
+-- Special Summon 1 of your banished "Medius" monsters.
+-- You can only use each effect of "Theorealize Ephemeral Lull" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --予幻なき世界に託す約束

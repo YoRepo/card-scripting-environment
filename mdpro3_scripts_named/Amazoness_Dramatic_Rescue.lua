@@ -1,17 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Amazoness Dramatic Rescue  (ID: 101307074)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Amazoness Dramatic Rescue  (ID: 5059914)
 -- Type: Trap
 -- Setcode: 0x4
 -- Scope: OCG
 --
 -- Effect Text:
 -- If you control an "Amazoness" monster or "Harpie Lady", you can activate this card the turn it was
--- Set. Target 1 monster on the field; Special Summon 1 "Harpie" or "Amazoness" monster from your hand
--- or Deck, and if you do, return the targeted monster to the hand. You can banish this card from your
--- GY; add 1 "Harpie" or "Amazoness" monster from your GY or banishment to your hand. You can only use
--- each effect of "Amazoness Dramatic Rescue" once per turn.
+-- Set.
+-- Target 1 monster on the field; Special Summon 1 "Harpie" or "Amazoness" monster from your hand or
+-- Deck, and if you do, return the targeted monster to the hand.
+-- You can banish this card from your GY; add 1 "Harpie" or "Amazoness" monster from your GY or
+-- banishment to your hand.
+-- You can only use each effect of "Amazoness Dramatic Rescue" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --アマゾネス救出劇

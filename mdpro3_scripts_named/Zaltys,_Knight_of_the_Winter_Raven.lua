@@ -1,20 +1,20 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Zaltys, Knight of the Winter Raven  (ID: 101307037)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Zaltys, Knight of the Winter Raven  (ID: 52806255)
 -- Type: Monster / Effect / Synchro
 -- Attribute: FIRE
 -- Race: Illusion
 -- Level: 5
 -- ATK 2600 | DEF 1700
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
 -- 1 Illusion Tuner + 1+ non-Tuners
 -- If this card is Special Summoned: You can target up to 2 Spells/Traps on the field; return them to
--- the hand. If this card is sent to the GY: You can activate this effect based on where it was sent
--- from;
+-- the hand.
+-- If this card is sent to the GY: You can activate this effect based on where it was sent from;
 -- ● Field: Set 1 "Winter Raven" Trap from your Deck.
 -- ● Extra Deck: Add 1 "Winter Raven" card from your GY to your hand.
 -- You can only use each effect of "Zaltys, Knight of the Winter Raven" once per turn.
@@ -78,7 +78,7 @@ function s.setcon(e)
 	return e:GetHandler():IsPreviousLocation(LOCATION_ONFIELD)
 end
 function s.setfilter(c)
-	return c:IsSetCard(0x2f2) and c:IsType(TYPE_TRAP) and c:IsSSetable()
+	return c:IsSetCard(0x1f1) and c:IsType(TYPE_TRAP) and c:IsSSetable()
 end
 function s.settg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.setfilter,tp,LOCATION_DECK,0,1,nil) end
@@ -94,7 +94,7 @@ function s.thcon2(e)
 	return e:GetHandler():IsPreviousLocation(LOCATION_EXTRA)
 end
 function s.thfilter2(c)
-	return c:IsSetCard(0x2f2) and c:IsAbleToHand()
+	return c:IsSetCard(0x1f1) and c:IsAbleToHand()
 end
 function s.thtg2(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter2,tp,LOCATION_GRAVE,0,1,nil) end

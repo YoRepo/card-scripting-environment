@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ars Magna Elfnote  (ID: 101307047)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ars Magna Elfnote  (ID: 23133136)
 -- Type: Monster / Effect / Link
 -- Attribute: LIGHT
 -- Race: Spellcaster
@@ -13,10 +13,11 @@
 --
 -- Effect Text:
 -- 2 monsters, including an "Ars Magna" or "Elfnote" monster
--- Your linked monsters gain 300 ATK for each different Monster Type on the field. You can only use
--- each of the following effects of "Ars Magna Elfnote" once per turn. During your Main Phase: You can
--- send to the GY, or banish, 1 card you control, then you can return 1 monster on the field to the
--- hand. You can banish this card from your GY; Special Summon 1 "Elfnote" monster from your hand.
+-- Your linked monsters gain 300 ATK for each different Monster Type on the field.
+-- You can only use each of the following effects of "Ars Magna Elfnote" once per turn.
+-- During your Main Phase: You can send to the GY, or banish, 1 card you control, then you can return 1
+-- monster on the field to the hand.
+-- You can banish this card from your GY; Special Summon 1 "Elfnote" monster from your hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --無垢なる協奏 エルフェンノーツ

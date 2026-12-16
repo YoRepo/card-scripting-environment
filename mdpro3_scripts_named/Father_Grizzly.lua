@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Father Grizzly  (ID: 82970905)
 -- Type: Monster / Effect
@@ -86,7 +86,7 @@ function s.ngtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	end
 end
 function s.ngop(e,tp,eg,ep,ev,re,r,rp)
-	if Duel.NegateActivation(ev) and re:GetHandler():IsRelatedToChain(ev) then
+	if Duel.NegateActivation(ev) and re:GetHandler():IsRelateToChain(ev) then
 		Duel.Destroy(eg,REASON_EFFECT)
 	end
 end

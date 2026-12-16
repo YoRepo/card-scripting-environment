@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Amazoness Spellcaster - Forbidden Spell Dance  (ID: 101307007)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Amazoness Spellcaster - Forbidden Spell Dance  (ID: 70612015)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Warrior
@@ -12,11 +12,12 @@
 --
 -- Effect Text:
 -- If this card is Normal or Special Summoned: You can add 1 "Amazoness" monster from your Deck to your
--- hand, except a Level 3 monster. During your Main Phase: You can Fusion Summon 1 EARTH or WIND Fusion
--- Monster from your Extra Deck, using monsters from your hand or field. During damage calculation, if
--- your "Amazoness" monster battles an opponent's monster: You can banish this card from your GY;
--- switch the battling monsters' ATK until the end of this turn. You can only use each effect of
--- "Amazoness Spellcaster - Forbidden Spell Dance" once per turn.
+-- hand, except a Level 3 monster.
+-- During your Main Phase: You can Fusion Summon 1 EARTH or WIND Fusion Monster from your Extra Deck,
+-- using monsters from your hand or field.
+-- During damage calculation, if your "Amazoness" monster battles an opponent's monster: You can banish
+-- this card from your GY; switch the battling monsters' ATK until the end of this turn.
+-- You can only use each effect of "Amazoness Spellcaster - Forbidden Spell Dance" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --アマゾネスの呪詛師－呪印の舞い－

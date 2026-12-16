@@ -1,18 +1,20 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: The Immortal Sun God  (ID: 101307051)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: The Immortal Sun God  (ID: 58406693)
 -- Type: Spell / Quick-Play
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
 -- Special Summon 1 "The Winged Dragon of Ra" monster from your GY or banishment, ignoring its
 -- Summoning conditions, then if you Special Summoned "The Winged Dragon of Ra" by this effect, you can
 -- send it to the GY, and if you do, Special Summon 1 "The Winged Dragon of Ra" monster from your Extra
--- Deck. During the End Phase, send the monsters Special Summoned by this effect to the GY. During your
--- Main Phase, if this card is in your GY: You can discard 1 "Sun God" card; add this card to your
--- hand. You can only use each effect of "The Immortal Sun God" once per turn.
+-- Deck.
+-- During the End Phase, send the monsters Special Summoned by this effect to the GY.
+-- During your Main Phase, if this card is in your GY: You can discard 1 "Sun God" card; add this card
+-- to your hand.
+-- You can only use each effect of "The Immortal Sun God" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --不死なる太陽神
@@ -41,7 +43,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 function s.spfilter(c,e,tp)
-	return c:IsSetCard(0x2f0) and c:IsCanBeSpecialSummoned(e,0,tp,true,false) and c:IsFaceup()
+	return c:IsSetCard(0x1f0) and c:IsCanBeSpecialSummoned(e,0,tp,true,false) and c:IsFaceup()
 end
 function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0
@@ -49,7 +51,7 @@ function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	Duel.SetOperationInfo(0,CATEGORY_SPECIAL_SUMMON,nil,1,tp,LOCATION_GRAVE+LOCATION_REMOVED)
 end
 function s.spfilter2(c,e,tp,mc)
-	return c:IsSetCard(0x2f0) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return c:IsSetCard(0x1f0) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 		and Duel.GetLocationCountFromEx(tp,tp,mc,c)>0
 end
 function s.activate(e,tp,eg,ep,ev,re,r,rp)
@@ -99,7 +101,7 @@ function s.tgop(e,tp,eg,ep,ev,re,r,rp)
 	Duel.SendtoGrave(e:GetLabelObject(),REASON_EFFECT)
 end
 function s.cfilter(c)
-	return c:IsSetCard(0x2ef) and c:IsDiscardable()
+	return c:IsSetCard(0x1ef) and c:IsDiscardable()
 end
 function s.thcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.cfilter,tp,LOCATION_HAND,0,1,e:GetHandler()) end

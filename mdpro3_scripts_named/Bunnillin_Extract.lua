@@ -1,18 +1,20 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Bunnillin Extract  (ID: 101307066)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Bunnillin Extract  (ID: 44504746)
 -- Type: Spell / Continuous
--- Setcode: 0x2f3
+-- Setcode: 0x1f2
 -- Scope: OCG
 --
 -- Effect Text:
 -- While you control 2 or more non-Token Normal Monsters, draw 2 cards instead of 1 for your normal
--- draw during your Draw Phase. You can only use each of the following effects of "Bunnillin Extract"
--- once per turn. If a card(s) is sent from your opponent's Deck to the GY (except during the Damage
--- Step): You can Special Summon 1 Normal Monster from your hand or Deck. If a Level 5 or higher Normal
--- Monster(s) with 2000 or less original ATK/DEF is Special Summoned (except during the Damage Step) or
--- declares an attack: You can target 1 card your opponent controls; destroy it.
+-- draw during your Draw Phase.
+-- You can only use each of the following effects of "Bunnillin Extract" once per turn.
+-- If a card(s) is sent from your opponent's Deck to the GY (except during the Damage Step): You can
+-- Special Summon 1 Normal Monster from your hand or Deck.
+-- If a Level 5 or higher Normal Monster(s) with 2000 or less original ATK/DEF is Special Summoned
+-- (except during the Damage Step) or declares an attack: You can target 1 card your opponent controls;
+-- destroy it.
 --[[ __CARD_HEADER_END__ ]]
 
 --バニリン・エキストラクト

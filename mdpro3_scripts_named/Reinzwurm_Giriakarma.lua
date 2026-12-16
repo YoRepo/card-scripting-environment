@@ -1,28 +1,30 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Giriakarma  (ID: 101307028)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Giriakarma  (ID: 65866932)
 -- Type: Monster / Effect / Ritual
 -- Attribute: DARK
 -- Race: Insect
 -- Level: 8
 -- ATK 3300 | DEF 1300
--- Setcode: 0x2f1
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- You can Ritual Summon this card with "Reindsurm Conquest". When your opponent activates a monster
--- effect in the field or GY and you control this Ritual Summoned card (Quick Effect): You can negate
--- the activation, then you can shuffle 1 monster each from both your opponent's field and GY into the
--- Deck, also if either of them was a Dragon monster, double this card's ATK. If this card and a LIGHT
--- "Reindsurm" monster are in your GY: You can add this card to your hand. You can only use each effect
--- of "Reindsurm Giriakarma" once per turn.
+-- You can Ritual Summon this card with "Reinzwurm Conquest".
+-- When your opponent activates a monster effect on the field or GY, while you control this Ritual
+-- Summoned card (Quick Effect): You can negate the activation, then you can shuffle 1 monster each
+-- from your opponent's field and GY into the Deck, also if you chose a Dragon monster(s) for this
+-- effect, this card's ATK becomes doubled.
+-- If you have this card and a LIGHT "Reinzwurm" monster in your GY: You can add this card to your
+-- hand.
+-- You can only use each effect of "Reinzwurm Giriakarma" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --リインゼルム・ギリアカルマ
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,101307055)
+	aux.AddCodeList(c,84788710)
 	c:EnableReviveLimit()
 	--negate
 	local e1=Effect.CreateEffect(c)
@@ -91,7 +93,7 @@ function s.negop(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.cfilter(c)
-	return c:IsAttribute(ATTRIBUTE_LIGHT) and c:IsSetCard(0x2f1)
+	return c:IsAttribute(ATTRIBUTE_LIGHT) and c:IsSetCard(0x1f3)
 end
 function s.thcon(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.IsExistingMatchingCard(s.cfilter,tp,LOCATION_GRAVE,0,1,e:GetHandler())

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Gearfried the Steel Knight  (ID: 100268023)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Gearfried the Steel Knight  (ID: 12738990)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Warrior
@@ -12,9 +12,10 @@
 -- Effect Text:
 -- If a monster(s) you control was destroyed by battle or card effect this turn (Quick Effect): You can
 -- Special Summon this card from your hand, and if you do, equip 1 monster from your GY to it as an
--- Equip Spell that gives it 800 ATK. During your Main Phase: You can destroy as many cards equipped to
--- this card as possible, then if you destroyed a Monster Card by this effect, you can add 1 monster
--- from your Deck to your hand with the same Attribute and Type as 1 of them, but a different Level.
+-- Equip Spell that gives it 800 ATK.
+-- During your Main Phase: You can destroy as many cards equipped to this card as possible, then if you
+-- destroyed a Monster Card by this effect, you can add 1 monster from your Deck to your hand with the
+-- same Attribute and Type as 1 of them, but a different Level.
 -- You can only use each effect of "Gearfried the Steel Knight" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 

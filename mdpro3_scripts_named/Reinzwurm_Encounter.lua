@@ -1,17 +1,18 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Encounter  (ID: 101307076)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Encounter  (ID: 78432667)
 -- Type: Trap / Counter
--- Setcode: 0x2f1
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- When a Spell/Trap Card, or monster effect, is activated while you control a "Reindsurm" monster:
--- Negate the activation, then you can add 1 "Reindsurm" monster from your Deck or GY to your hand, and
--- if you do, send 1 Insect monster you control to the GY. If a "Reindsurm" monster(s) you control
--- would be destroyed by battle or card effect, you can place this card from your GY on the bottom of
--- the Deck instead. You can only use each effect of "Reindsurm Encounter" once per turn.
+-- When a Spell/Trap Card, or monster effect, is activated while you control a "Reinzwurm" monster:
+-- Negate the activation, then you can add 1 "Reinzwurm" monster from your Deck or GY to your hand, and
+-- if you do, send 1 Insect monster you control to the GY.
+-- If a "Reinzwurm" monster(s) you control would be destroyed by battle or card effect, you can place
+-- this card from your GY on the bottom of the Deck instead.
+-- You can only use each effect of "Reinzwurm Encounter" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --百竜の交戦
@@ -40,7 +41,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 function s.filter(c)
-	return c:IsFaceup() and c:IsSetCard(0x2f1)
+	return c:IsFaceup() and c:IsSetCard(0x1f3)
 end
 function s.condition(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.IsExistingMatchingCard(s.filter,tp,LOCATION_MZONE,0,1,nil) and Duel.IsChainNegatable(ev)
@@ -54,7 +55,7 @@ function s.tgfilter(c)
 	return c:IsRace(RACE_INSECT) and c:IsAbleToGrave() and c:IsFaceup()
 end
 function s.thfilter(c)
-	return c:IsSetCard(0x2f1) and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
+	return c:IsSetCard(0x1f3) and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
 end
 function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	if Duel.NegateActivation(ev) then
@@ -76,7 +77,7 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.repfilter(c,tp)
-	return c:IsFaceup() and c:IsSetCard(0x2f1) and c:IsType(TYPE_MONSTER)
+	return c:IsFaceup() and c:IsSetCard(0x1f3) and c:IsType(TYPE_MONSTER)
 		and c:IsOnField() and c:IsControler(tp) and c:IsReason(REASON_EFFECT+REASON_BATTLE) and not c:IsReason(REASON_REPLACE)
 end
 function s.reptg(e,tp,eg,ep,ev,re,r,rp,chk)

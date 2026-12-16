@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Blue-Eyes Ultimate Dragon, the God-Surpassing Servant  (ID: 100268004)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Blue-Eyes Ultimate Dragon, the God-Surpassing Servant  (ID: 91461780)
 -- Type: Monster / Effect / Fusion
 -- Attribute: LIGHT
 -- Race: Dragon
@@ -13,10 +13,12 @@
 -- Effect Text:
 -- "Blue-Eyes White Dragon" + "Blue-Eyes White Dragon" + "Blue-Eyes White Dragon"
 -- Cannot be destroyed by card effects, also unaffected by your opponent's activated effects during
--- your opponent's turn. Can make up to 3 attacks during each Battle Phase. Once per Chain, during the
--- Battle Phase (Quick Effect): You can target 1 monster that was Special Summoned this turn, or 1
--- face-down card, that your opponent controls; destroy it. You can only use this effect of "Blue-Eyes
--- Ultimate Dragon, the God-Surpassing Servant" thrice per turn.
+-- your opponent's turn.
+-- Can make up to 3 attacks during each Battle Phase.
+-- Once per Chain, during the Battle Phase (Quick Effect): You can target 1 monster that was Special
+-- Summoned this turn, or 1 face-down card, that your opponent controls; destroy it.
+-- You can only use this effect of "Blue-Eyes Ultimate Dragon, the God-Surpassing Servant" thrice per
+-- turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --神を超えたしもべ－青眼の究極竜

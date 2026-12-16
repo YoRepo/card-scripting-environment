@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ars Magna Artmage  (ID: 101307045)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ars Magna Artmage  (ID: 60344723)
 -- Type: Monster / Effect / Link
 -- Attribute: LIGHT
 -- Race: Fairy
@@ -13,17 +13,14 @@
 --
 -- Effect Text:
 -- 2+ monsters, including an "Ars Magna" or "Artmage" monster
--- Your opponent cannot target your linked monsters with card effects. During your Main Phase: You can
--- add to your hand, or Special Summon, 1 "Ars Magna", "Artmage", "DoomZ", or "Elfnote" monster from
--- your Deck, then if you have 3 or more different Monster Types on your field, you can Special Summon
--- 1 monster from your GY or banishment. You can only use this effect of "Ars Magna Artmage" once per
--- turn.
+-- Your opponent cannot target your linked monsters with card effects.
+-- During your Main Phase: You can add to your hand, or Special Summon, 1 "Ars Magna", "Artmage",
+-- "DoomZ", or "Elfnote" monster from your Deck, then if you have 3 or more different Monster Types on
+-- your field, you can Special Summon 1 monster from your GY or banishment.
+-- You can only use this effect of "Ars Magna Artmage" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --無垢なる絆 アルトメギア
-if not CATEGORY_DECK_SPSUMMON then
-	CATEGORY_DECK_SPSUMMON=0x800000000
-end
 local s,id,o=GetID()
 function s.initial_effect(c)
 	--link summon

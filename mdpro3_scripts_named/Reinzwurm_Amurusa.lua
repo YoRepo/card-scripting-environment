@@ -1,40 +1,42 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Carcasas  (ID: 101307026)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Amurusa  (ID: 39590415)
 -- Type: Monster / Effect / Ritual
--- Attribute: LIGHT
+-- Attribute: WIND
 -- Race: Insect
 -- Level: 4
--- ATK 2000 | DEF 1300
--- Setcode: 0x2f1
+-- ATK 1000 | DEF 2200
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- You can Ritual Summon this card with "Reindsurm Conquest". If this card is Ritual Summoned: You can
--- send 2 "Reindsurm" cards from your Deck to the GY. If this card is sent to the GY, except by battle
--- (except during the Damage Step): You can Ritual Summon 1 Insect Ritual Monster from your hand, by
--- Tributing monsters from your hand or field, and/or shuffling Insect and/or Dragon monsters from your
--- GY into the Deck, whose total Levels equal or exceed its Level. You can only use each effect of
--- "Reindsurm Carcasas" once per turn.
+-- You can Ritual Summon this card with "Reinzwurm Conquest".
+-- If this card is Ritual Summoned: You can add 2 non-WIND "Reinzwurm" monsters from your Deck to your
+-- hand.
+-- If this card is sent to the GY, except by battle (except during the Damage Step): You can Ritual
+-- Summon 1 Insect Ritual Monster from your hand, by Tributing monsters from your hand or field, and/or
+-- shuffling Insect and/or Dragon monsters from your GY into the Deck, whose total Levels equal or
+-- exceed its Level.
+-- You can only use each effect of "Reinzwurm Amurusa" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
---リインゼルム・カルカサス
+--リインゼルム・アムルサ
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,101307055)
+	aux.AddCodeList(c,84788710)
 	c:EnableReviveLimit()
-	--to grave
+	--to hand
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(id,0))
-	e1:SetCategory(CATEGORY_TOGRAVE)
+	e1:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH)
 	e1:SetType(EFFECT_TYPE_SINGLE+EFFECT_TYPE_TRIGGER_O)
 	e1:SetProperty(EFFECT_FLAG_DELAY)
 	e1:SetCode(EVENT_SPSUMMON_SUCCESS)
 	e1:SetCountLimit(1,id)
-	e1:SetCondition(s.tgcon)
-	e1:SetTarget(s.tgtg)
-	e1:SetOperation(s.tgop)
+	e1:SetCondition(s.thcon)
+	e1:SetTarget(s.thtg)
+	e1:SetOperation(s.thop)
 	c:RegisterEffect(e1)
 	--special summon
 	local e2=Effect.CreateEffect(c)
@@ -49,22 +51,24 @@ function s.initial_effect(c)
 	e2:SetOperation(s.rsop)
 	c:RegisterEffect(e2)
 end
-function s.tgcon(e,tp,eg,ep,ev,re,r,rp)
+function s.thcon(e,tp,eg,ep,ev,re,r,rp)
 	return e:GetHandler():IsSummonType(SUMMON_TYPE_RITUAL)
 end
-function s.tgfilter(c)
-	return c:IsSetCard(0x2f1) and c:IsAbleToGrave()
+function s.thfilter(c)
+	return not c:IsAttribute(ATTRIBUTE_WIND) and c:IsSetCard(0x1f3)
+		and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
 end
-function s.tgtg(e,tp,eg,ep,ev,re,r,rp,chk)
-	if chk==0 then return Duel.IsExistingMatchingCard(s.tgfilter,tp,LOCATION_DECK,0,2,nil) end
-	Duel.SetOperationInfo(0,CATEGORY_TOGRAVE,nil,2,tp,LOCATION_DECK)
+function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
+	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,2,nil) end
+	Duel.SetOperationInfo(0,CATEGORY_TOHAND,nil,2,tp,LOCATION_DECK)
 end
-function s.tgop(e,tp,eg,ep,ev,re,r,rp)
-	if Duel.IsExistingMatchingCard(s.tgfilter,tp,LOCATION_DECK,0,2,nil) then
-		Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_TOGRAVE)
-		local g=Duel.SelectMatchingCard(tp,s.tgfilter,tp,LOCATION_DECK,0,2,2,nil)
+function s.thop(e,tp,eg,ep,ev,re,r,rp)
+	if Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,2,nil) then
+		Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_ATOHAND)
+		local g=Duel.SelectMatchingCard(tp,s.thfilter,tp,LOCATION_DECK,0,2,2,nil)
 		if g:GetCount()>0 then
-			Duel.SendtoGrave(g,REASON_EFFECT)
+			Duel.SendtoHand(g,nil,REASON_EFFECT)
+			Duel.ConfirmCards(1-tp,g)
 		end
 	end
 end

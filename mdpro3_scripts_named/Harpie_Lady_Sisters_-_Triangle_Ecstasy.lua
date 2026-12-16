@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Triangle Ecstasy Harpie Lady Sisters  (ID: 101307033)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Harpie Lady Sisters - Triangle Ecstasy  (ID: 27533198)
 -- Type: Monster / Effect / Fusion
 -- Attribute: WIND
 -- Race: Winged Beast
@@ -12,10 +12,11 @@
 --
 -- Effect Text:
 -- 3 "Harpie Lady" monsters
--- Must first be Fusion Summoned. This card's name becomes "Harpie Lady" while on the field or in the
--- GY. Gains 500 ATK for each "Harpie Lady" in your GY, also your opponent cannot target this card with
--- non-WIND monster effects. Once per turn (Quick Effect): You can destroy all Spells/Traps your
--- opponent controls.
+-- Must first be Fusion Summoned.
+-- This card's name becomes "Harpie Lady" while on the field or in the GY.
+-- Gains 500 ATK for each "Harpie Lady" in your GY, also your opponent cannot target this card with
+-- non-WIND monster effects.
+-- Once per turn (Quick Effect): You can destroy all Spells/Traps your opponent controls.
 --[[ __CARD_HEADER_END__ ]]
 
 --ハーピィ・レディ三姉妹・TX

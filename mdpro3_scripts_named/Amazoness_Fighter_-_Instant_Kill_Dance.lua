@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Amazoness Fighter - Instant Kill Dance  (ID: 101307006)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Amazoness Fighter - Instant Kill Dance  (ID: 44618916)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Warrior
@@ -11,12 +11,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- If this card is added to your hand, except by drawing it: You can Special Summon it. If this card is
--- Normal or Special Summoned: You can Set 1 Spell/Trap from your Deck that mentions "Harpie Lady".
+-- If this card is added to your hand, except by drawing it: You can Special Summon it.
+-- If this card is Normal or Special Summoned: You can Set 1 Spell/Trap from your Deck that mentions
+-- "Harpie Lady".
 -- During damage calculation, if your "Amazoness" monster battles an opponent's monster: You can
 -- activate this effect; for that battle, neither monster can be destroyed by battle, also you take no
--- battle damage. You can only use each effect of "Amazoness Fighter - Instant Kill Dance" once per
--- turn.
+-- battle damage.
+-- You can only use each effect of "Amazoness Fighter - Instant Kill Dance" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --アマゾネスの格闘戦士－蹴殺の舞い－

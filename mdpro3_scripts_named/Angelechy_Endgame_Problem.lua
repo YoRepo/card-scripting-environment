@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Angelechy Endgame Problem  (ID: 101306095)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Angelechy Endgame Problem  (ID: 12845564)
 -- Type: Spell / Field
 -- Setcode: 0x1e2
 -- Scope: TCG
@@ -19,7 +19,6 @@
 
 --Angelechy Endgame Problem
 local s,id,o=GetID()
-EFFECT_OPPO_SELECT_SPSUMMON_ZONE	=380	--特殊召唤落点改由对手选择
 function s.initial_effect(c)
 	--Activate
 	local e1=Effect.CreateEffect(c)

@@ -1,22 +1,24 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Purifire of the Winter Raven's Forest  (ID: 101307009)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Purifire of the Winter Raven's Forest  (ID: 43596329)
 -- Type: Monster / Effect
 -- Attribute: FIRE
 -- Race: Pyro
 -- Level: 1
 -- ATK 700 | DEF 200
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
--- If you control a "Winter Raven" card, you can Special Summon this card (from your hand). You can
--- only Special Summon "Purifire of the Winter Raven's Forest" once per turn this way. You can only use
--- each of the following effects of "Purifire of the Winter Raven's Forest" once per turn. If this card
--- is Normal or Special Summoned: You can add 1 "Winter Raven" Spell/Trap or 1 "Sinful Spoils" card
--- from your Deck to your hand. You can target 1 "Winter Raven" Monster Card or 1 Level 7 or 8 Monster
--- Card in the Spell & Trap Zone; Special Summon it to your field.
+-- If you control a "Winter Raven" card, you can Special Summon this card (from your hand).
+-- You can only Special Summon "Purifire of the Winter Raven's Forest" once per turn this way.
+-- You can only use each of the following effects of "Purifire of the Winter Raven's Forest" once per
+-- turn.
+-- If this card is Normal or Special Summoned: You can add 1 "Winter Raven" Spell/Trap or 1 "Sinful
+-- Spoils" card from your Deck to your hand.
+-- You can target 1 "Winter Raven" Monster Card or 1 Level 7 or 8 Monster Card in the Spell & Trap
+-- Zone; Special Summon it to your field.
 --[[ __CARD_HEADER_END__ ]]
 
 --白鴉の森の炎魔
@@ -59,7 +61,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e4)
 end
 function s.cfilter(c)
-	return c:IsFaceup() and c:IsSetCard(0x2f2)
+	return c:IsFaceup() and c:IsSetCard(0x1f1)
 end
 function s.spcon(e,c)
 	if c==nil then return true end
@@ -67,7 +69,7 @@ function s.spcon(e,c)
 		Duel.IsExistingMatchingCard(s.cfilter,c:GetControler(),LOCATION_ONFIELD,0,1,nil)
 end
 function s.thfilter(c)
-	return (c:IsSetCard(0x2f2) and c:IsType(TYPE_SPELL+TYPE_TRAP) or c:IsSetCard(0x19e)) and c:IsAbleToHand()
+	return (c:IsSetCard(0x1f1) and c:IsType(TYPE_SPELL+TYPE_TRAP) or c:IsSetCard(0x19e)) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,1,nil) end
@@ -84,7 +86,7 @@ end
 function s.sfilter(c,e,tp)
 	local lv=c:GetOriginalLevel()
 	return c:IsCardType(TYPE_MONSTER)
-		and (c:IsSetCard(0x2f2) or lv>6 and lv<9)
+		and (c:IsSetCard(0x1f1) or lv>6 and lv<9)
 		and c:IsFaceup() and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.spstg(e,tp,eg,ep,ev,re,r,rp,chk,chkc)

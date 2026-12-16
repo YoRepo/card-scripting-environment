@@ -5,8 +5,8 @@ The ground-truth corpus for Yu-Gi-Oh (mdpro3, ygopro lineage) card scripting.
 ## Layout
 
 - `mdpro3_scripts_named/` — the Lua script of **every real card**, named by
-  card name: 13,749 files at the 2026-11 update (13,572 released cards and
-  the 177 then in pre-release; `mdpro3_scripts_named/corpus_sources.json`
+  card name: 13,800 files at the 2026-12 update (13,716 released cards and
+  the 84 then in pre-release; `mdpro3_scripts_named/corpus_sources.json`
   always holds the current count and the upstream commits it reflects).
   Each file opens with a structured
   header comment (`__CARD_HEADER_START__` … `__CARD_HEADER_END__`) carrying

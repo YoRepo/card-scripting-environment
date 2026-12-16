@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Spell Card "Enemy Controller"  (ID: 100268024)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Spell Card "Enemy Controller"  (ID: 49122098)
 -- Type: Spell / Quick-Play
 -- Scope: OCG
 --
@@ -11,8 +11,8 @@
 -- ● Immediately after this effect resolves, Tribute Summon 1 monster by Tributing monsters including
 -- the targeted opponent's monster, even though you do not control it.
 -- During your Main Phase: You can banish this card from your GY; add 1 "Spell Card "Enemy Controller""
--- from your Deck to your hand. You can only use 1 "Spell Card "Enemy Controller"" effect per turn, and
--- only once that turn.
+-- from your Deck to your hand.
+-- You can only use 1 "Spell Card "Enemy Controller"" effect per turn, and only once that turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --マジックカード「エネミーコントローラー」

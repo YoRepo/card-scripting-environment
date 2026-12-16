@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ghostrick Master Alucard  (ID: 100272052)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ghostrick Master Alucard  (ID: 54083371)
 -- Type: Monster / Effect / Xyz
 -- Attribute: DARK
 -- Race: Zombie
@@ -12,12 +12,14 @@
 --
 -- Effect Text:
 -- 3 Level 6 monsters
--- You can also Xyz Summon this card by discarding 1 "Ghostrick" card and using 1 "Ghostrick Alucard"
--- you control (transfer its materials). Cannot be used as material for an Xyz Summon. This face-up
--- card cannot be changed to face-down Defense Position. Once per turn (Quick Effect): You can detach 1
--- material from this card; destroy all face-down cards your opponent controls. When a Spell/Trap Card
--- is activated (Quick Effect): You can detach 2 materials from this card; negate the activation, and
--- if you do, Set that card.
+-- You can also Xyz Summon this card by discarding 1 "Ghostrick" card, then using "Ghostrick Alucard"
+-- you control (transfer its materials).
+-- Cannot be used as material for an Xyz Summon.
+-- This face-up card cannot be changed to face-down Defense Position.
+-- Once per turn (Quick Effect): You can detach 1 material from this card; destroy all face-down cards
+-- your opponent controls.
+-- When a Spell/Trap Card is activated (Quick Effect): You can detach 2 materials from this card;
+-- negate the activation, and if you do, Set that card.
 --[[ __CARD_HEADER_END__ ]]
 
 --ゴーストリック・マスター アルカード
@@ -38,8 +40,9 @@ function s.initial_effect(c)
 	local e1=Effect.CreateEffect(c)
 	e1:SetType(EFFECT_TYPE_SINGLE)
 	e1:SetProperty(EFFECT_FLAG_SINGLE_RANGE)
-	e1:SetCode(EFFECT_CANNOT_TURN_SET)
+	e1:SetCode(EFFECT_CANNOT_CHANGE_POS_E)
 	e1:SetRange(LOCATION_MZONE)
+	e1:SetValue(POS_FACEDOWN_DEFENSE)
 	c:RegisterEffect(e1)
 	--destroy
 	local e2=Effect.CreateEffect(c)
@@ -69,7 +72,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e3)
 end
 function s.cfilter(c)
-	return c:IsSetCard(0x8d) and c:IsDiscardable()
+	return c:IsSetCard(0x8d) and c:IsDiscardable(REASON_SPSUMMON)
 end
 function s.ovfilter(c)
 	return c:IsFaceup() and c:IsCode(75367227)

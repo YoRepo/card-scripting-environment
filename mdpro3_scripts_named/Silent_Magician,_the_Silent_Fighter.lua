@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Silent Magician, the Silent Fighter  (ID: 100268010)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Silent Magician, the Silent Fighter  (ID: 99522650)
 -- Type: Monster / Effect / Special Summon
 -- Attribute: LIGHT
 -- Race: Spellcaster
@@ -11,13 +11,16 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be Normal Summoned/Set. Must be Special Summoned (from your hand) by Tributing 1 Level 7 or
--- lower monster (Spellcaster or Warrior). You can only Special Summon "Silent Magician, the Silent
--- Fighter" once per turn this way. The first time this card would be destroyed by battle or card
--- effect each turn, it is not destroyed. Twice per turn, each time your opponent draws a card(s)
--- (except during the Damage Step): You can draw 1 card, or if your opponent drew by their own card
--- effect, you draw the same number of cards instead. While you have 6 or more cards in your hand,
--- negate all your opponent's activated Spell Cards and effects.
+-- Cannot be Normal Summoned/Set.
+-- Must be Special Summoned (from your hand) by Tributing 1 Level 7 or lower monster (Spellcaster or
+-- Warrior).
+-- You can only Special Summon "Silent Magician, the Silent Fighter" once per turn this way.
+-- The first time this card would be destroyed by battle or card effect each turn, it is not destroyed.
+-- Twice per turn, each time your opponent draws a card(s) (except during the Damage Step): You can
+-- draw 1 card, or if your opponent drew by their own card effect, you draw the same number of cards
+-- instead.
+-- While you have 6 or more cards in your hand, negate all your opponent's activated Spell Cards and
+-- effects.
 --[[ __CARD_HEADER_END__ ]]
 
 --沈黙の闘者－サイレント・マジシャン

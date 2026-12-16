@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Javelin Beetle of the Alliance  (ID: 101307029)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Javelin Beetle of the Alliance  (ID: 91251637)
 -- Type: Monster / Effect / Ritual
 -- Attribute: EARTH
 -- Race: Insect
@@ -10,12 +10,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- You can Ritual Summon this card with "Javelin Beetle of the Alliance". During the Main Phase (Quick
--- Effect): You can reveal this card in your hand; Ritual Summon 1 Insect Ritual Monster from your
--- hand, by Tributing monsters from your hand or field whose total Levels equal or exceed its Level.
--- You can only use this effect of "Javelin Beetle of the Alliance" once per Duel. If this card is
--- Ritual Summoned: You can target 1 other card in this card's column; destroy it, and if you do, this
--- card gains 600 ATK.
+-- You can Ritual Summon this card with "Javelin Beetle of the Alliance".
+-- During the Main Phase (Quick Effect): You can reveal this card in your hand; Ritual Summon 1 Insect
+-- Ritual Monster from your hand, by Tributing monsters from your hand or field whose total Levels
+-- equal or exceed its Level.
+-- You can only use this effect of "Javelin Beetle of the Alliance" once per Duel.
+-- If this card is Ritual Summoned: You can target 1 other card in this card's column; destroy it, and
+-- if you do, this card gains 600 ATK.
 --[[ __CARD_HEADER_END__ ]]
 
 --盟約のジャベリンビートル

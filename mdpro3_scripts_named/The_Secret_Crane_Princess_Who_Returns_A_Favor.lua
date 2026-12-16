@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: The Secret Crane Princess Who Returns A Favor  (ID: 101307023)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: The Secret Crane Princess Who Returns A Favor  (ID: 3106767)
 -- Type: Monster / Effect / Tuner
 -- Attribute: LIGHT
 -- Race: Winged Beast
@@ -10,12 +10,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- During your opponent's End Phase: You can place this card from your GY on top of the Deck. During
--- the Main Phase (Quick Effect): You can return this card from the field to the hand, and if you do,
--- each player draws 1 card, then your opponent can draw 1 card, and if they do, you must keep your
--- hand revealed during this Main Phase. (Quick Effect): You can banish this revealed card from your
--- hand; destroy all face-up cards your opponent controls. You can only use each effect of "The Secret
--- Crane Princess Who Returns A Favor" once per turn.
+-- During your opponent's End Phase: You can place this card from your GY on top of the Deck.
+-- During the Main Phase (Quick Effect): You can return this card from the field to the hand, and if
+-- you do, each player draws 1 card, then your opponent can draw 1 card, and if they do, you must keep
+-- your hand revealed during this Main Phase.
+-- (Quick Effect): You can banish this revealed card from your hand; destroy all face-up cards your
+-- opponent controls.
+-- You can only use each effect of "The Secret Crane Princess Who Returns A Favor" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --お返し鶴秘姫

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Audhumla, Progenitor of the Frozen Expanse  (ID: 101306281)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Audhumla, Progenitor of the Frozen Expanse  (ID: 52245126)
 -- Type: Monster / Effect
 -- Attribute: WATER
 -- Race: Aqua
@@ -10,13 +10,13 @@
 -- Scope: TCG
 --
 -- Effect Text:
--- If 4 or more cards are on the field: You can Special Summon this card from your hand. You can send
--- up to 2 Spells/Traps you control to the GY; draw that many cards, then you can Special Summon 1
--- WATER monster from your hand. When your opponent activates a card or effect (Quick Effect): You can
--- change this card to face-down Defense Position, also for the rest of this turn, all face-down cards
--- you control cannot be destroyed by your opponent's card effects, and your opponent cannot target
--- them with card effects. You can only use each effect of "Audhumla, Progenitor of the Frozen Expanse"
--- once per turn.
+-- If 4 or more cards are on the field: You can Special Summon this card from your hand.
+-- You can send up to 2 Spells/Traps you control to the GY; draw that many cards, then you can Special
+-- Summon 1 WATER monster from your hand.
+-- When your opponent activates a card or effect (Quick Effect): You can change this card to face-down
+-- Defense Position, also for the rest of this turn, all face-down cards you control cannot be
+-- destroyed by your opponent's card effects, and your opponent cannot target them with card effects.
+-- You can only use each effect of "Audhumla, Progenitor of the Frozen Expanse" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Audhumla, Progenitor of the Frozen Expanse

@@ -1,22 +1,23 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: The Winged Dragon of Ra, Sun God of Darkness  (ID: 101307030)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: The Winged Dragon of Ra, Sun God of Darkness  (ID: 10000100)
 -- Type: Monster / Effect / Fusion
 -- Attribute: DIVINE
 -- Race: Divine-Beast
 -- Level: 10
 -- ATK ? | DEF ?
--- Setcode: 0x2ef, 0x2f0
+-- Setcode: 0x1ef, 0x1f0
 -- Scope: OCG
 --
 -- Effect Text:
 -- "The Winged Dragon of Ra" + 3 "Sun God" monsters
--- Unaffected by other cards' effects. Once per turn, during the Main Phase (Quick Effect): You can
--- discard any number of "Sun God" cards, then choose that number of your opponent's used Main Monster
--- Zones; your opponent must send monsters in those zones to the GY. When an attack is declared
--- involving this card: You can pay LP so that you only have 1 left; this card gains ATK/DEF equal to
--- the LP paid and the total ATK of "Sun God" monsters in your GY.
+-- Unaffected by other cards' effects.
+-- Once per turn, during the Main Phase (Quick Effect): You can discard any number of "Sun God" cards,
+-- then choose that number of your opponent's used Main Monster Zones; your opponent must send monsters
+-- in those zones to the GY.
+-- When an attack is declared involving this card: You can pay LP so that you only have 1 left; this
+-- card gains ATK/DEF equal to the LP paid and the total ATK of "Sun God" monsters in your GY.
 --[[ __CARD_HEADER_END__ ]]
 
 --暗黒の太陽神－ラーの翼神竜
@@ -24,7 +25,7 @@ local s,id,o=GetID()
 function s.initial_effect(c)
 	--fusion
 	c:EnableReviveLimit()
-	aux.AddFusionProcCodeFun(c,10000010,aux.FilterBoolFunction(Card.IsFusionSetCard,0x2ef),3,true,true)
+	aux.AddFusionProcCodeFun(c,10000010,aux.FilterBoolFunction(Card.IsFusionSetCard,0x1ef),3,true,true)
 	--immune
 	local e1=Effect.CreateEffect(c)
 	e1:SetType(EFFECT_TYPE_SINGLE)
@@ -66,7 +67,7 @@ function s.tgcon(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.IsMainPhase()
 end
 function s.cfilter(c)
-	return c:IsSetCard(0x2ef) and c:IsDiscardable()
+	return c:IsSetCard(0x1ef) and c:IsDiscardable()
 end
 function s.tgfilter(c)
 	return c:GetSequence()<5 and c:IsAbleToGrave()
@@ -117,7 +118,7 @@ function s.atkcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	Duel.PayLPCost(tp,lp-1,true)
 end
 function s.atkfilter(c)
-	return c:IsSetCard(0x2ef) and c:IsType(TYPE_MONSTER) and c:GetTextAttack()>0
+	return c:IsSetCard(0x1ef) and c:IsType(TYPE_MONSTER) and c:GetTextAttack()>0
 end
 function s.atkop(e,tp,eg,ep,ev,re,r,rp)
 	local c=e:GetHandler()

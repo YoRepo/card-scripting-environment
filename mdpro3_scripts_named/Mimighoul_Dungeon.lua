@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:53
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Mimighoul Dungeon  (ID: 86809440)
 -- Type: Spell / Field
@@ -59,6 +59,7 @@ function s.initial_effect(c)
 	local e6=Effect.CreateEffect(c)
 	e6:SetType(EFFECT_TYPE_FIELD)
 	e6:SetCode(EFFECT_CANNOT_ATTACK)
+	e6:SetProperty(EFFECT_FLAG_IGNORE_IMMUNE)
 	e6:SetRange(LOCATION_FZONE)
 	e6:SetTargetRange(LOCATION_MZONE,LOCATION_MZONE)
 	e6:SetTarget(s.atktarget)

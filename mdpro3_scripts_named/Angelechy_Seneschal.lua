@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Angelechy Seneschal  (ID: 101306091)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Angelechy Seneschal  (ID: 86673403)
 -- Type: Monster / Effect / Synchro
 -- Attribute: DARK
 -- Race: Fairy
@@ -15,9 +15,10 @@
 -- If this card is Special Summoned: Activate this effect; each player can Special Summon 1 Fairy
 -- Synchro Monster from their Extra Deck (but negate its effects), also this card, and monsters Special
 -- Summoned by this effect, cannot be used as material for an Xyz or Link Summon, and return them to
--- the Extra Deck when they leave the field. If an "Angelechy" monster targets this card for an attack:
--- Negate that attack, and if you do, give control of this card to your opponent. You can only use each
--- effect of "Angelechy Seneschal" once per turn.
+-- the Extra Deck when they leave the field.
+-- If an "Angelechy" monster targets this card for an attack: Negate that attack, and if you do, give
+-- control of this card to your opponent.
+-- You can only use each effect of "Angelechy Seneschal" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Angelechy Seneschal

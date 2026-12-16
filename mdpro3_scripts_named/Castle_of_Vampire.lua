@@ -1,17 +1,18 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Castle of Vampire  (ID: 101307070)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Castle of Vampire  (ID: 70777807)
 -- Type: Spell / Continuous
 -- Setcode: 0x8e
 -- Scope: OCG
 --
 -- Effect Text:
--- When this card is activated: Special Summon 1 DARK Zombie monster from your Deck or GY. When that
--- monster leaves the field, destroy this card. That monster is unaffected by the activated effects of
--- other non-DARK monsters. If this face-up card leaves the field: Destroy as many cards you control as
--- possible, and if you do, take 400 damage for each card destroyed. You can only activate 1 "Castle of
--- Vampire" per turn.
+-- When this card is activated: Special Summon 1 DARK Zombie monster from your Deck or GY.
+-- When that monster leaves the field, destroy this card.
+-- That monster is unaffected by the activated effects of other non-DARK monsters.
+-- If this face-up card leaves the field: Destroy as many cards you control as possible, and if you do,
+-- take 400 damage for each card destroyed.
+-- You can only activate 1 "Castle of Vampire" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --キャッスル・オブ・ヴァンパイア

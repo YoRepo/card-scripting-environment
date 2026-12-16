@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:48
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Harpie's Pet Dragon  (ID: 52040216)
 -- Type: Monster / Effect
@@ -16,6 +16,7 @@
 
 --ハーピィズペット竜
 function c52040216.initial_effect(c)
+	aux.AddCodeList(c,76812113)
 	--atkup
 	local e1=Effect.CreateEffect(c)
 	e1:SetType(EFFECT_TYPE_SINGLE)

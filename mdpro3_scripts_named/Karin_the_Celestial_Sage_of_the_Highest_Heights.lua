@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Karin the Celestial Sage of the Highest Heights  (ID: 101307044)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Karin the Celestial Sage of the Highest Heights  (ID: 23956724)
 -- Type: Monster / Effect / Xyz
 -- Attribute: LIGHT
 -- Race: Spellcaster
@@ -13,16 +13,13 @@
 -- 2 Level 7 monsters
 -- When your opponent activates a card or effect that includes an effect that Special Summons a
 -- monster(s) from the Deck (Quick Effect): You can detach 1 material from this card; your opponent
--- draws 1 card, then negate that activated effect, and if you do, destroy that card. During your Main
--- Phase 2: You can target 1 Level 7 monster in your GY; take damage equal to its ATK, and if you do,
--- return both it and this card on the field to the hand/Extra Deck. You can only use each effect of
--- "Karin the Celestial Sage of the Highest Heights" once per turn.
+-- draws 1 card, then negate that activated effect, and if you do, destroy that card.
+-- During your Main Phase 2: You can target 1 Level 7 monster in your GY; take damage equal to its ATK,
+-- and if you do, return both it and this card on the field to the hand/Extra Deck.
+-- You can only use each effect of "Karin the Celestial Sage of the Highest Heights" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --高嶺の天仙カリン
-if not CATEGORY_DECK_SPSUMMON then
-	CATEGORY_DECK_SPSUMMON=0x800000000
-end
 local s,id,o=GetID()
 function s.initial_effect(c)
 	--xyz summon

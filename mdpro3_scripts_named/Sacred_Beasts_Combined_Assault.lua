@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:48
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Sacred Beasts Combined Assault  (ID: 50147815)
 -- Type: Trap
@@ -87,7 +87,7 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 					e2:SetValue(RESET_TURN_SET)
 					e2:SetReset(RESET_EVENT+RESETS_STANDARD)
 					nc:RegisterEffect(e2)
-					if tc:IsType(TYPE_TRAPMONSTER) then
+					if nc:IsType(TYPE_TRAPMONSTER) then
 						local e3=Effect.CreateEffect(c)
 						e3:SetType(EFFECT_TYPE_SINGLE)
 						e3:SetProperty(EFFECT_FLAG_CANNOT_DISABLE)

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Barrel Dragon the Machine Dragon  (ID: 100268005)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Barrel Dragon the Machine Dragon  (ID: 27855495)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Machine
@@ -10,12 +10,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- If you control no monsters, you can Normal Summon this card without Tributing. You can only use each
--- of the following effects of "Barrel Dragon the Machine Dragon" once per turn. During your Main
--- Phase: You can add 1 DARK Machine monster from your Deck to your hand, except "Barrel Dragon the
--- Machine Dragon". During the Battle Phase, if this card is in your GY because it was sent there from
--- the field this turn (Quick Effect): You can Special Summon it, and if you do, toss a coin 3 times,
--- then you can destroy monsters on the field up to the number of heads.
+-- If you control no monsters, you can Normal Summon this card without Tributing.
+-- You can only use each of the following effects of "Barrel Dragon the Machine Dragon" once per turn.
+-- During your Main Phase: You can add 1 DARK Machine monster from your Deck to your hand, except
+-- "Barrel Dragon the Machine Dragon".
+-- During the Battle Phase, if this card is in your GY because it was sent there from the field this
+-- turn (Quick Effect): You can Special Summon it, and if you do, toss a coin 3 times, then you can
+-- destroy monsters on the field up to the number of heads.
 --[[ __CARD_HEADER_END__ ]]
 
 --機械龍－リボルバー・ドラゴン

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Pritima the Infinity Cubic Vessel  (ID: 100272001)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Pritima the Infinity Cubic Vessel  (ID: 65506471)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Machine
@@ -12,11 +12,13 @@
 --
 -- Effect Text:
 -- Once per turn, during the Battle Phase (Quick Effect): You can Fusion Summon 1 "Cubic" Fusion
--- Monster from your Extra Deck, using monsters from your hand or field. You can only use each of the
--- following effects of "Pritima the Infinity Cubic Vessel" once per turn, also you cannot Special
--- Summon from the Extra Deck the turn you activate either effect, except Fusion Monsters. During your
--- Main Phase: You can Special Summon this card from your hand. If this card is Normal or Special
--- Summoned: You can discard 1 card; add up to 2 "Cubic" Spells/Traps from your Deck to your hand.
+-- Monster from your Extra Deck, using monsters from your hand or field.
+-- You can only use each of the following effects of "Pritima the Infinity Cubic Vessel" once per turn,
+-- also you cannot Special Summon from the Extra Deck the turn you activate either effect, except
+-- Fusion Monsters.
+-- During your Main Phase: You can Special Summon this card from your hand.
+-- If this card is Normal or Special Summoned: You can discard 1 card; add up to 2 "Cubic" Spells/Traps
+-- from your Deck to your hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --無窮方界器プリティマ

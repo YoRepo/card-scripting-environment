@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:52
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Neo-Spacian Marine Dolphin  (ID: 78734254)
 -- Type: Monster / Effect / Fusion
@@ -22,6 +22,7 @@
 
 --N・マリン・ドルフィン
 function c78734254.initial_effect(c)
+	aux.AddCodeList(c,17955766)
 	c:EnableReviveLimit()
 	--cannot special summon
 	local e1=Effect.CreateEffect(c)

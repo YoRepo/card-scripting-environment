@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Chaospawn Bishop  (ID: 101306089)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Chaospawn Bishop  (ID: 24780790)
 -- Type: Monster / Effect / Tuner
 -- Attribute: DARK
 -- Race: Fiend
@@ -11,11 +11,12 @@
 -- Scope: TCG
 --
 -- Effect Text:
--- If this card you control would be used as Synchro Material, you can treat it as a non-Tuner. If this
--- card is Normal or Special Summoned: You can Special Summon 1 "Chaospawn Bishop" from your hand,
--- Deck, or GY, and if you do, it becomes LIGHT, also for the rest of this turn, you cannot Special
--- Summon, except LIGHT or DARK monsters, and you cannot Special Summon from the Extra Deck, except
--- Synchro Monsters. You can only use this effect of "Chaospawn Bishop" once per turn.
+-- If this card you control would be used as Synchro Material, you can treat it as a non-Tuner.
+-- If this card is Normal or Special Summoned: You can Special Summon 1 "Chaospawn Bishop" from your
+-- hand, Deck, or GY, and if you do, it becomes LIGHT, also for the rest of this turn, you cannot
+-- Special Summon, except LIGHT or DARK monsters, and you cannot Special Summon from the Extra Deck,
+-- except Synchro Monsters.
+-- You can only use this effect of "Chaospawn Bishop" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Chaospawn Bishop

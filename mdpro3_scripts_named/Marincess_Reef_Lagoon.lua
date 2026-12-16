@@ -1,18 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Marincess Reef Lagoon  (ID: 100272031)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Marincess Reef Lagoon  (ID: 92322106)
 -- Type: Spell / Continuous
 -- Setcode: 0x12b
 -- Scope: OCG
 --
 -- Effect Text:
--- When this card is activated: You can add 1 WATER Cyberse monster from your Deck to your hand. Once
--- per turn, during your opponent's End Phase: You can shuffle up to 3 WATER monsters from your GY
--- and/or banishment into the Deck. You can send this face-up card to the GY; Ritual Summon 1 WATER
--- Cyberse Ritual Monster from your hand, by banishing WATER monsters from your GY whose total Levels
--- equal or exceed the Level of the Ritual Monster. You can only activate 1 "Marincess Reef Lagoon" per
--- turn.
+-- When this card is activated: You can add 1 WATER Cyberse monster from your Deck to your hand.
+-- Once per turn, during your opponent's End Phase: You can shuffle up to 3 WATER monsters from your GY
+-- and/or banishment into the Deck.
+-- You can send this face-up card to the GY; Ritual Summon 1 WATER Cyberse Ritual Monster from your
+-- hand, by banishing WATER monsters from your GY whose total Levels equal or exceed the Level of the
+-- Ritual Monster.
+-- You can only activate 1 "Marincess Reef Lagoon" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --海晶乙女の礁湖
@@ -79,6 +80,7 @@ function s.tdop(e,tp,eg,ep,ev,re,r,rp)
 	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_TODECK)
 	local g=Duel.SelectMatchingCard(tp,aux.NecroValleyFilter(s.tdfilter),tp,LOCATION_GRAVE+LOCATION_REMOVED,0,1,3,nil)
 	if g:GetCount()>0 then
+		Duel.HintSelection(g)
 		Duel.SendtoDeck(g,nil,SEQ_DECKSHUFFLE,REASON_EFFECT)
 	end
 end

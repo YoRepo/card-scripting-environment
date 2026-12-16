@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Counter Spell "Negate Attack"  (ID: 100200298)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Counter Spell "Negate Attack"  (ID: 88421252)
 -- Type: Spell / Quick-Play
 -- Scope: OCG
 --

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Angelechy Castellan  (ID: 101306090)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Angelechy Castellan  (ID: 50284408)
 -- Type: Monster / Effect / Synchro
 -- Attribute: LIGHT
 -- Race: Fairy
@@ -13,10 +13,11 @@
 -- Effect Text:
 -- 1 Tuner + 1+ non-Tuners
 -- You can target 1 opponent's monster in this card's adjacent column, or 1 card in your opponent's
--- Spell & Trap Zone that is 2 columns away from this card's; banish that card. If this card is placed
--- in the Spell & Trap Zone as a Continuous Spell: You can send 1 "Angelechy" card from your Deck to
--- the GY. You can only use each of the preceding effects of "Angelechy Castellan" once per turn. While
--- this card is treated as a Continuous Spell, each player can only activate 1 card or effect per
+-- Spell & Trap Zone that is 2 columns away from this card's; banish that card.
+-- If this card is placed in the Spell & Trap Zone as a Continuous Spell: You can send 1 "Angelechy"
+-- card from your Deck to the GY.
+-- You can only use each of the preceding effects of "Angelechy Castellan" once per turn.
+-- While this card is treated as a Continuous Spell, each player can only activate 1 card or effect per
 -- Chain.
 --[[ __CARD_HEADER_END__ ]]
 

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: King of Beasts, Risen from the Valley of Flames  (ID: 101307048)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: King of Beasts, Risen from the Valley of Flames  (ID: 59128241)
 -- Type: Monster / Effect / Link
 -- Attribute: FIRE
 -- Race: Cyberse
@@ -14,11 +14,11 @@
 -- Effect Text:
 -- 3 FIRE Effect Monsters
 -- (This card is always treated as "Salamangreat Heatleo".)
--- Face-up monsters on the field become FIRE. During the Main Phase, if this card was Link Summoned
--- using "Salamangreat Heatleo" (Quick Effect): You can target 1 card your opponent controls; shuffle
--- it into the Deck, then you can make the ATK of 1 FIRE monster your opponent controls become the ATK
--- of 1 monster in your GY. You can only use this effect of "King of Beasts, Risen from the Valley of
--- Flames" once per turn.
+-- Face-up monsters on the field become FIRE.
+-- During the Main Phase, if this card was Link Summoned using "Salamangreat Heatleo" (Quick Effect):
+-- You can target 1 card your opponent controls; shuffle it into the Deck, then you can make the ATK of
+-- 1 FIRE monster your opponent controls become the ATK of 1 monster in your GY.
+-- You can only use this effect of "King of Beasts, Risen from the Valley of Flames" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --炎の平原を駆け抜ける百獣の王

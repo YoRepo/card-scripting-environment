@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Heretic Eradicator  (ID: 101307021)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Heretic Eradicator  (ID: 30316053)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Warrior
@@ -14,8 +14,9 @@
 -- opponent has 4 or more monsters that cannot be Normal Summoned/Set in their face-up field, GY,
 -- and/or banishment (Quick Effect): You can negate the Summon, and if you do, destroy that monster,
 -- and if you do that, Special Summon this card (while you control no monsters, this effect and its
--- activation cannot be negated). You can send this card from the field to the GY; halve the ATK of 1
--- monster on the field. You can only use each effect of "Heretic Eradicator" once per turn.
+-- activation cannot be negated).
+-- You can send this card from the field to the GY; halve the ATK of 1 monster on the field.
+-- You can only use each effect of "Heretic Eradicator" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --災禍の根絶者

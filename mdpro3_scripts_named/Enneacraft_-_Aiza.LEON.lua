@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Enneacraft - Aiza.LEON  (ID: 82359538)
 -- Type: Monster / Effect / Flip / Pendulum
@@ -189,8 +189,9 @@ function s.spop(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.thcon(e,tp,eg,ep,ev,re,r,rp)
+	if ev<2 then return false end
 	local te,p=Duel.GetChainInfo(ev-1,CHAININFO_TRIGGERING_EFFECT,CHAININFO_TRIGGERING_PLAYER)
-	return te and te:GetHandlerPlayer()==tp and ep~=tp and e:GetHandler():IsFacedown()
+	return te and p==tp and ep~=tp and e:GetHandler():IsFacedown()
 end
 function s.thcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return true end

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ghostrick Lich  (ID: 100272050)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ghostrick Lich  (ID: 92600528)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Zombie
@@ -11,11 +11,12 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be Normal Summoned, unless you control a "Ghostrick" monster. If this card is Normal Summoned
--- or flipped face-up: Set 1 "Ghostrick" Quick-Play Spell or "Ghostrick" Normal Trap from your Deck (it
--- can be activated this turn), also you cannot Special Summon for the rest of this turn, except DARK
--- monsters. You can only use this effect of "Ghostrick Lich" once per turn. Once per turn: You can
--- change this card to face-down Defense Position.
+-- Cannot be Normal Summoned, unless you control a "Ghostrick" monster.
+-- If this card is Normal Summoned or flipped face-up: Set 1 "Ghostrick" Quick-Play Spell or
+-- "Ghostrick" Normal Trap from your Deck (it can be activated this turn), also you cannot Special
+-- Summon for the rest of this turn, except DARK monsters.
+-- You can only use this effect of "Ghostrick Lich" once per turn.
+-- Once per turn: You can change this card to face-down Defense Position.
 --[[ __CARD_HEADER_END__ ]]
 
 --ゴーストリック・リッチー

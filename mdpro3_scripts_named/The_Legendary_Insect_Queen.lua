@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: The Legendary Insect Queen  (ID: 101307036)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: The Legendary Insect Queen  (ID: 26311506)
 -- Type: Monster / Effect / Fusion
 -- Attribute: EARTH
 -- Race: Insect
@@ -12,10 +12,13 @@
 -- Effect Text:
 -- 2 monsters that mention "Dark Time Wizard", and/or Level 1 EARTH Tokens
 -- Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) by Tributing the above
--- monsters. You can only Special Summon "The Legendary Insect Queen" once per turn this way, no matter
--- which method you use. If this card is Special Summoned: You can add up to 2 cards that mention "Dark
--- Time Wizard" from your GY and/or banishment to your hand. Your opponent cannot target other cards
--- you control that mention "Dark Time Wizard" with card effects.
+-- monsters.
+-- You can only Special Summon "The Legendary Insect Queen" once per turn this way, no matter which
+-- method you use.
+-- If this card is Special Summoned: You can add up to 2 cards that mention "Dark Time Wizard" from
+-- your GY and/or banishment to your hand.
+-- Your opponent cannot target other cards you control that mention "Dark Time Wizard" with card
+-- effects.
 --[[ __CARD_HEADER_END__ ]]
 
 --幻のインセクト女王

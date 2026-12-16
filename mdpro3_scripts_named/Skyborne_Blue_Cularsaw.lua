@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Skyborne Blue Cularsaw  (ID: 101306087)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Skyborne Blue Cularsaw  (ID: 51307986)
 -- Type: Monster / Effect / Fusion
 -- Attribute: DARK
 -- Race: Warrior
@@ -13,9 +13,10 @@
 -- 1 Level 8 or higher DARK monster + 1 Warrior monster
 -- If this card is Fusion Summoned: You can equip 1 Warrior monster from your GY or banishment, or 1
 -- monster from your opponent's GY or banishment, to this card as an Equip Spell that gives it 500
--- ATK/DEF. When your opponent activates a Spell/Trap Card or effect (Quick Effect): You can send 1
--- Equip Card you control to the GY; negate the activation. You can only use each effect of "Skyborne
--- Blue Cularsaw" once per turn.
+-- ATK/DEF.
+-- When your opponent activates a Spell/Trap Card or effect (Quick Effect): You can send 1 Equip Card
+-- you control to the GY; negate the activation.
+-- You can only use each effect of "Skyborne Blue Cularsaw" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Skyborne Blue Cularsaw

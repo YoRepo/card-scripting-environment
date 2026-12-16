@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: test-release.cdb
 -- Card: Time Chain  (ID: 100275005)
 -- Type: Trap / Continuous
@@ -10,8 +10,8 @@
 -- your monster is targeted for an attack: Neither battling monster can be destroyed by that battle,
 -- also banish them after damage calculation until their controller's ② Standby Phase. Negate the
 -- activated effects of monsters with the same original name as monsters that are currently banished by
--- this card's effect. During your Draw Phase, instead of conducting your normal draw: You can add 1
--- monster from your Deck to your hand.
+-- this card's effect. During your Draw Phase, before you draw: You can give up your normal draw this
+-- turn, and if you do, add 1 monster from your Deck to your hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --時空鎖

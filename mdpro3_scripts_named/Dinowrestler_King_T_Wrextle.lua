@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:52
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Dinowrestler King T Wrextle  (ID: 77967790)
 -- Type: Monster / Effect / Link
@@ -85,6 +85,7 @@ function c77967790.atkop(e,tp,eg,ep,ev,re,r,rp)
 		local e1=Effect.CreateEffect(c)
 		e1:SetType(EFFECT_TYPE_FIELD)
 		e1:SetCode(EFFECT_CANNOT_ATTACK)
+		e1:SetProperty(EFFECT_FLAG_IGNORE_IMMUNE)
 		e1:SetTargetRange(0,LOCATION_MZONE)
 		e1:SetLabel(fid)
 		e1:SetLabelObject(tc)

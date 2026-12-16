@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:51
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Ascator, Dawnwalker  (ID: 71821687)
 -- Type: Monster / Effect
@@ -22,7 +22,7 @@ function c71821687.initial_effect(c)
 	--special summon (self)
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(71821687,0))
-	e1:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES)
+	e1:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_DECK_SPSUMMON)
 	e1:SetType(EFFECT_TYPE_IGNITION)
 	e1:SetRange(LOCATION_HAND)
 	e1:SetCountLimit(1,71821687)

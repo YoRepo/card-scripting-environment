@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Salamangreat Gearblade  (ID: 101307063)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Salamangreat Gearblade  (ID: 45227328)
 -- Type: Spell / Equip
 -- Setcode: 0x119
 -- Scope: OCG
@@ -9,8 +9,9 @@
 -- Effect Text:
 -- Special Summon 1 "Salamangreat" monster from your hand or GY, and if you do, equip this card to it.
 -- You can send 1 "Salamangreat" monster from your Deck to the GY; the equipped monster gains ATK equal
--- to the sent monster's Level x 300. If this card is in your GY: You can shuffle 3 "Salamangreat"
--- cards from your GY into the Deck, except Equip Spells, and if you do, add this card to your hand.
+-- to the sent monster's Level x 300.
+-- If this card is in your GY: You can shuffle 3 "Salamangreat" cards from your GY into the Deck,
+-- except Equip Spells, and if you do, add this card to your hand.
 -- You can only use each effect of "Salamangreat Gearblade" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 

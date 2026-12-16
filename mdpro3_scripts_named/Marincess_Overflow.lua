@@ -1,17 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Marincess Overflow  (ID: 100272032)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Marincess Overflow  (ID: 29711214)
 -- Type: Trap
 -- Setcode: 0x12b
 -- Scope: OCG
 --
 -- Effect Text:
 -- Target Spells/Traps on the field up to the number of "Marincess" Link Monsters you control; destroy
--- them. You can banish this card from your GY; send 1 Link-3 or higher "Marincess" Link Monster Card
--- you control to the GY, then you can Special Summon 1 WATER Cyberse Ritual Monster from your hand or
--- GY (this is treated as a Ritual Summon). If you control a Link-3 or higher "Marincess" Link Monster,
--- you can activate this card from your hand.
+-- them.
+-- You can banish this card from your GY; send 1 Link-3 or higher "Marincess" Link Monster Card you
+-- control to the GY, then you can Special Summon 1 WATER Cyberse Ritual Monster from your hand or GY
+-- (this is treated as a Ritual Summon).
+-- If you control a Link-3 or higher "Marincess" Link Monster, you can activate this card from your
+-- hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --海晶乙女神流
@@ -68,7 +70,8 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.tgfilter(c)
-	return c:IsFaceupEx() and c:IsSetCard(0x12b) and c:IsLinkAbove(3) and c:IsAllCardTypes(TYPE_LINK+TYPE_MONSTER)
+	return c:IsFaceup() and c:IsSetCard(0x12b) and c:IsLinkAbove(3) and c:IsAllCardTypes(TYPE_LINK+TYPE_MONSTER)
+		and c:IsAbleToGrave()
 end
 function s.tgtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.tgfilter,tp,LOCATION_ONFIELD,0,1,nil) end

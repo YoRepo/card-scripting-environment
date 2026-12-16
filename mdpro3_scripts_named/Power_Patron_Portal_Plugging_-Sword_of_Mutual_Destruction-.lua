@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Power Patron Portal Plugging -Sword of Mutual Destruction-  (ID: 101307060)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Power Patron Portal Plugging -Sword of Mutual Destruction-  (ID: 56349876)
 -- Type: Spell
 -- Setcode: 0x1ce
 -- Scope: OCG
@@ -9,10 +9,11 @@
 -- Effect Text:
 -- Discard 1 "Power Patron" card; place 1 "Power Patron" Pendulum Monster from your Extra Deck in your
 -- Pendulum Zone, then if it is a Fusion Monster, you can place 1 "Power Patron" Pendulum Monster from
--- your Deck in your Pendulum Zone. If you control a "Power Patron" monster: You can banish this card
--- from your GY, then target 1 face-up monster on the field; it gains 1500 ATK, also it cannot attack
--- this turn. You can only use each effect of "Power Patron Portal Plugging -Sword of Mutual
--- Destruction-" once per turn.
+-- your Deck in your Pendulum Zone.
+-- If you control a "Power Patron" monster: You can banish this card from your GY, then target 1
+-- face-up monster on the field; it gains 1500 ATK, also it cannot attack this turn.
+-- You can only use each effect of "Power Patron Portal Plugging -Sword of Mutual Destruction-" once
+-- per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --獄神封門－共滅の剣－

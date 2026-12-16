@@ -1,16 +1,16 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Elegant Tri-Mirror  (ID: 101307053)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Elegant Tri-Mirror  (ID: 21899906)
 -- Type: Spell
 -- Scope: OCG
 --
 -- Effect Text:
 -- Add 1 "Harpie" monster from your Deck to your hand, then if only your opponent controls a monster,
--- you can Special Summon 1 "Harpie Lady", or 1 monster that mentions it, from your hand or GY. You can
--- banish this card from your GY; Fusion Summon 1 EARTH or WIND Fusion Monster from your Extra Deck,
--- using monsters from your hand or field. You can only use each effect of "Elegant Tri-Mirror" once
--- per turn.
+-- you can Special Summon 1 "Harpie Lady", or 1 monster that mentions it, from your hand or GY.
+-- You can banish this card from your GY; Fusion Summon 1 EARTH or WIND Fusion Monster from your Extra
+-- Deck, using monsters from your hand or field.
+-- You can only use each effect of "Elegant Tri-Mirror" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --華麗なる三面鏡
