@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: test-release.cdb
--- Card: Buster Blader, the One Who Surpasses the Limits  (ID: 100273001)
+-- Card: Buster Blader, the Breaker of Limits  (ID: 100273001)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Warrior
@@ -13,8 +13,8 @@
 -- Effect Text:
 -- If this card is in your hand or GY: You can discard 1 Spell; Special Summon this card, and if you
 -- do, its name becomes "Buster Blader", also banish it when it leaves the field. You can only use this
--- effect of "Buster Blader, the One Who Surpasses the Limits" once per turn. Gains 500 ATK for each
--- Attack Position monster your opponent controls. When this card destroys a monster by battle: You can
+-- effect of "Buster Blader, the Breaker of Limits" once per turn. Gains 500 ATK for each Attack
+-- Position monster your opponent controls. When this card destroys a monster by battle: You can
 -- discard 1 card; Special Summon that monster to your field.
 --[[ __CARD_HEADER_END__ ]]
 

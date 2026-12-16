@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Zapper Shrimp  (ID: 92744676)
 -- Type: Monster / Effect / Tuner / Synchro
@@ -31,6 +31,7 @@ function s.initial_effect(c)
 	e1:SetType(EFFECT_TYPE_SINGLE+EFFECT_TYPE_TRIGGER_O)
 	e1:SetProperty(EFFECT_FLAG_CARD_TARGET+EFFECT_FLAG_DELAY)
 	e1:SetCode(EVENT_SPSUMMON_SUCCESS)
+	e1:SetCountLimit(1,id)
 	e1:SetCost(s.spcost1)
 	e1:SetTarget(s.destg)
 	e1:SetOperation(s.desop)

@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:45
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: The First Darklord  (ID: 4167084)
 -- Type: Monster / Effect / Fusion
@@ -23,6 +23,7 @@
 
 --黎明の堕天使ルシフェル
 function c4167084.initial_effect(c)
+	aux.AddCodeList(c,25451652)
 	--fusion material
 	c:EnableReviveLimit()
 	aux.AddFusionProcFunRep(c,c4167084.ffilter,3,true)

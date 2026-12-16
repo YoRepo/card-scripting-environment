@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Archidux, the Squid Sorcerer  (ID: 101306086)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Archidux, the Squid Sorcerer  (ID: 24902348)
 -- Type: Monster / Effect / Link
 -- Attribute: WATER
 -- Race: Aqua
@@ -13,11 +13,12 @@
 -- Effect Text:
 -- 2 WATER monsters
 -- You can send 1 card you control to the GY; all WATER monsters you control gain 500 ATK/DEF this
--- turn. If a WATER Link Monster(s) you control is destroyed by an opponent's card effect, while this
--- card is in your GY (except during the Damage Step): You can banish this card, then target 1 of those
+-- turn.
+-- If a WATER Link Monster(s) you control is destroyed by an opponent's card effect, while this card is
+-- in your GY (except during the Damage Step): You can banish this card, then target 1 of those
 -- destroyed monsters; Special Summon 1 WATER monster from your hand or GY, with a Level less than or
--- equal to that monster's Link Rating. You can only use each effect of "Archidux, the Squid Sorcerer"
--- once per turn.
+-- equal to that monster's Link Rating.
+-- You can only use each effect of "Archidux, the Squid Sorcerer" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Archidux, the Squid Sorcerer

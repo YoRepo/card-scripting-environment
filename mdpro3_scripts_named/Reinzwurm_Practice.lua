@@ -1,17 +1,18 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Practice  (ID: 101307058)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Practice  (ID: 83566162)
 -- Type: Spell
--- Setcode: 0x2f1
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- Add 2 "Reindsurm" monsters from your Deck to your hand, then send 1 card from your hand to the GY,
+-- Add 2 "Reinzwurm" monsters from your Deck to your hand, then send 1 card from your hand to the GY,
 -- then if your opponent has a Dragon monster in their field or GY, you can add 1 Insect monster from
--- your GY to your hand. If you Ritual Summon an Insect monster(s) while this card is in your GY: You
--- can banish this card; place 1 "Reindsurm" Field Spell from your Deck face-up on your field. You can
--- only use each effect of "Reindsurm Practice" once per turn.
+-- your GY to your hand.
+-- If you Ritual Summon an Insect monster(s) while this card is in your GY: You can banish this card;
+-- place 1 "Reinzwurm" Field Spell from your Deck face-up on your field.
+-- You can only use each effect of "Reinzwurm Practice" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --角竜の修練
@@ -42,7 +43,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 function s.thfilter(c)
-	return c:IsSetCard(0x2f1) and c:IsAbleToHand() and c:IsType(TYPE_MONSTER)
+	return c:IsSetCard(0x1f3) and c:IsAbleToHand() and c:IsType(TYPE_MONSTER)
 end
 function s.target(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,2,nil) end
@@ -87,7 +88,7 @@ function s.ftcon(e,tp,eg,ep,ev,re,r,rp)
 	return eg:IsExists(s.cfilter,1,nil,tp)
 end
 function s.stfilter(c,tp)
-	return c:IsSetCard(0x2f1) and c:IsType(TYPE_FIELD) and not c:IsForbidden() and c:CheckUniqueOnField(tp)
+	return c:IsSetCard(0x1f3) and c:IsType(TYPE_FIELD) and not c:IsForbidden() and c:CheckUniqueOnField(tp)
 end
 function s.fttg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.stfilter,tp,LOCATION_DECK,0,1,nil,tp) end

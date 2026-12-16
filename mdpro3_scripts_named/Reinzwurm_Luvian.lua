@@ -1,28 +1,29 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Amurusa  (ID: 101307024)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Luvian  (ID: 66589510)
 -- Type: Monster / Effect / Ritual
--- Attribute: WIND
+-- Attribute: WATER
 -- Race: Insect
 -- Level: 4
--- ATK 1000 | DEF 2200
--- Setcode: 0x2f1
+-- ATK 1900 | DEF 1100
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- You can Ritual Summon this card with "Reindsurm Conquest". If this card is Ritual Summoned: You can
--- add 2 non-WIND "Reindsurm" monsters from your Deck to your hand. If this card is sent to the GY,
--- except by battle (except during the Damage Step): You can Ritual Summon 1 Insect Ritual Monster from
--- your hand, by Tributing monsters from your hand or field, and/or shuffling Insect and/or Dragon
--- monsters from your GY into the Deck, whose total Levels equal or exceed its Level. You can only use
--- each effect of "Reindsurm Amurusa" once per turn.
+-- You can Ritual Summon this card with "Reinzwurm Conquest".
+-- If this card is Ritual Summoned: You can add 2 "Reinzwurm" Spells/Traps from your Deck to your hand.
+-- If this card is sent to the GY, except by battle (except during the Damage Step): You can Ritual
+-- Summon 1 Insect Ritual Monster from your hand, by Tributing monsters from your hand or field, and/or
+-- shuffling Insect and/or Dragon monsters from your GY into the Deck, whose total Levels equal or
+-- exceed its Level.
+-- You can only use each effect of "Reinzwurm Luvian" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
---リインゼルム・アムルサ
+--リインゼルム・ルヴィアン
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,101307055)
+	aux.AddCodeList(c,84788710)
 	c:EnableReviveLimit()
 	--to hand
 	local e1=Effect.CreateEffect(c)
@@ -53,8 +54,7 @@ function s.thcon(e,tp,eg,ep,ev,re,r,rp)
 	return e:GetHandler():IsSummonType(SUMMON_TYPE_RITUAL)
 end
 function s.thfilter(c)
-	return not c:IsAttribute(ATTRIBUTE_WIND) and c:IsSetCard(0x2f1)
-		and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
+	return c:IsSetCard(0x1f3) and c:IsType(TYPE_SPELL+TYPE_TRAP) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,2,nil) end

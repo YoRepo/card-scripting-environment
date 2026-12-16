@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Invoked Magistus Omega  (ID: 38423248)
 -- Type: Monster / Effect / Fusion
@@ -51,6 +51,12 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 s.material_type=TYPE_FUSION+TYPE_SYNCHRO+TYPE_XYZ+TYPE_LINK
+function s.sfcfilter(c,fc)
+	return c:IsFusionCode(86120751) or c:CheckFusionSubstitute(fc)
+end
+function s.synchro_fusion_check(tp,sg,fc)
+	return aux.gffcheck(sg,s.sfcfilter,fc,Card.IsFusionType,TYPE_SYNCHRO)
+end
 function s.rmfilter(c,tp)
 	return c:IsType(TYPE_FUSION+TYPE_SYNCHRO+TYPE_XYZ+TYPE_LINK)
 		and c:IsAbleToRemove()

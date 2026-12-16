@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Final Journey of the Soul  (ID: 100268025)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Final Journey of the Soul  (ID: 85121747)
 -- Type: Trap
 -- Scope: OCG
 --
@@ -9,10 +9,11 @@
 -- When your opponent activates a card or effect that includes an effect that Special Summons a Monster
 -- Card(s) from the GY: Negate that effect, and if you do, Special Summon 1 monster from your
 -- opponent's GY to their field, then send any number of face-up monsters they control to the GY whose
--- total ATK equal 6000 or less. If this card is banished: You can add it to your hand, then
--- immediately after this effect resolves (except during the Damage Step), you can Normal Summon 1
--- monster from your hand that requires 1 or more Tributes without Tributing. You can only use each
--- effect of "Final Journey of the Soul" once per turn.
+-- total ATK equal 6000 or less.
+-- If this card is banished: You can add it to your hand, then immediately after this effect resolves
+-- (except during the Damage Step), you can Normal Summon 1 monster from your hand that requires 1 or
+-- more Tributes without Tributing.
+-- You can only use each effect of "Final Journey of the Soul" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --魂への引導

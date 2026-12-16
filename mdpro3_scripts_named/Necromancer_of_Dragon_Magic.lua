@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Necromancer of Dragon Magic  (ID: 101307050)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Necromancer of Dragon Magic  (ID: 22011594)
 -- Type: Monster / Effect / Link
 -- Attribute: WIND
 -- Race: Dragon
@@ -16,8 +16,8 @@
 -- Monster in your GY whose name is mentioned on the revealed monster, and this card's name becomes
 -- that monster's (until the End Phase), then you can Fusion Summon the revealed Fusion Monster, by
 -- banishing its materials from your hand, field, and/or GY, also you cannot Special Summon from the
--- Extra Deck for the rest of this turn, except Fusion Monsters. You can only use this effect of
--- "Necromancer of Dragon Magic" once per turn.
+-- Extra Deck for the rest of this turn, except Fusion Monsters.
+-- You can only use this effect of "Necromancer of Dragon Magic" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --竜魔導の降霊師

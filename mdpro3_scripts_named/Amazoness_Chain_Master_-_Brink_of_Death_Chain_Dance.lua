@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Amazoness Chain Master - Brink of Death Chain Dance  (ID: 101307005)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Amazoness Chain Master - Brink of Death Chain Dance  (ID: 17223202)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Warrior
@@ -14,8 +14,9 @@
 -- If this card is sent to the GY and you have another "Amazoness" monster in your GY: You can pay 1000
 -- LP; your opponent can choose 1 Level 10 monster in their Deck or Extra Deck, and if they do, you can
 -- Special Summon it to your field, ignoring its Summoning conditions, but neither player can activate
--- its effects this turn. If they do not, you discard 1 random card from their hand. You can only use
--- this effect of "Amazoness Chain Master - Brink of Death Chain Dance" once per turn.
+-- its effects this turn.
+-- If they do not, you discard 1 random card from their hand.
+-- You can only use this effect of "Amazoness Chain Master - Brink of Death Chain Dance" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --アマゾネスの鎖使い－死に際の鎖舞い－

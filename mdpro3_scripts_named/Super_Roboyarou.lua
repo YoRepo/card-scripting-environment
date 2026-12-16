@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:43
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Super Roboyarou  (ID: 1412158)
 -- Type: Monster / Effect / Fusion
@@ -19,6 +19,7 @@
 
 --レアメタル・ナイト
 function c1412158.initial_effect(c)
+	aux.AddCodeList(c,75923050)
 	--fusion material
 	c:EnableReviveLimit()
 	aux.AddFusionProcCode2(c,92421852,38916461,true,true)

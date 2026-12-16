@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Omega Vidolium the Power Patron of Heaven's End  (ID: 101307035)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Omega Vidolium the Power Patron of Heaven's End  (ID: 90917401)
 -- Type: Monster / Effect / Fusion / Pendulum
 -- Attribute: DARK
 -- Race: Dragon
@@ -20,11 +20,12 @@
 -- ----------------------------------------
 -- [ Monster Effect ]
 -- 3 monsters Special Summoned from the Extra Deck with 3000 or more ATK
--- Must first be Fusion Summoned. Unaffected by card effects, except "Power Patron" cards'. When your
--- opponent activates a monster effect while they control 2 or more monsters with the same Type as that
--- monster (Quick Effect): You can banish (face-down) the top 3 cards of your Deck; negate the
--- activation, and if you do, banish that monster face-down. Once per turn, during your Standby Phase:
--- Place this card in your Pendulum Zone.
+-- Must first be Fusion Summoned.
+-- Unaffected by card effects, except "Power Patron" cards'.
+-- When your opponent activates a monster effect while they control 2 or more monsters with the same
+-- Type as that monster (Quick Effect): You can banish (face-down) the top 3 cards of your Deck; negate
+-- the activation, and if you do, banish that monster face-down.
+-- Once per turn, during your Standby Phase: Place this card in your Pendulum Zone.
 --[[ __CARD_HEADER_END__ ]]
 
 --終天獄神Ωヴィードリウム

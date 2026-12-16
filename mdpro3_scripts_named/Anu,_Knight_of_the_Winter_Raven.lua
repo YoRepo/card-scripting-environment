@@ -1,22 +1,22 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Anu, Knight of the Winter Raven  (ID: 101307011)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Anu, Knight of the Winter Raven  (ID: 16389132)
 -- Type: Monster / Effect / Tuner
 -- Attribute: LIGHT
 -- Race: Illusion
 -- Level: 4
 -- ATK 1400 | DEF 900
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
 -- You can reveal this card in your hand; Special Summon 1 "Winter Raven" monster from your hand,
--- except "Anu, Knight of the Winter Raven". During the Main Phase (Quick Effect): You can target 1
--- "Winter Raven" monster you control; place it face-up in its owner's Spell & Trap Zone as a
--- Continuous Spell, and if you do, Special Summon 1 "Winter Raven" monster from your hand or GY,
--- except "Anu, Knight of the Winter Raven". You can only use each effect of "Anu, Knight of the Winter
--- Raven" once per turn.
+-- except "Anu, Knight of the Winter Raven".
+-- During the Main Phase (Quick Effect): You can target 1 "Winter Raven" monster you control; place it
+-- face-up in its owner's Spell & Trap Zone as a Continuous Spell, and if you do, Special Summon 1
+-- "Winter Raven" monster from your hand or GY, except "Anu, Knight of the Winter Raven".
+-- You can only use each effect of "Anu, Knight of the Winter Raven" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --白鴉の騎士アン
@@ -52,7 +52,7 @@ function s.spcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return not e:GetHandler():IsPublic() end
 end
 function s.hspfilter(c,e,tp)
-	return not c:IsCode(id) and c:IsSetCard(0x2f2) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return not c:IsCode(id) and c:IsSetCard(0x1f1) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0
@@ -74,12 +74,12 @@ end
 function s.filter(c,tp)
 	local r=LOCATION_REASON_TOFIELD
 	if not c:IsControler(c:GetOwner()) then r=LOCATION_REASON_CONTROL end
-	return c:IsType(TYPE_MONSTER) and c:IsSetCard(0x2f2)
+	return c:IsType(TYPE_MONSTER) and c:IsSetCard(0x1f1)
 		and c:IsFaceupEx() and Duel.GetLocationCount(c:GetOwner(),LOCATION_SZONE,tp,r)>0
 		and Duel.GetMZoneCount(tp,c)>0
 end
 function s.spfilter(c,e,tp)
-	return not c:IsCode(id) and c:IsSetCard(0x2f2) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return not c:IsCode(id) and c:IsSetCard(0x1f1) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.sptg2(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
 	if chkc then return chkc:IsLocation(LOCATION_MZONE) and s.filter(chkc,tp) and chkc:IsControler(tp) end

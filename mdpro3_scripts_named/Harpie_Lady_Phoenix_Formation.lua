@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Harpie Lady Phoenix Formation  (ID: 86308219)
 -- Type: Spell
@@ -17,7 +17,7 @@
 
 --ハーピィ・レディ －鳳凰の陣－
 function c86308219.initial_effect(c)
-	aux.AddCodeList(c,12206212)
+	aux.AddCodeList(c,76812113,12206212)
 	--Activate
 	local e1=Effect.CreateEffect(c)
 	e1:SetCategory(CATEGORY_DESTROY+CATEGORY_DAMAGE)

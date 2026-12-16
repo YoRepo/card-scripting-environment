@@ -1,22 +1,25 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Evil Dragon Cards - Earth Dragon  (ID: 100268013)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Evil Dragon Cards - Earth Dragon  (ID: 88300002)
 -- Type: Monster / Effect / Special Summon
 -- Attribute: EARTH
 -- Race: Dragon
 -- Level: 4
 -- ATK 1200 | DEF 2000
--- Setcode: 0x2ee
+-- Setcode: 0x1ee
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be Normal Summoned/Set. Must first be Special Summoned (from your hand) by revealing 3 EARTH
--- monsters in your hand, including this card. You can reveal this card in your hand; add 1 "Dragon
--- Card" card from your Deck to your hand, then discard 1 card. When your opponent activates a monster
--- effect on the field (Quick Effect): You can negate that effect, then if a WATER monster is on the
--- field, this card cannot be destroyed by battle or card effects this turn. You can only use each
--- effect of "Evil Dragon Cards - Earth Dragon" once per turn.
+-- Cannot be Normal Summoned/Set.
+-- Must first be Special Summoned (from your hand) by revealing 3 EARTH monsters in your hand,
+-- including this card.
+-- You can reveal this card in your hand; add 1 "Dragon Card" card from your Deck to your hand, then
+-- discard 1 card.
+-- When your opponent activates a monster effect on the field (Quick Effect): You can negate that
+-- effect, then if a WATER monster is on the field, this card cannot be destroyed by battle or card
+-- effects this turn.
+-- You can only use each effect of "Evil Dragon Cards - Earth Dragon" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --魔の龍札－土龍

@@ -1,16 +1,17 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: The Pyramid of Kepher  (ID: 101307068)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: The Pyramid of Kepher  (ID: 17993053)
 -- Type: Spell
 -- Scope: OCG
 --
 -- Effect Text:
 -- Send 1 Zombie Ritual Monster from your Deck to the GY; place 1 Field Spell from your Deck or GY
 -- face-up on your field, also you cannot activate non-Zombie monster effects for the rest of this turn
--- after this card resolves. If your opponent controls an Effect Monster: You can banish this card from
--- your GY, then target 1 Ritual Monster in your GY; add it to your hand. You can only use each effect
--- of "The Pyramid of Kepher" once per turn.
+-- after this card resolves.
+-- If your opponent controls an Effect Monster: You can banish this card from your GY, then target 1
+-- Ritual Monster in your GY; add it to your hand.
+-- You can only use each effect of "The Pyramid of Kepher" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --ケペルの金字塔

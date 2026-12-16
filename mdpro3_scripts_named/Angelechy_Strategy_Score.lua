@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Angelechy Strategy Score  (ID: 101306092)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Angelechy Strategy Score  (ID: 13068112)
 -- Type: Spell
 -- Setcode: 0x1e2
 -- Scope: TCG
@@ -9,10 +9,11 @@
 -- Effect Text:
 -- Add 1 "Angelechy" Spell/Trap from your Deck to your hand, except "Angelechy Strategy Score", also
 -- for the rest of this turn after this card resolves, you cannot Special Summon from the Extra Deck,
--- except LIGHT or DARK Synchro Monsters. If this card is in your GY, except the turn it was sent
--- there: You can banish it; return 1 "Angelechy" Monster Card you own from your Spell & Trap Zone to
--- the Extra Deck, then you can Special Summon it. You can only use each effect of "Angelechy Strategy
--- Score" once per turn.
+-- except LIGHT or DARK Synchro Monsters.
+-- If this card is in your GY, except the turn it was sent there: You can banish it; return 1
+-- "Angelechy" Monster Card you own from your Spell & Trap Zone to the Extra Deck, then you can Special
+-- Summon it.
+-- You can only use each effect of "Angelechy Strategy Score" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Angelechy Strategy Score

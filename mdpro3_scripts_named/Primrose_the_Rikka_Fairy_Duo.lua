@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Primrose the Rikka Fairy Duo  (ID: 101307015)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Primrose the Rikka Fairy Duo  (ID: 42651293)
 -- Type: Monster / Effect
 -- Attribute: WATER
 -- Race: Plant
@@ -14,9 +14,10 @@
 -- If a monster(s) is Tributed (except during the Damage Step): You can Special Summon in Defense
 -- Position, both this card from your hand and 1 "Rikka" monster from your Deck, except "Primrose the
 -- Rikka Fairy Duo", also you cannot Special Summon for the rest of this turn, except Plant monsters.
--- You can target 1 Plant monster you control; increase or decrease its Level by 2. During your
--- opponent's Main Phase, you can (Quick Effect): Immediately after this effect resolves, Xyz Summon 1
--- Plant Xyz Monster. You can only use each effect of "Primrose the Rikka Fairy Duo" once per turn.
+-- You can target 1 Plant monster you control; increase or decrease its Level by 2.
+-- During your opponent's Main Phase, you can (Quick Effect): Immediately after this effect resolves,
+-- Xyz Summon 1 Plant Xyz Monster.
+-- You can only use each effect of "Primrose the Rikka Fairy Duo" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --六花双精プリムローズ

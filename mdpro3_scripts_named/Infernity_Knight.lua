@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:51
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Infernity Knight  (ID: 71341529)
 -- Type: Monster / Effect
@@ -27,7 +27,6 @@ function c71341529.initial_effect(c)
 	e1:SetCost(c71341529.spcost)
 	e1:SetTarget(c71341529.sptg)
 	e1:SetOperation(c71341529.spop)
-	e1:SetValue(c71341529.valcheck)
 	c:RegisterEffect(e1)
 end
 function c71341529.spcon(e,tp,eg,ep,ev,re,r,rp)

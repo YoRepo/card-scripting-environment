@@ -1,17 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Cubic Dimension  (ID: 100272005)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Cubic Dimension  (ID: 31878592)
 -- Type: Spell / Field
 -- Setcode: 0xe3
 -- Scope: OCG
 --
 -- Effect Text:
 -- When this card is activated: You can add 1 Level 4 or lower "Cubic" monster from your Deck to your
--- hand. Neither player takes any battle damage from battles involving 2 monsters. Once per turn,
--- during your Main Phase: You can Special Summon 1 "Cubic" monster from your hand, ignoring its
--- Summoning conditions. If a monster(s) is destroyed by battle: Its controller takes damage equal to
--- its original ATK. You can only activate 1 "Cubic Dimension" per turn.
+-- hand.
+-- Neither player takes any battle damage from battles involving 2 monsters.
+-- Once per turn, during your Main Phase: You can Special Summon 1 "Cubic" monster from your hand,
+-- ignoring its Summoning conditions.
+-- If a monster(s) is destroyed by battle: Its controller takes damage equal to its original ATK.
+-- You can only activate 1 "Cubic Dimension" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --方界領域
@@ -89,19 +91,22 @@ function s.spop(e,tp,eg,ep,ev,re,r,rp)
 		Duel.SpecialSummon(g,0,tp,tp,true,false,POS_FACEUP)
 	end
 end
+function s.cfilter(c)
+	return c:GetPreviousTypeOnField()&TYPE_MONSTER~=0
+end
 function s.calfilter(c,p)
-	return c:GetTextAttack()>0 and c:IsType(TYPE_MONSTER) and c:IsPreviousControler(p)
+	return c:GetTextAttack()>0 and aux.covcheck(c) and c:IsPreviousControler(p)
 end
 function s.damcon(e,tp,eg,ep,ev,re,r,rp)
-	return eg:IsExists(Card.IsType,1,nil,TYPE_MONSTER)
+	return eg:IsExists(s.cfilter,1,nil)
 end
 function s.damtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return true end
-	local tg,pct,player=eg:Filter(Card.IsType,nil,TYPE_MONSTER),0,0
+	local pct,player=0,0
 	local map={}
 	for p in aux.TurnPlayers() do
 		local dmg=0
-		local dg=tg:Filter(s.calfilter,nil,p)
+		local dg=eg:Filter(s.calfilter,nil,p)
 		if dg:GetCount()>0 then
 			dmg=dg:GetSum(Card.GetTextAttack)
 			pct=pct+1
@@ -111,7 +116,9 @@ function s.damtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	end
 	e:SetLabel(map[tp],map[1-tp])
 	if pct==2 then player=PLAYER_ALL end
-	Duel.SetOperationInfo(0,CATEGORY_DAMAGE,nil,0,player,map[tp]+map[1-tp])
+	if pct>0 then
+		Duel.SetOperationInfo(0,CATEGORY_DAMAGE,nil,0,player,map[tp]+map[1-tp])
+	end
 end
 function s.damop(e,tp,eg,ep,ev,re,r,rp)
 	local dmg1,dmg2=e:GetLabel()

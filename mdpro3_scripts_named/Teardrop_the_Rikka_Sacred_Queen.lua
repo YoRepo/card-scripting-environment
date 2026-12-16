@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Teardrop the Rikka Sacred Queen  (ID: 101307041)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Teardrop the Rikka Sacred Queen  (ID: 94078362)
 -- Type: Monster / Effect / Xyz
 -- Attribute: WATER
 -- Race: Plant
@@ -13,10 +13,12 @@
 -- Effect Text:
 -- 2 Level 10 Plant monsters
 -- You can also Xyz Summon this card by using "Teardrop the Rikka Queen" you control (transfer its
--- materials). (Quick Effect): You can detach up to 6 materials from this card; send that many
--- Spells/Traps from the field to the GY, then you can Tribute 1 monster on either field. You can only
--- use this effect of "Teardrop the Rikka Sacred Queen" once per turn. Each time a monster(s) is
--- Tributed: Attach 1 card from your opponent's GY to 1 Plant Xyz Monster you control.
+-- materials).
+-- (Quick Effect): You can detach up to 6 materials from this card; send that many Spells/Traps from
+-- the field to the GY, then you can Tribute 1 monster on either field.
+-- You can only use this effect of "Teardrop the Rikka Sacred Queen" once per turn.
+-- Each time a monster(s) is Tributed: Attach 1 card from your opponent's GY to 1 Plant Xyz Monster you
+-- control.
 --[[ __CARD_HEADER_END__ ]]
 
 --六花深聖ティアドロップ

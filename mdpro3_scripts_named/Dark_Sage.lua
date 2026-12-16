@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:53
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Dark Sage  (ID: 92377303)
 -- Type: Monster / Effect / Special Summon
@@ -24,7 +24,7 @@ function c92377303.initial_effect(c)
 	--special summon
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(92377303,0))
-	e1:SetCategory(CATEGORY_SPECIAL_SUMMON)
+	e1:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_DECK_SPSUMMON)
 	e1:SetType(EFFECT_TYPE_FIELD+EFFECT_TYPE_TRIGGER_O)
 	e1:SetRange(LOCATION_HAND+LOCATION_DECK)
 	e1:SetCode(EVENT_CUSTOM+71625222)

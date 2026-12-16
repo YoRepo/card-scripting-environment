@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:50
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Goddess Verdande's Guidance  (ID: 64961254)
 -- Type: Spell / Continuous
@@ -26,7 +26,7 @@ function c64961254.initial_effect(c)
 	c:RegisterEffect(e1)
 	--see top
 	local e3=Effect.CreateEffect(c)
-	e3:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_MSET+CATEGORY_SSET)
+	e3:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_DECK_SPSUMMON+CATEGORY_MSET+CATEGORY_SSET)
 	e3:SetDescription(aux.Stringid(64961254,1))
 	e3:SetType(EFFECT_TYPE_IGNITION)
 	e3:SetCountLimit(1)

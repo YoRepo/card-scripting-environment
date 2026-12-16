@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:52
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Cyber Eternity Dragon  (ID: 82315403)
 -- Type: Monster / Effect / Fusion
@@ -22,6 +22,7 @@
 
 --サイバー・エタニティ・ドラゴン
 function c82315403.initial_effect(c)
+	aux.AddCodeList(c,70095154)
 	--fusion material
 	c:EnableReviveLimit()
 	aux.AddFusionProcFunFun(c,aux.FilterBoolFunction(Card.IsFusionSetCard,0x1093),aux.FilterBoolFunction(Card.IsRace,RACE_MACHINE),2,true)

@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:45
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Ancient Gear Megaton Golem  (ID: 37663536)
 -- Type: Monster / Effect / Fusion
@@ -23,7 +23,7 @@
 
 --古代の機械超巨人
 function c37663536.initial_effect(c)
-	aux.AddCodeList(c,83104731)
+	aux.AddCodeList(c,83104731,95735217,12652643)
 	c:EnableReviveLimit()
 	aux.AddFusionProcFunRep(c,aux.FilterBoolFunction(Card.IsFusionSetCard,0x7),3,true)
 	--multi attack

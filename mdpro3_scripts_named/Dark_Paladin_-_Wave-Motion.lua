@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Dark Paladin - Wave-Motion  (ID: 100268201)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Dark Paladin - Wave-Motion  (ID: 53038955)
 -- Type: Monster / Effect / Fusion
 -- Attribute: DARK
 -- Race: Spellcaster
@@ -12,11 +12,13 @@
 --
 -- Effect Text:
 -- "Dark Magician" + 1 Level 7 or higher monster
--- Must be Fusion Summoned. Gains 500 ATK for every other monster on the field. Can attack all your
--- opponent's monsters, once each. Once per turn, when your opponent activates a Spell Card or effect
--- (Quick Effect): You can negate that effect, then you can destroy 1 card on the field. After this
--- card destroys a card by battle or card effect and sends it to the GY, neither player can activate
--- its effects while it is in the GY.
+-- Must be Fusion Summoned.
+-- Gains 500 ATK for every other monster on the field.
+-- Can attack all your opponent's monsters, once each.
+-- Once per turn, when your opponent activates a Spell Card or effect (Quick Effect): You can negate
+-- that effect, then you can destroy 1 card on the field.
+-- After this card destroys a card by battle or card effect and sends it to the GY, neither player can
+-- activate its effects while it is in the GY.
 --[[ __CARD_HEADER_END__ ]]
 
 --波動の超魔導剣士－ブラック・パラディン

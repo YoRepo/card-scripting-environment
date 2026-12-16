@@ -1,28 +1,29 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Helpoemer, Chanter of the Sun God  (ID: 101307001)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Helpoemer, Chanter of the Sun God  (ID: 82951145)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Fiend
 -- Level: 5
 -- ATK 2000 | DEF 1400
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
--- You can discard 1 other card; Special Summon this card from your hand. If this card is Special
--- Summoned: You can add 1 "Sun God" card from your Deck to your hand, except "Helpoemer, Chanter of
--- the Sun God", then if your opponent's LP are at least 2000 higher than yours, you can discard 1
--- random card from their hand. During the End Phase, if "The Immortal Sun God" was sent to your GY
--- this turn: You can add this card from your GY to your hand. You can only use each effect of
--- "Helpoemer, Chanter of the Sun God" once per turn.
+-- You can discard 1 other card; Special Summon this card from your hand.
+-- If this card is Special Summoned: You can add 1 "Sun God" card from your Deck to your hand, except
+-- "Helpoemer, Chanter of the Sun God", then if your opponent's LP are at least 2000 higher than yours,
+-- you can discard 1 random card from their hand.
+-- During the End Phase, if "The Immortal Sun God" was sent to your GY this turn: You can add this card
+-- from your GY to your hand.
+-- You can only use each effect of "Helpoemer, Chanter of the Sun God" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --太陽神の詩詠者－ヘルポエマー
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,101307051)
+	aux.AddCodeList(c,58406693)
 	--special summon
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(id,0))
@@ -67,7 +68,7 @@ function s.initial_effect(c)
 	end
 end
 function s.checkfilter(c,tp)
-	return c:IsCode(101307051) and c:IsControler(tp)
+	return c:IsCode(58406693) and c:IsControler(tp)
 end
 function s.checkop(e,tp,eg,ep,ev,re,r,rp)
 	for p=0,1 do
@@ -90,7 +91,7 @@ function s.spop(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.thfilter(c)
-	return not c:IsCode(id) and c:IsSetCard(0x2ef) and c:IsAbleToHand()
+	return not c:IsCode(id) and c:IsSetCard(0x1ef) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,1,nil) end

@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:53
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Adreus, Keeper of Armageddon  (ID: 94119480)
 -- Type: Monster / Effect / Xyz
@@ -49,7 +49,7 @@ function c94119480.target(e,tp,eg,ep,ev,re,r,rp,chk,chkc)
 end
 function c94119480.operation(e,tp,eg,ep,ev,re,r,rp)
 	local tc=Duel.GetFirstTarget()
-	if tc:IsRelateToEffect(e) and tc:IsFaceup() then
+	if tc:IsRelateToEffect(e) then
 		Duel.Destroy(tc,REASON_EFFECT)
 	end
 end

@@ -1,18 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ghostrick Freeze  (ID: 100272055)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ghostrick Freeze  (ID: 54261783)
 -- Type: Trap / Continuous
 -- Setcode: 0x8d
 -- Scope: OCG
 --
 -- Effect Text:
 -- After a Spell/Trap(s) becomes Set on your opponent's field while you do not control any face-up
--- cards other than "Ghostrick" cards, it cannot be activated until the end of the next turn. Once per
--- turn: You can shuffle up to 5 "Ghostrick" cards from your GY and/or banishment into the Deck. If
--- this card in your possession is sent to your GY by an opponent's card: You can change all monsters
--- your opponent controls to face-down Defense Position. The monsters that were, cannot change their
--- battle positions.
+-- cards other than "Ghostrick" cards, it cannot be activated until the end of the next turn.
+-- Once per turn: You can shuffle up to 5 "Ghostrick" cards from your GY and/or banishment into the
+-- Deck.
+-- If this card in your possession is sent to your GY by an opponent's card: You can change all
+-- monsters your opponent controls to face-down Defense Position.
+-- The monsters that were, cannot change their battle positions.
 --[[ __CARD_HEADER_END__ ]]
 
 --ゴーストリック・フリーズ
@@ -35,7 +36,7 @@ function s.initial_effect(c)
 	--to deck
 	local e3=Effect.CreateEffect(c)
 	e3:SetDescription(aux.Stringid(id,1))
-	e3:SetCategory(CATEGORY_TODECK)
+	e3:SetCategory(CATEGORY_TODECK+CATEGORY_GRAVE_ACTION)
 	e3:SetType(EFFECT_TYPE_QUICK_O)
 	e3:SetCode(EVENT_FREE_CHAIN)
 	e3:SetRange(LOCATION_SZONE)
@@ -77,7 +78,7 @@ function s.naop(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.tdfilter(c)
-	return c:IsFaceup() and c:IsSetCard(0x8d) and c:IsAbleToDeck()
+	return c:IsFaceupEx() and c:IsSetCard(0x8d) and c:IsAbleToDeck()
 end
 function s.tdtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.tdfilter,tp,LOCATION_GRAVE+LOCATION_REMOVED,0,1,nil) end

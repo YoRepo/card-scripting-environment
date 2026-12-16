@@ -1,18 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: The Sun God Leading Down into Darkness  (ID: 101307052)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: The Sun God Leading Down into Darkness  (ID: 85804398)
 -- Type: Spell / Continuous
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
 -- Activate this card by sending 1 "The Winged Dragon of Ra" monster from your hand, Deck, or face-up
--- field to the GY. During your Main Phase, if this card was activated this turn: You can add 1 "Sun
--- God" monster from your Deck to your hand. If a monster(s) is destroyed by battle: Its controller
--- takes damage equal to its original ATK, then if you have "The Winged Dragon of Ra" in your GY, you
--- gain 1000 LP. You can only use each effect of "The Sun God Leading Down into Darkness" once per
--- turn.
+-- field to the GY.
+-- During your Main Phase, if this card was activated this turn: You can add 1 "Sun God" monster from
+-- your Deck to your hand.
+-- If a monster(s) is destroyed by battle: Its controller takes damage equal to its original ATK, then
+-- if you have "The Winged Dragon of Ra" in your GY, you gain 1000 LP.
+-- You can only use each effect of "The Sun God Leading Down into Darkness" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --闇へ誘う太陽神
@@ -50,7 +51,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e3)
 end
 function s.tgfilter(c)
-	return c:IsFaceupEx() and c:IsSetCard(0x2f0) and c:IsType(TYPE_MONSTER) and c:IsAbleToGraveAsCost()
+	return c:IsFaceupEx() and c:IsSetCard(0x1f0) and c:IsType(TYPE_MONSTER) and c:IsAbleToGraveAsCost()
 end
 function s.cost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.tgfilter,tp,LOCATION_HAND+LOCATION_DECK+LOCATION_MZONE,0,1,e:GetHandler()) end
@@ -63,7 +64,7 @@ function s.thcon(e,tp,eg,ep,ev,re,r,rp)
 	return e:GetHandler():GetFlagEffect(id)~=0
 end
 function s.thfilter(c)
-	return c:IsSetCard(0x2ef) and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
+	return c:IsSetCard(0x1ef) and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,1,nil) end
@@ -77,19 +78,22 @@ function s.thop(e,tp,eg,ep,ev,re,r,rp)
 		Duel.ConfirmCards(1-tp,g)
 	end
 end
+function s.cfilter(c)
+	return c:GetPreviousTypeOnField()&TYPE_MONSTER~=0
+end
 function s.calfilter(c,p)
-	return c:GetTextAttack()>0 and c:IsType(TYPE_MONSTER) and c:IsPreviousControler(p)
+	return c:GetTextAttack()>0 and aux.covcheck(c) and c:IsPreviousControler(p)
 end
 function s.damcon(e,tp,eg,ep,ev,re,r,rp)
-	return eg:IsExists(Card.IsType,1,nil,TYPE_MONSTER)
+	return eg:IsExists(s.cfilter,1,nil)
 end
 function s.damtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return true end
-	local tg,pct,player=eg:Filter(Card.IsType,nil,TYPE_MONSTER),0,0
+	local pct,player=0,0
 	local map={}
 	for p in aux.TurnPlayers() do
 		local dmg=0
-		local dg=tg:Filter(s.calfilter,nil,p)
+		local dg=eg:Filter(s.calfilter,nil,p)
 		if dg:GetCount()>0 then
 			dmg=dg:GetSum(Card.GetTextAttack)
 			pct=pct+1
@@ -99,7 +103,9 @@ function s.damtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	end
 	e:SetLabel(map[tp],map[1-tp])
 	if pct==2 then player=PLAYER_ALL end
-	Duel.SetOperationInfo(0,CATEGORY_DAMAGE,nil,0,player,map[tp]+map[1-tp])
+	if pct>0 then
+		Duel.SetOperationInfo(0,CATEGORY_DAMAGE,nil,0,player,map[tp]+map[1-tp])
+	end
 end
 function s.damop(e,tp,eg,ep,ev,re,r,rp)
 	local dmg1,dmg2=e:GetLabel()

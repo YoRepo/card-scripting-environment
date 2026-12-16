@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:45
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Phantom Hand  (ID: 40555959)
 -- Type: Trap / Continuous
@@ -59,7 +59,6 @@ function c40555959.remop(e,tp,eg,ep,ev,re,r,rp)
 		e1:SetCode(EVENT_PHASE+PHASE_STANDBY)
 		e1:SetReset(RESET_PHASE+PHASE_STANDBY+RESET_SELF_TURN,1)
 		e1:SetCountLimit(1)
-		e1:SetLabel(c40555959.counter)
 		e1:SetCondition(c40555959.retcon)
 		e1:SetOperation(c40555959.retop)
 		e1:SetLabelObject(g)

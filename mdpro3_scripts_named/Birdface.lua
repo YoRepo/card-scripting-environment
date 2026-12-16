@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:46
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Birdface  (ID: 45547649)
 -- Type: Monster / Effect
@@ -16,6 +16,7 @@
 
 --バード・フェイス
 function c45547649.initial_effect(c)
+	aux.AddCodeList(c,76812113)
 	--search
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(45547649,0))

@@ -1,27 +1,28 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Makyura, Destructor of the Sun God  (ID: 101307002)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Makyura, Destructor of the Sun God  (ID: 18446859)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Warrior
 -- Level: 4
 -- ATK 1600 | DEF 1200
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
 -- If this card is Normal or Special Summoned, or sent from the hand or field to the GY: You can Set 1
 -- "Sun God" Spell/Trap from your hand or Deck, and if you Set a Trap or Quick-Play Spell, it can be
--- activated this turn. During the End Phase, if "The Immortal Sun God" was sent to your GY this turn:
--- You can add this card from your GY to your hand. You can only use each effect of "Makyura,
--- Destructor of the Sun God" once per turn.
+-- activated this turn.
+-- During the End Phase, if "The Immortal Sun God" was sent to your GY this turn: You can add this card
+-- from your GY to your hand.
+-- You can only use each effect of "Makyura, Destructor of the Sun God" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --太陽神の処刑人－マキュラ
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,101307051)
+	aux.AddCodeList(c,58406693)
 	--set
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(id,0))
@@ -64,7 +65,7 @@ function s.initial_effect(c)
 	end
 end
 function s.checkfilter(c,tp)
-	return c:IsCode(101307051) and c:IsControler(tp)
+	return c:IsCode(58406693) and c:IsControler(tp)
 end
 function s.checkop(e,tp,eg,ep,ev,re,r,rp)
 	for p=0,1 do
@@ -75,7 +76,7 @@ function s.setcon(e,tp,eg,ep,ev,re,r,rp)
 	return e:GetHandler():IsPreviousLocation(LOCATION_HAND+LOCATION_ONFIELD)
 end
 function s.setfilter(c)
-	return c:IsSetCard(0x2ef) and c:IsSSetable()
+	return c:IsSetCard(0x1ef) and c:IsSSetable()
 end
 function s.settg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.setfilter,tp,LOCATION_DECK+LOCATION_HAND,0,1,nil) end

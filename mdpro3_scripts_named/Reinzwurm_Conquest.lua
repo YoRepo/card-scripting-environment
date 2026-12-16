@@ -1,17 +1,18 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Conquest  (ID: 101307055)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Conquest  (ID: 84788710)
 -- Type: Spell / Ritual
--- Setcode: 0x2f1
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- This card can be used to Ritual Summon any number of Insect Ritual Monsters. You must also shuffle
--- Insect and/or Dragon monsters from the GY(s) into the Deck whose total Levels equal or exceed the
--- total Levels of the Ritual Monsters. If this card is in your GY: You can send 1 Insect monster from
--- your hand or face-up field to the GY; add this card to your hand. You can only use each effect of
--- "Reindsurm Conquest" once per turn.
+-- This card can be used to Ritual Summon any number of Insect Ritual Monsters.
+-- You must also shuffle Insect and/or Dragon monsters from the GY(s) into the Deck whose total Levels
+-- equal or exceed the total Levels of the Ritual Monsters.
+-- If this card is in your GY: You can send 1 Insect monster from your hand or face-up field to the GY;
+-- add this card to your hand.
+-- You can only use each effect of "Reinzwurm Conquest" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --竜の骸歌

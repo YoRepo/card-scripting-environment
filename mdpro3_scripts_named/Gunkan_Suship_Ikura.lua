@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:50
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Gunkan Suship Ikura  (ID: 61027400)
 -- Type: Monster / Effect
@@ -33,7 +33,7 @@ function c61027400.initial_effect(c)
 	--to hand or special summon
 	local e2=Effect.CreateEffect(c)
 	e2:SetDescription(aux.Stringid(61027400,0))
-	e2:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES)
+	e2:SetCategory(CATEGORY_TOHAND+CATEGORY_SEARCH+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_DECK_SPSUMMON)
 	e2:SetType(EFFECT_TYPE_IGNITION)
 	e2:SetRange(LOCATION_MZONE)
 	e2:SetCountLimit(1,61027401)

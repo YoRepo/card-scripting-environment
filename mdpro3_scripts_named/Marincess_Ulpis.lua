@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Marincess Ulpis  (ID: 100272027)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Marincess Ulpis  (ID: 67050049)
 -- Type: Monster / Effect
 -- Attribute: WATER
 -- Race: Cyberse
@@ -12,9 +12,10 @@
 --
 -- Effect Text:
 -- If this card is in your hand: You can discard 1 other "Marincess" card or WATER monster; Special
--- Summon this card. If this card is Normal or Special Summoned: You can Set 1 "Marincess" Spell/Trap
--- from your Deck. You can send 1 "Marincess" Link Monster Card you control to the GY; draw 1 card. You
--- can only use each effect of "Marincess Ulpis" once per turn.
+-- Summon this card.
+-- If this card is Normal or Special Summoned: You can Set 1 "Marincess" Spell/Trap from your Deck.
+-- You can send 1 "Marincess" Link Monster Card you control to the GY; draw 1 card.
+-- You can only use each effect of "Marincess Ulpis" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --海晶乙女ウルピス

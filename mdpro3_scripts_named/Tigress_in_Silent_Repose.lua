@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Tigress in Silent Repose  (ID: 101306082)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Tigress in Silent Repose  (ID: 99630221)
 -- Type: Monster / Effect
 -- Attribute: EARTH
 -- Race: Beast-Warrior
@@ -11,9 +11,10 @@
 --
 -- Effect Text:
 -- If this card is Normal or Special Summoned: You can target 1 Spell/Trap your opponent controls;
--- destroy that card when this card leaves the field. If this card is sent from the hand or field to
--- the GY: You can send 1 Spell/Trap you control to the GY; Special Summon this card, but banish it
--- when it leaves the field. You can only use each effect of "Tigress in Silent Repose" once per turn.
+-- destroy that card when this card leaves the field.
+-- If this card is sent from the hand or field to the GY: You can send 1 Spell/Trap you control to the
+-- GY; Special Summon this card, but banish it when it leaves the field.
+-- You can only use each effect of "Tigress in Silent Repose" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Tigress in Silent Repose

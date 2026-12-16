@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Angelechy Enlisted  (ID: 81797573)
 -- Type: Monster / Effect / Tuner / Synchro
@@ -77,8 +77,9 @@ function s.rmop(e,tp,eg,ep,ev,re,r,rp)
 	local c=e:GetHandler()
 	local tc=Duel.GetFirstTarget()
 	if tc:IsRelateToChain() and tc:IsType(TYPE_MONSTER)
-		and Duel.Remove(tc,POS_FACEUP,REASON_EFFECT)~=0
-		and c:IsRelateToChain() then
+		and Duel.Remove(tc,POS_FACEUP,REASON_EFFECT)~=0 and c:IsRelateToChain()
+		and (tc:IsLocation(LOCATION_REMOVED) or tc:IsType(TYPE_TOKEN)) then
+		Duel.BreakEffect()
 		local seq=4-aux.MZoneSequence(c:GetSequence())
 		local zone=0
 		if seq>0 then

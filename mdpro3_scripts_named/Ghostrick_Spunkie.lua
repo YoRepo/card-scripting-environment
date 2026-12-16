@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ghostrick Spunkie  (ID: 100272049)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ghostrick Spunkie  (ID: 65116919)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Fiend
@@ -11,12 +11,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be Normal Summoned, unless you control a "Ghostrick" monster. When your opponent activates a
--- monster effect on the field (Quick Effect): You can Special Summon this card from your hand in
--- face-down Defense Position, and if you do, place 1 "Ghostrick" Field Spell or "Ghostrick" Continuous
--- Trap from your hand or Deck face-up on your field, then if your opponent has 5 or more cards in
--- their GY, you can Special Summon 1 monster from your hand in face-down Defense Position. Once per
--- turn: You can change this card to face-down Defense Position.
+-- Cannot be Normal Summoned, unless you control a "Ghostrick" monster.
+-- When your opponent activates a monster effect on the field (Quick Effect): You can Special Summon
+-- this card from your hand in face-down Defense Position, and if you do, place 1 "Ghostrick" Field
+-- Spell or "Ghostrick" Continuous Trap from your hand or Deck face-up on your field, then if your
+-- opponent has 5 or more cards in their GY, you can Special Summon 1 monster from your hand in
+-- face-down Defense Position.
+-- Once per turn: You can change this card to face-down Defense Position.
 --[[ __CARD_HEADER_END__ ]]
 
 --ゴーストリック・スパンキー
@@ -35,6 +36,7 @@ function s.initial_effect(c)
 	e2:SetType(EFFECT_TYPE_QUICK_O)
 	e2:SetCode(EVENT_CHAINING)
 	e2:SetRange(LOCATION_HAND)
+	e2:SetCountLimit(1,EFFECT_COUNT_CODE_CHAIN)
 	e2:SetCondition(s.spcon)
 	e2:SetTarget(s.sptg)
 	e2:SetOperation(s.spop)
@@ -57,7 +59,7 @@ function s.sumcon(e)
 end
 function s.spcon(e,tp,eg,ep,ev,re,r,rp)
 	local loc=Duel.GetChainInfo(ev,CHAININFO_TRIGGERING_LOCATION)
-	return rp==1-tp and loc&(LOCATION_ONFIELD)~=0 and re:IsActiveType(TYPE_MONSTER)
+	return rp==1-tp and loc==LOCATION_MZONE and re:IsActiveType(TYPE_MONSTER)
 end
 function s.mvfilter(c,tp)
 	return c:IsSetCard(0x8d) and not c:IsForbidden() and c:CheckUniqueOnField(tp)
@@ -89,7 +91,7 @@ function s.spop(e,tp,eg,ep,ev,re,r,rp)
 			else
 				Duel.MoveToField(tc,tp,tp,LOCATION_SZONE,POS_FACEUP,true)
 			end
-			if tc:IsLocation(LOCATION_SZONE)
+			if tc:IsLocation(LOCATION_SZONE) and tc:IsFaceup()
 				and Duel.IsExistingMatchingCard(aux.TRUE,tp,0,LOCATION_GRAVE,5,nil)
 				and Duel.GetLocationCount(tp,LOCATION_MZONE)>0
 				and Duel.IsExistingMatchingCard(s.spfilter,tp,LOCATION_HAND,0,1,nil,e,tp)

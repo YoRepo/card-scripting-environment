@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Rikka Black Princess  (ID: 101307016)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Rikka Black Princess  (ID: 78646298)
 -- Type: Monster / Effect
 -- Attribute: WATER
 -- Race: Plant
@@ -13,9 +13,10 @@
 -- Effect Text:
 -- If you control no monsters, or all monsters you control are Plant monsters: You can Special Summon
 -- this card from your hand or GY, but banish it when it leaves the field, also you cannot Special
--- Summon for the rest of this turn, except Plant monsters. You can Tribute 1 Plant monster from your
--- hand or field; Special Summon 1 "Rikka" monster from your Deck, except "Rikka Black Princess". You
--- can only use each effect of "Rikka Black Princess" once per turn.
+-- Summon for the rest of this turn, except Plant monsters.
+-- You can Tribute 1 Plant monster from your hand or field; Special Summon 1 "Rikka" monster from your
+-- Deck, except "Rikka Black Princess".
+-- You can only use each effect of "Rikka Black Princess" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --六花のくろひめ

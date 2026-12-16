@@ -1,18 +1,18 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ars Magna Academic Arcane Apparition Acropolis  (ID: 101307061)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ars Magna Academic Arcane Apparition Acropolis  (ID: 82833574)
 -- Type: Spell / Field
 -- Setcode: 0x1e6, 0x1cd
 -- Scope: OCG
 --
 -- Effect Text:
 -- (This card is always treated as an "Artmage" card.)
--- Your activated "Medius" monsters' effects cannot be negated. If you have a "Power Patron" monster in
--- your GY: You can banish 1 Fusion, Synchro, or Xyz Monster from your GY, and declare 1 "Ars Magna"
--- Link Monster Card name that has not been declared for "Ars Magna Academic Arcane Apparition
--- Acropolis" this turn; Special Summon that monster from your Extra Deck, but it cannot be used as
--- Link Material.
+-- Your activated "Medius" monsters' effects cannot be negated.
+-- If you have a "Power Patron" monster in your GY: You can banish 1 Fusion, Synchro, or Xyz Monster
+-- from your GY, and declare 1 "Ars Magna" Link Monster Card name that has not been declared for "Ars
+-- Magna Academic Arcane Apparition Acropolis" this turn; Special Summon that monster from your Extra
+-- Deck, but it cannot be used as Link Material.
 --[[ __CARD_HEADER_END__ ]]
 
 --神幻学都アルス＝マグナ

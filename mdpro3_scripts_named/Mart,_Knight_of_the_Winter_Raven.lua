@@ -1,22 +1,23 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Mart, Knight of the Winter Raven  (ID: 101307010)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Mart, Knight of the Winter Raven  (ID: 79980427)
 -- Type: Monster / Effect / Tuner
 -- Attribute: LIGHT
 -- Race: Illusion
 -- Level: 4
 -- ATK 1700 | DEF 0
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
 -- You can send 1 other card from your hand or field to the GY; place this card face-up in its owner's
 -- Spell & Trap Zone as a Continuous Spell, and if you do, Special Summon up to 2 "Winter Raven"
 -- monsters with different names from each other from your Deck, except "Mart, Knight of the Winter
--- Raven". When a monster declares an attack and this card is a Continuous Spell: You can target 1
--- "Winter Raven" Monster Card in your Spell & Trap Zone; Special Summon it. You can only use each
--- effect of "Mart, Knight of the Winter Raven" once per turn.
+-- Raven".
+-- When a monster declares an attack and this card is a Continuous Spell: You can target 1 "Winter
+-- Raven" Monster Card in your Spell & Trap Zone; Special Summon it.
+-- You can only use each effect of "Mart, Knight of the Winter Raven" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --白鴉の騎士マルト
@@ -59,7 +60,7 @@ function s.spcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	Duel.SendtoGrave(g,REASON_COST)
 end
 function s.spfilter(c,e,tp)
-	return not c:IsCode(id) and c:IsSetCard(0x2f2) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return not c:IsCode(id) and c:IsSetCard(0x1f1) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.spfilter,tp,LOCATION_DECK,0,1,nil,e,tp) end
@@ -93,7 +94,7 @@ function s.spcon2(e,tp,eg,ep,ev,re,r,rp)
 end
 function s.sfilter(c,e,tp)
 	return c:IsCardType(TYPE_MONSTER)
-		and c:IsSetCard(0x2f2)
+		and c:IsSetCard(0x1f1)
 		and c:IsFaceup() and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.sptg2(e,tp,eg,ep,ev,re,r,rp,chk,chkc)

@@ -1,22 +1,24 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Bunnillin: Mocha MOD  (ID: 101307020)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Bunnillin: Mocha MOD  (ID: 4328355)
 -- Type: Monster / Effect
 -- Attribute: LIGHT
 -- Race: Cyberse
 -- Level: 4
 -- ATK 0 | DEF 2000
--- Setcode: 0x2f3
+-- Setcode: 0x1f2
 -- Scope: OCG
 --
 -- Effect Text:
 -- You can send 1 Normal Monster with 2000 or less ATK from your Deck to the GY; Special Summon this
--- card from your hand. If this card is Normal or Special Summoned: You can place 1 "Bunnillin"
--- Continuous Spell/Trap from your Deck or GY face-up on your field. If your opponent Special Summons
--- an Effect Monster(s), while this card is in the Monster Zone (except during the Damage Step): You
--- can Tribute this card; Special Summon 1 Normal Monster from your GY. You can only use each effect of
--- "Bunnillin: Mocha MOD" once per turn.
+-- card from your hand.
+-- If this card is Normal or Special Summoned: You can place 1 "Bunnillin" Continuous Spell/Trap from
+-- your Deck or GY face-up on your field.
+-- If your opponent Special Summons an Effect Monster(s), while this card is in the Monster Zone
+-- (except during the Damage Step): You can Tribute this card; Special Summon 1 Normal Monster from
+-- your GY.
+-- You can only use each effect of "Bunnillin: Mocha MOD" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --バニリン：モカMOD
@@ -82,7 +84,7 @@ function s.spop1(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.mvfilter(c,tp)
-	return c:IsSetCard(0x2f3) and c:IsType(TYPE_CONTINUOUS) and not c:IsForbidden() and c:CheckUniqueOnField(tp)
+	return c:IsSetCard(0x1f2) and c:IsType(TYPE_CONTINUOUS) and not c:IsForbidden() and c:CheckUniqueOnField(tp)
 end
 function s.mvtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_SZONE)>0 and Duel.IsExistingMatchingCard(s.mvfilter,tp,LOCATION_DECK+LOCATION_GRAVE,0,1,nil,tp) end

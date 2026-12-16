@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Veda Kalarcanum  (ID: 40785230)
 -- Type: Monster / Effect / Pendulum / Special Summon
@@ -89,7 +89,7 @@ function c40785230.initial_effect(c)
 	--to hand
 	local e6=Effect.CreateEffect(c)
 	e6:SetDescription(aux.Stringid(40785230,2))
-	e6:SetCategory(CATEGORY_TOHAND+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_GRAVE_SPSUMMON)
+	e6:SetCategory(CATEGORY_TOHAND+CATEGORY_SPECIAL_SUMMON+CATEGORY_DECKDES+CATEGORY_DECK_SPSUMMON+CATEGORY_GRAVE_SPSUMMON)
 	e6:SetType(EFFECT_TYPE_FIELD+EFFECT_TYPE_TRIGGER_F)
 	e6:SetCode(EVENT_PHASE+PHASE_STANDBY)
 	e6:SetRange(LOCATION_MZONE)

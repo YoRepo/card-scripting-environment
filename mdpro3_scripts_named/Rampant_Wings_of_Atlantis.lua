@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Rampant Wings of Atlantis  (ID: 101307019)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Rampant Wings of Atlantis  (ID: 77823650)
 -- Type: Monster / Effect
 -- Attribute: WATER
 -- Race: Sea Serpent
@@ -10,11 +10,12 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- This card's name becomes "Umi" while on the field. You can only use each of the following effects of
--- "Rampant Wings of Atlantis" once per turn. You can send this card from your hand and 1 Spell/Trap or
--- "Umi" from your hand or face-up field to the GY, then target 1 card your opponent controls; send it
--- to the GY. If you control "Atlantis, City of the Sea Dragon": You can banish this card from your GY;
--- Special Summon 1 Level 4 or lower Sea Serpent monster from your hand or Deck.
+-- This card's name becomes "Umi" while on the field.
+-- You can only use each of the following effects of "Rampant Wings of Atlantis" once per turn.
+-- You can send this card from your hand and 1 Spell/Trap or "Umi" from your hand or face-up field to
+-- the GY, then target 1 card your opponent controls; send it to the GY.
+-- If you control "Atlantis, City of the Sea Dragon": You can banish this card from your GY; Special
+-- Summon 1 Level 4 or lower Sea Serpent monster from your hand or Deck.
 --[[ __CARD_HEADER_END__ ]]
 
 --アトランティスの暴翼

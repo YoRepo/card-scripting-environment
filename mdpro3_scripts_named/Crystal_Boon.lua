@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:52
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Crystal Boon  (ID: 85766789)
 -- Type: Trap
@@ -30,7 +30,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e1)
 	--flip
 	local e2=Effect.CreateEffect(c)
-	e2:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_SEARCH+CATEGORY_TOHAND+CATEGORY_DECKDES)
+	e2:SetCategory(CATEGORY_SPECIAL_SUMMON+CATEGORY_SEARCH+CATEGORY_TOHAND+CATEGORY_DECKDES+CATEGORY_DECK_SPSUMMON)
 	e2:SetType(EFFECT_TYPE_QUICK_O)
 	e2:SetCode(EVENT_MOVE)
 	e2:SetRange(LOCATION_GRAVE)

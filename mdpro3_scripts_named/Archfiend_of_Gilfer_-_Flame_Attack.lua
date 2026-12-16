@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Archfiend of Gilfer - Flame Attack  (ID: 100268022)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Archfiend of Gilfer - Flame Attack  (ID: 86343295)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Fiend
@@ -12,10 +12,10 @@
 --
 -- Effect Text:
 -- During the Main Phase (Quick Effect): You can send this card from your hand to the GY; draw 1 card,
--- then discard 1 card, also all monsters your opponent controls lose 500 ATK this turn. When a monster
--- is destroyed by battle involving your Fiend monster, while this card is in your GY: You can Special
--- Summon this card, but banish it when it leaves the field. You can only use each effect of "Archfiend
--- of Gilfer - Flame Attack" once per turn.
+-- then discard 1 card, also all monsters your opponent controls lose 500 ATK this turn.
+-- When a monster is destroyed by battle involving your Fiend monster, while this card is in your GY:
+-- You can Special Summon this card, but banish it when it leaves the field.
+-- You can only use each effect of "Archfiend of Gilfer - Flame Attack" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --暗黒魔族ギルファー・デーモン－暗黒魔炎葬

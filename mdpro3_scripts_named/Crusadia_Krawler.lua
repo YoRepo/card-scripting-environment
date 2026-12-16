@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:49
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Crusadia Krawler  (ID: 55838342)
 -- Type: Trap / Continuous
@@ -59,7 +59,8 @@ function c55838342.filter(c)
 	return c:IsSetCard(0xfe) and c:IsAbleToHand()
 end
 function c55838342.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
-	if chk==0 then return Duel.IsExistingMatchingCard(c55838342.filter,tp,LOCATION_DECK,0,1,nil) end
+	if chk==0 then return e:GetHandler():IsLocation(LOCATION_MZONE)
+		and Duel.IsExistingMatchingCard(c55838342.filter,tp,LOCATION_DECK,0,1,nil) end
 	Duel.SetOperationInfo(0,CATEGORY_TOHAND,nil,1,tp,LOCATION_DECK)
 end
 function c55838342.thop(e,tp,eg,ep,ev,re,r,rp)

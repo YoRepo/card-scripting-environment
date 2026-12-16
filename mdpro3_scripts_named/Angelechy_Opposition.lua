@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Angelechy Opposition  (ID: 101306094)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Angelechy Opposition  (ID: 86457955)
 -- Type: Spell
 -- Setcode: 0x1e2
 -- Scope: TCG
@@ -9,10 +9,12 @@
 -- Effect Text:
 -- Choose 2 "Angelechy" monsters in your Extra Deck, with different names than the cards in your Spell
 -- & Trap Zone, Special Summon 1 of them in your opponent's Main Monster Zone, and place the other in
--- your Spell & Trap Zone as a face-up Continuous Spell. You can banish this card from your GY; shuffle
--- up to 5 "Angelechy" cards into the Deck from your GY and/or banishment, except "Angelechy
--- Opposition". You cannot Special Summon from the Extra Deck the turn you activate this card, except
--- LIGHT or DARK Synchro Monsters. You can only activate 1 "Angelechy Opposition" per turn.
+-- your Spell & Trap Zone as a face-up Continuous Spell.
+-- You can banish this card from your GY; shuffle up to 5 "Angelechy" cards into the Deck from your GY
+-- and/or banishment, except "Angelechy Opposition".
+-- You cannot Special Summon from the Extra Deck the turn you activate this card, except LIGHT or DARK
+-- Synchro Monsters.
+-- You can only activate 1 "Angelechy Opposition" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Angelechy Opposition

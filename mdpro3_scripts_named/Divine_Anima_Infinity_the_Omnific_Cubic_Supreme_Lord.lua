@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Divine Anima Infinity the Creation Cubic Overlord  (ID: 100272004)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Divine Anima Infinity the Omnific Cubic Supreme Lord  (ID: 5383983)
 -- Type: Monster / Effect / Fusion
 -- Attribute: LIGHT
 -- Race: Fiend
@@ -12,11 +12,13 @@
 --
 -- Effect Text:
 -- 4 "Cubic" monsters
--- Must be Fusion Summoned. Gains 1500 ATK for each "Vijam the Cubic Seed" in your GY, also unaffected
--- by the activated effects of monsters with ATK less than this card. Once per turn (Quick Effect): You
--- can shuffle all your banished "Cubic" cards into the Deck, and if you do, destroy 1 card your
--- opponent controls. If this face-up card in its owner's control leaves the field by an opponent's
--- card: You can Special Summon up to 3 "Vijam the Cubic Seed" from your GY.
+-- Must be Fusion Summoned.
+-- Gains 1500 ATK for each "Vijam the Cubic Seed" in your GY, also unaffected by the activated effects
+-- of monsters with less ATK than this card (at resolution).
+-- Once per turn (Quick Effect): You can shuffle all your banished "Cubic" cards into the Deck, and if
+-- you do, destroy 1 card your opponent controls.
+-- If this face-up card in its owner's control leaves the field by an opponent's card: You can Special
+-- Summon up to 3 "Vijam the Cubic Seed" from your GY.
 --[[ __CARD_HEADER_END__ ]]
 
 --創世方界超神ディヴァイン・アニマ・インフィニティ
@@ -79,14 +81,26 @@ function s.atkval(e,c)
 	return Duel.GetMatchingGroupCount(Card.IsCode,c:GetControler(),LOCATION_GRAVE,0,nil,15610297)*1500
 end
 function s.immval(e,te)
-	return te:GetOwner()~=e:GetHandler() and te:IsActiveType(TYPE_MONSTER) and te:IsActivated()
-		and te:GetOwner():GetAttack()<e:GetHandler():GetAttack()
+	if not te:IsActiveType(TYPE_MONSTER) or not te:IsActivated() then return false end
+	local catk=e:GetHandler():GetAttack()
+	local tc=te:GetHandler()
+	local atk=tc:GetTextAttack()
+	local ct=Duel.GetCurrentChain()
+	for ev=1,ct do
+		local ce=Duel.GetChainInfo(ev,CHAININFO_TRIGGERING_EFFECT)
+		if ce==te then
+			if tc:IsRelateToChain(ev) and not tc:IsFacedown() then
+				atk=tc:GetAttack()
+			end
+		end
+	end
+	return atk>=0 and atk<catk
 end
 function s.tdfilter(c)
 	return c:IsFaceupEx() and c:IsSetCard(0xe3) and c:IsAbleToDeck()
 end
 function s.destg(e,tp,eg,ep,ev,re,r,rp,chk)
-	if chk==0 then return Duel.IsExistingMatchingCard(s.tdfilter,tp,LOCATION_REMOVED,0,1,e:GetHandler())
+	if chk==0 then return Duel.IsExistingMatchingCard(s.tdfilter,tp,LOCATION_REMOVED,0,1,nil)
 		and Duel.IsExistingMatchingCard(aux.TRUE,tp,0,LOCATION_ONFIELD,1,nil) end
 	local rg=Duel.GetMatchingGroup(s.tdfilter,tp,LOCATION_REMOVED,0,nil)
 	local dg=Duel.GetMatchingGroup(aux.TRUE,tp,0,LOCATION_ONFIELD,nil)

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ashtrama Yoami  (ID: 101307039)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ashtrama Yoami  (ID: 21299968)
 -- Type: Monster / Effect / Synchro
 -- Attribute: WIND
 -- Race: Spellcaster
@@ -12,11 +12,12 @@
 --
 -- Effect Text:
 -- 1 Tuner + 1+ non-Tuners
--- If this card is Special Summoned, or sent from the field to the GY: You can add to your hand, or
--- Set, 1 "Ashtra" Trap from your Deck. If you have a Trap in your GY: You can return as many face-down
--- cards on the field as possible to the hand, then if you have 5 or more Traps in your GY, you can
--- return all cards your opponent controls to the hand. You can only use each effect of "Ashtrama
--- Yoami" once per turn.
+-- If this card is Special Summoned, or sent from the field to the GY: You can add to your hand or Set
+-- 1 "Ashtra" Trap from your Deck.
+-- If you have a Trap in your GY: You can return as many face-down cards on the field as possible to
+-- the hand, then if you have 5 or more Traps in your GY, you can return all cards your opponent
+-- controls to the hand.
+-- You can only use each effect of "Ashtrama Yoami" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --鬼神 夜魅

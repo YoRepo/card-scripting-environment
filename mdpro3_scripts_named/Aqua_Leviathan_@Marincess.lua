@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Aqua Leviathan @Marincess  (ID: 100272028)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Aqua Leviathan @Marincess  (ID: 93545757)
 -- Type: Monster / Effect / Ritual
 -- Attribute: WATER
 -- Race: Cyberse
@@ -11,11 +11,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- You can Ritual Summon this card with a "Marincess" card. Monsters your opponent controls lose 1000
--- ATK. You can only use each of the following effects of "Aqua Leviathan @Marincess" once per turn.
+-- You can Ritual Summon this card with a "Marincess" card.
+-- Monsters your opponent controls lose 1000 ATK.
+-- You can only use each of the following effects of "Aqua Leviathan @Marincess" once per turn.
 -- You can reveal this card in your hand; add 1 "Marincess" card from your Deck to your hand, except a
--- Ritual Monster, then discard 1 card. If this card is Ritual Summoned: You can return cards your
--- opponent controls to the hand up to the number of "Marincess" Monster Cards you control.
+-- Ritual Monster, then discard 1 card.
+-- If this card is Ritual Summoned: You can return cards your opponent controls to the hand up to the
+-- number of "Marincess" Monster Cards you control.
 --[[ __CARD_HEADER_END__ ]]
 
 --アクア・リヴァイアサン＠マリンセス
@@ -69,8 +71,7 @@ end
 function s.thop(e,tp,eg,ep,ev,re,r,rp)
 	Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_ATOHAND)
 	local g=Duel.SelectMatchingCard(tp,s.thfilter,tp,LOCATION_DECK,0,1,1,nil)
-	if g:GetCount()>0 then
-		Duel.SendtoHand(g,nil,REASON_EFFECT)
+	if g:GetCount()>0 and Duel.SendtoHand(g,nil,REASON_EFFECT)>0 and g:GetFirst():IsLocation(LOCATION_HAND) then
 		Duel.ConfirmCards(1-tp,g)
 		Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_DISCARD)
 		local dg=Duel.SelectMatchingCard(tp,Card.IsDiscardable,tp,LOCATION_HAND,0,1,1,nil,REASON_DISCARD+REASON_EFFECT)
@@ -85,7 +86,7 @@ function s.rthcon(e,tp,eg,ep,ev,re,r,rp)
 	return e:GetHandler():IsSummonType(SUMMON_TYPE_RITUAL)
 end
 function s.ctfilter(c)
-	return c:IsFaceup() and c:IsSetCard(0x12b) and c:GetOriginalType()&TYPE_MONSTER~=0
+	return c:IsFaceup() and c:IsSetCard(0x12b) and c:IsCardType(TYPE_MONSTER)
 end
 function s.rthtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	local ct=Duel.GetMatchingGroupCount(s.ctfilter,tp,LOCATION_ONFIELD,0,nil)

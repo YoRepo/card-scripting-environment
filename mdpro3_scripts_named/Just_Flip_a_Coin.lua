@@ -1,15 +1,17 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Just Flip a Coin  (ID: 101306083)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Just Flip a Coin  (ID: 25024929)
 -- Type: Trap
 -- Scope: TCG
 --
 -- Effect Text:
 -- If a face-up card(s) you control is destroyed by an opponent's card effect: You can toss a coin and
--- call it. If you call it right, Special Summon 1 monster from your GY. If you call it wrong, Set 1
--- Trap from your GY. If this card in your possession is destroyed by an opponent's card effect: You
--- can activate 1 of these effects;
+-- call it.
+-- If you call it right, Special Summon 1 monster from your GY.
+-- If you call it wrong, Set 1 Trap from your GY.
+-- If this card in your possession is destroyed by an opponent's card effect: You can activate 1 of
+-- these effects;
 -- ● Special Summon 1 monster from your GY.
 -- ● Set 1 Trap from your GY.
 -- You can only use each effect of "Just Flip a Coin" once per turn.

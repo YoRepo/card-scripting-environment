@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Marincess Truth Heart  (ID: 100272030)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Marincess Truth Heart  (ID: 66338401)
 -- Type: Monster / Effect / Link
 -- Attribute: WATER
 -- Race: Cyberse
@@ -14,10 +14,11 @@
 -- Effect Text:
 -- 2+ "Marincess" monsters
 -- If this card is Link Summoned using a Link Monster with 0 original ATK: You can Special Summon 1
--- Link-3 or lower "Marincess" monster from your Extra Deck. You can only use this effect of "Marincess
--- Truth Heart" once per turn. You can banish 1 Link Monster Card from your field or GY; destroy 1 card
--- your opponent controls, also for the rest of this turn, you cannot banish monsters with that same
--- Link Rating to activate this effect of "Marincess Truth Heart".
+-- Link-3 or lower "Marincess" monster from your Extra Deck.
+-- You can only use this effect of "Marincess Truth Heart" once per turn.
+-- You can banish 1 Link Monster Card from your field or GY; destroy 1 card your opponent controls,
+-- also for the rest of this turn, you cannot banish monsters with that same Link Rating to activate
+-- this effect of "Marincess Truth Heart".
 --[[ __CARD_HEADER_END__ ]]
 
 --海晶乙女トゥルースハート
@@ -49,7 +50,7 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 function s.matfilter(c)
-	return c:IsType(TYPE_LINK) and c:GetBaseAttack()==0
+	return c:IsLinkType(TYPE_LINK) and c:GetBaseAttack()==0
 end
 function s.spcon(e,tp,eg,ep,ev,re,r,rp)
 	local c=e:GetHandler()
@@ -103,5 +104,5 @@ function s.desop(e,tp,eg,ep,ev,re,r,rp)
 	Duel.RegisterEffect(e1,tp)
 end
 function s.rmlimit(e,c,tp,r,re)
-	return c:GetLink()==e:GetLabel() and re and re:IsActiveType(TYPE_MONSTER) and re:GetHandler():IsCode(id) and r==REASON_COST
+	return c:GetLink()==e:GetLabel() and re and re:GetHandler():IsCode(id) and r&REASON_COST~=0
 end

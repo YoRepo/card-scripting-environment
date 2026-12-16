@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Zombyra  (ID: 100268012)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Zombyra  (ID: 52915304)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Warrior
@@ -10,12 +10,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- When this card declares an attack: You lose 500 LP, and if you do, this card gains 500 ATK. When a
--- monster is destroyed by battle: You can equip this card from your GY to the monster that destroyed
--- that monster, then you can destroy the 1 monster your opponent controls with the highest ATK (your
--- choice, if tied). The equipped monster's name becomes "Zombyra", also its effects are negated. When
--- the equipped monster declares an attack: Its controller loses 500 LP, and if they do, the equipped
--- monster gains 500 ATK.
+-- When this card declares an attack: You lose 500 LP, and if you do, this card gains 500 ATK.
+-- When a monster is destroyed by battle: You can equip this card from your GY to the monster that
+-- destroyed that monster, then you can destroy the 1 monster your opponent controls with the highest
+-- ATK (your choice, if tied).
+-- The equipped monster's name becomes "Zombyra", also its effects are negated.
+-- When the equipped monster declares an attack: Its controller loses 500 LP, and if they do, the
+-- equipped monster gains 500 ATK.
 --[[ __CARD_HEADER_END__ ]]
 
 --ゾンバイア

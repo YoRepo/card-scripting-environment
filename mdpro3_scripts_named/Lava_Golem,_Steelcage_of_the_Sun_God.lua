@@ -1,23 +1,24 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Lava Golem, Steelcage of the Sun God  (ID: 101307031)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Lava Golem, Steelcage of the Sun God  (ID: 64740385)
 -- Type: Monster / Effect / Fusion
 -- Attribute: FIRE
 -- Race: Fiend
 -- Level: 8
 -- ATK 3000 | DEF 2500
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
 -- 1 "Sun God" monster you control + 2 face-up monsters on the field
--- Cannot be used as Fusion Material. Must be either Fusion Summoned, or Special Summoned (from your
--- Extra Deck) to your opponent's Main Monster Zone by sending the above cards from either field to the
--- GY, but if you Special Summon this card with the second method, you can only Special Summon once for
--- the rest of this turn. You can only Special Summon "Lava Golem, Steelcage of the Sun God" once per
--- turn this way, no matter which method you use. Once per turn, during your Standby Phase: Take 1000
--- damage.
+-- Cannot be used as Fusion Material.
+-- Must be either Fusion Summoned, or Special Summoned (from your Extra Deck) to your opponent's Main
+-- Monster Zone by sending the above cards from either field to the GY, but if you Special Summon this
+-- card with the second method, you can only Special Summon once for the rest of this turn.
+-- You can only Special Summon "Lava Golem, Steelcage of the Sun God" once per turn this way, no matter
+-- which method you use.
+-- Once per turn, during your Standby Phase: Take 1000 damage.
 --[[ __CARD_HEADER_END__ ]]
 
 --太陽神の鉄檻－ラヴァ・ゴーレム
@@ -77,7 +78,7 @@ function s.ssplimit(e,se,sp,st)
 	return bit.band(st,SUMMON_TYPE_FUSION)==SUMMON_TYPE_FUSION and Duel.GetFlagEffect(sp,id)==0
 end
 function s.mfilter(c,fc,sub,mg,sg)
-	return c:IsControler(fc:GetControler()) and c:IsFusionSetCard(0x2ef) and c:IsOnField()
+	return c:IsControler(fc:GetControler()) and c:IsFusionSetCard(0x1ef) and c:IsOnField()
 end
 function s.mfilter2(c,fc,sub,mg,sg)
 	return c:IsFaceup() and c:IsOnField()

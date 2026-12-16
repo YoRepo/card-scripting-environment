@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Amazoness Swordmaster  (ID: 101307032)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Amazoness Swordmaster  (ID: 90139089)
 -- Type: Monster / Effect / Fusion
 -- Attribute: EARTH
 -- Race: Warrior
@@ -12,9 +12,10 @@
 --
 -- Effect Text:
 -- 2 "Amazoness" monsters
--- When your "Amazoness" monster destroys an opponent's monster by battle: You can draw 1 card. You can
--- only use each of the following effects of "Amazoness Swordmaster" once per turn. If this card is
--- Fusion Summoned: You can Special Summon 1 Level 4 or lower "Amazoness" monster from your Deck.
+-- When your "Amazoness" monster destroys an opponent's monster by battle: You can draw 1 card.
+-- You can only use each of the following effects of "Amazoness Swordmaster" once per turn.
+-- If this card is Fusion Summoned: You can Special Summon 1 Level 4 or lower "Amazoness" monster from
+-- your Deck.
 -- (Quick Effect): You can Tribute 1 monster, then target 1 Effect Monster on the field; it loses 500
 -- ATK, also negate its effects.
 --[[ __CARD_HEADER_END__ ]]

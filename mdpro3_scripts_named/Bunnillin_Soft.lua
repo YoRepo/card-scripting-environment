@@ -1,17 +1,18 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Bunnillin Soft  (ID: 101307080)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Bunnillin Soft  (ID: 4104784)
 -- Type: Trap / Continuous
--- Setcode: 0x2f3
+-- Setcode: 0x1f2
 -- Scope: OCG
 --
 -- Effect Text:
 -- While you control 2 or more non-Token Normal Monsters, Normal Monsters you control gain 1000 ATK.
--- You can only use each of the following effects of "Bunnillin Soft" once per turn. You can target 2
--- Normal Monsters in your GY with different Types, Attributes, and Levels; Special Summon them. If a
--- Level 5 or higher Normal Monster(s) with 2000 or less original ATK/DEF is Special Summoned (except
--- during the Damage Step) or declares an attack: You can add 1 card from your GY to your hand.
+-- You can only use each of the following effects of "Bunnillin Soft" once per turn.
+-- You can target 2 Normal Monsters in your GY with different Types, Attributes, and Levels; Special
+-- Summon them.
+-- If a Level 5 or higher Normal Monster(s) with 2000 or less original ATK/DEF is Special Summoned
+-- (except during the Damage Step) or declares an attack: You can add 1 card from your GY to your hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --バニリン・ソフト

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Kumenyo, the Nine-Hued Deer  (ID: 101306084)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Kumenyo, the Nine-Hued Deer  (ID: 52123534)
 -- Type: Monster / Effect / Xyz
 -- Attribute: DARK
 -- Race: Spellcaster
@@ -12,9 +12,9 @@
 -- Effect Text:
 -- 2+ Level 4 LIGHT and/or DARK monsters
 -- During the Main Phase (Quick Effect): You can detach 1 material from this card; attach 1 card from
--- your hand, GY, or banishment to this card, except the detached material. You can only use this
--- effect of "Kumenyo, the Nine-Hued Deer" once per turn. Gains the following effects, based on the
--- number of different Monster Types attached to it.
+-- your hand, GY, or banishment to this card, except the detached material.
+-- You can only use this effect of "Kumenyo, the Nine-Hued Deer" once per turn.
+-- Gains the following effects, based on the number of different Monster Types attached to it.
 -- ● 2+: Cannot be destroyed by card effects.
 -- ● 3+: Draw 2 cards instead of 1 for your normal draw during your Draw Phase.
 --[[ __CARD_HEADER_END__ ]]

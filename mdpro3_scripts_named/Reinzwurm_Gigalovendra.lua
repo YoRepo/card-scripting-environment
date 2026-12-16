@@ -1,28 +1,29 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Reindsurm Gigalovendra  (ID: 101307027)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Reinzwurm Gigalovendra  (ID: 38478224)
 -- Type: Monster / Effect / Ritual
 -- Attribute: FIRE
 -- Race: Insect
 -- Level: 8
 -- ATK 3000 | DEF 1100
--- Setcode: 0x2f1
+-- Setcode: 0x1f3
 -- Scope: OCG
 --
 -- Effect Text:
--- You can Ritual Summon this card with "Reindsurm Conquest". (Quick Effect): You can send 2 cards from
--- your hand to the GY, including this card; add 1 non-FIRE "Reindsurm" monster from your Deck to your
--- hand. If this card is Ritual Summoned, or your opponent Special Summons a monster(s): You can
--- shuffle up to 2 monsters on the field into the Deck. If this card and a WATER "Reindsurm" monster
--- are in your GY: You can add this card to your hand. You can only use each effect of "Reindsurm
--- Gigalovendra" once per turn.
+-- You can Ritual Summon this card with "Reinzwurm Conquest".
+-- (Quick Effect): You can send 2 cards from your hand to the GY, including this card; add 1 non-FIRE
+-- "Reinzwurm" monster from your Deck to your hand.
+-- If this card is Ritual Summoned, or your opponent Special Summons a monster(s): You can shuffle up
+-- to 2 monsters on the field into the Deck.
+-- If this card and a WATER "Reinzwurm" monster are in your GY: You can add this card to your hand.
+-- You can only use each effect of "Reinzwurm Gigalovendra" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --リインゼルム・ギガロヴェンドラ
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,101307055)
+	aux.AddCodeList(c,84788710)
 	c:EnableReviveLimit()
 	--search
 	local e1=Effect.CreateEffect(c)
@@ -78,7 +79,7 @@ function s.tgcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	Duel.SendtoGrave(g,REASON_COST)
 end
 function s.thfilter(c)
-	return not c:IsAttribute(ATTRIBUTE_FIRE) and c:IsSetCard(0x2f1)
+	return not c:IsAttribute(ATTRIBUTE_FIRE) and c:IsSetCard(0x1f3)
 		and c:IsType(TYPE_MONSTER) and c:IsAbleToHand()
 end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
@@ -112,7 +113,7 @@ function s.tdop(e,tp,eg,ep,ev,re,r,rp)
 	end
 end
 function s.cfilter(c)
-	return c:IsAttribute(ATTRIBUTE_WATER) and c:IsSetCard(0x2f1)
+	return c:IsAttribute(ATTRIBUTE_WATER) and c:IsSetCard(0x1f3)
 end
 function s.thcon2(e,tp,eg,ep,ev,re,r,rp)
 	return Duel.IsExistingMatchingCard(s.cfilter,tp,LOCATION_GRAVE,0,1,e:GetHandler())

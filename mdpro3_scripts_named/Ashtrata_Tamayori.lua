@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ashtrata Tamayori  (ID: 101307018)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ashtrata Tamayori  (ID: 31439641)
 -- Type: Monster / Effect / Tuner
 -- Attribute: FIRE
 -- Race: Fairy
@@ -11,12 +11,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- If this card is Normal or Special Summoned: You can Special Summon 1 "Ashtra" non-Tuner from your
--- Deck in Defense Position, then you can change 1 face-up monster you control to face-down Defense
--- Position, also you cannot Special Summon from the Extra Deck for the rest of this turn, except
--- Synchro Summon using a Level 1 Tuner. If an "Ashtra" and/or face-down card(s) you control would be
--- destroyed by card effect, you can banish this card from your GY instead. You can only use each
--- effect of "Ashtrata Tamayori" once per turn.
+-- If this card is Normal or Special Summoned: You can Special Summon 1 non-Tuner "Ashtra" monster from
+-- your Deck in Defense Position, then you can change 1 face-up monster you control to face-down
+-- Defense Position, also for the rest of this turn, you cannot Special Summon from the Extra Deck,
+-- except by Synchro Summon using a Level 1 Tuner as material.
+-- If an "Ashtra" card(s) or a face-down card(s) you control would be destroyed by card effect, you can
+-- banish this card from your GY instead.
+-- You can only use each effect of "Ashtrata Tamayori" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --鬼神童鵄 タマヨリ
@@ -75,9 +76,7 @@ function s.spop(e,tp,eg,ep,ev,re,r,rp)
 			end
 		end
 	end
-	if aux.RegisterSynchroMaterialRequire then
-		aux.RegisterSynchroMaterialRequire(c,tp,s.tlmfilter,RESET_PHASE+PHASE_END)
-	end
+	aux.RegisterSynchroMaterialRequire(c,tp,s.tlmfilter,RESET_PHASE+PHASE_END)
 end
 function s.tlmfilter(c)
 	return c:IsLevel(1) and c:IsType(TYPE_TUNER)

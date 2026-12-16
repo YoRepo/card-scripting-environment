@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Invincible Rocket Warrior  (ID: 101307017)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Invincible Rocket Warrior  (ID: 4040906)
 -- Type: Monster / Effect
 -- Attribute: LIGHT
 -- Race: Warrior
@@ -10,12 +10,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be destroyed by card effects. You can only use each of the following effects of "Invincible
--- Rocket Warrior" once per turn. You can send 1 Spell/Trap that mentions "Dark Time Wizard" from your
--- Deck to the GY; Special Summon this card from your hand, then you can make 1 monster your opponent
--- controls lose 1500 ATK, also you cannot Special Summon from the Extra Deck for the rest of this
--- turn, except Fusion Monsters. When this card declares an attack: You can add 1 Level 4 Warrior
--- monster from your Deck to your hand.
+-- Cannot be destroyed by card effects.
+-- You can only use each of the following effects of "Invincible Rocket Warrior" once per turn.
+-- You can send 1 Spell/Trap that mentions "Dark Time Wizard" from your Deck to the GY; Special Summon
+-- this card from your hand, then you can make 1 monster your opponent controls lose 1500 ATK, also you
+-- cannot Special Summon from the Extra Deck for the rest of this turn, except Fusion Monsters.
+-- When this card declares an attack: You can add 1 Level 4 Warrior monster from your Deck to your
+-- hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --無敵のロケット戦士

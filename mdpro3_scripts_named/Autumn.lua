@@ -1,17 +1,19 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Autumn  (ID: 101307071)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Autumn  (ID: 6771402)
 -- Type: Spell / Field
 -- Scope: OCG
 --
 -- Effect Text:
--- This card's name becomes "Summer" while in the Field Zone. Once per turn: You can place Season
--- Counters on this card equal to the number of cards in your opponent's hand. At the start of the
--- Battle Phase: You can take 1 Field Spell from your hand, Deck, or GY that you can place a Season
--- Counter on, except "Autumn", and place it face-up on your field, and if you do, place all Season
--- Counters on this card on that card. If a card(s) in the Field Zone would be destroyed by card
--- effect, you can banish this card from your GY instead.
+-- This card's name becomes "Summer" while in the Field Zone.
+-- Once per turn: You can place Season Counters on this card equal to the number of cards in your
+-- opponent's hand.
+-- At the start of the Battle Phase: You can take 1 Field Spell from your hand, Deck, or GY that you
+-- can place a Season Counter on, except "Autumn", and place it face-up on your field, and if you do,
+-- place all Season Counters on this card on that card.
+-- If a card(s) in the Field Zone would be destroyed by card effect, you can banish this card from your
+-- GY instead.
 --[[ __CARD_HEADER_END__ ]]
 
 --秋
@@ -52,6 +54,7 @@ function s.initial_effect(c)
 	e5:SetOperation(s.repop)
 	c:RegisterEffect(e5)
 end
+s.counter_add_list={0x6e}
 s.mentioned_counter={
 	[0x6e]=true,
 }

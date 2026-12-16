@@ -1,15 +1,16 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ghostrick Garden  (ID: 100272053)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ghostrick Garden  (ID: 91488070)
 -- Type: Spell / Field
 -- Setcode: 0x8d
 -- Scope: OCG
 --
 -- Effect Text:
 -- Once while face-up on the field, during your Main Phase: You can add 1 "Ghostrick" monster from your
--- Deck to your hand. If a monster(s) is sent to the GY by an opponent's card effect: You can activate
--- 1 of these effects;
+-- Deck to your hand.
+-- If a monster(s) is sent to the GY by an opponent's card effect (except during the Damage Step): You
+-- can activate 1 of these effects;
 -- ● Change 1 face-up or face-down "Ghostrick" monster you control to face-up or face-down Defense
 -- Position.
 -- ● Attach the top card of your Deck to 1 "Ghostrick" Xyz Monster you control.
@@ -39,6 +40,7 @@ function s.initial_effect(c)
 	--position or overlay (once per chain)
 	local e3=Effect.CreateEffect(c)
 	e3:SetDescription(aux.Stringid(id,1))
+	e3:SetCategory(CATEGORY_POSITION+CATEGORY_MSET)
 	e3:SetType(EFFECT_TYPE_FIELD+EFFECT_TYPE_TRIGGER_O)
 	e3:SetProperty(EFFECT_FLAG_DELAY)
 	e3:SetCode(EVENT_CUSTOM+id)
@@ -63,6 +65,7 @@ end
 function s.thtg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.IsExistingMatchingCard(s.thfilter,tp,LOCATION_DECK,0,1,nil) end
 	Duel.SetOperationInfo(0,CATEGORY_TOHAND,nil,1,tp,LOCATION_DECK)
+	e:GetHandler():RegisterFlagEffect(id+o,RESET_EVENT+RESETS_STANDARD,EFFECT_FLAG_CLIENT_HINT,1,0,aux.Stringid(id,4))
 end
 function s.thop(e,tp,eg,ep,ev,re,r,rp)
 	if not e:GetHandler():IsRelateToChain() then return end
@@ -110,12 +113,12 @@ function s.posfilter(c)
 	if c:IsPosition(POS_FACEUP_ATTACK+POS_FACEDOWN_DEFENSE) then return c:IsCanChangePosition() end
 	return c:IsPosition(POS_FACEUP_DEFENSE) and c:IsCanTurnSet()
 end
-function s.matfilter(c)
-	return c:IsFaceup() and c:IsSetCard(0x8d) and c:IsType(TYPE_XYZ)
+function s.matfilter(c,e)
+	return c:IsFaceup() and c:IsSetCard(0x8d) and c:IsType(TYPE_XYZ) and not c:IsImmuneToEffect(e)
 end
 function s.efftg(e,tp,eg,ep,ev,re,r,rp,chk)
 	local b1=Duel.IsExistingMatchingCard(s.posfilter,tp,LOCATION_MZONE,0,1,nil)
-	local b2=Duel.IsExistingMatchingCard(s.matfilter,tp,LOCATION_MZONE,0,1,nil)
+	local b2=Duel.IsExistingMatchingCard(s.matfilter,tp,LOCATION_MZONE,0,1,nil,e)
 		and Duel.GetFieldGroupCount(tp,LOCATION_DECK,0)>0
 	if chk==0 then return b1 or b2 end
 	local op=aux.SelectFromOptions(tp,
@@ -144,11 +147,11 @@ function s.effop(e,tp,eg,ep,ev,re,r,rp)
 		Duel.ChangePosition(tc,Duel.SelectPosition(tp,tc,pos))
 	elseif op==2 then
 		local g=Duel.GetDecktopGroup(tp,1)
-		if not Duel.IsExistingMatchingCard(s.matfilter,tp,LOCATION_MZONE,0,1,nil) or #g==0 then return end
+		if not Duel.IsExistingMatchingCard(s.matfilter,tp,LOCATION_MZONE,0,1,nil,e) or #g==0 then return end
 		Duel.DisableShuffleCheck()
 		if g:GetFirst():IsCanOverlay() then
 			Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_FACEUP)
-			local sg=Duel.SelectMatchingCard(tp,s.matfilter,tp,LOCATION_MZONE,0,1,1,nil)
+			local sg=Duel.SelectMatchingCard(tp,s.matfilter,tp,LOCATION_MZONE,0,1,1,nil,e)
 			Duel.HintSelection(sg)
 			Duel.Overlay(sg:GetFirst(),g)
 		else

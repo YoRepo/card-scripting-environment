@@ -1,16 +1,17 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Field Power Bonus  (ID: 100268016)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Field Power Bonus  (ID: 88288421)
 -- Type: Spell / Field
 -- Scope: OCG
 --
 -- Effect Text:
 -- If a monster(s) is Normal or Special Summoned and there is another monster(s) on the field with the
--- same Type: That Summoned monster(s) gains 1000 ATK/DEF. If this card is destroyed: Negate the
--- effects of all face-up monsters currently on the field, also their ATK/DEF become their original
--- ATK/DEF. Once per turn, during the Standby Phase, if this card is in your GY and there are no cards
--- in the Field Zones: You can place this card face-up on your field.
+-- same Type: That Summoned monster(s) gains 1000 ATK/DEF.
+-- If this card is destroyed: Negate the effects of all face-up monsters currently on the field, also
+-- their ATK/DEF become their original ATK/DEF.
+-- Once per turn, during the Standby Phase, if this card is in your GY and there are no cards in the
+-- Field Zones: You can place this card face-up on your field.
 --[[ __CARD_HEADER_END__ ]]
 
 --環境適応力

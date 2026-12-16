@@ -1,28 +1,30 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Viser Des Shock, Tormentor of the Sun God  (ID: 101307004)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Viser Des Shock, Tormentor of the Sun God  (ID: 81839663)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Fiend
 -- Level: 4
 -- ATK 800 | DEF 1200
--- Setcode: 0x2ef
+-- Setcode: 0x1ef
 -- Scope: OCG
 --
 -- Effect Text:
--- Cannot be destroyed by battle. You can only use each of the following effects of "Viser Des Shock,
--- Tormentor of the Sun God" once per turn. If a monster(s) is sent to your opponent's GY and you
--- control a "Sun God" card, even during the Damage Step: You can Special Summon this card from your
--- hand, and if you do, return 1 other card on the field to the hand/Extra Deck, and if you do that,
--- inflict 800 damage to your opponent. During the End Phase, if "The Immortal Sun God" was sent to
--- your GY this turn: You can add this card from your GY to your hand.
+-- Cannot be destroyed by battle.
+-- You can only use each of the following effects of "Viser Des Shock, Tormentor of the Sun God" once
+-- per turn.
+-- If a monster(s) is sent to your opponent's GY and you control a "Sun God" card, even during the
+-- Damage Step: You can Special Summon this card from your hand, and if you do, return 1 other card on
+-- the field to the hand/Extra Deck, and if you do that, inflict 800 damage to your opponent.
+-- During the End Phase, if "The Immortal Sun God" was sent to your GY this turn: You can add this card
+-- from your GY to your hand.
 --[[ __CARD_HEADER_END__ ]]
 
 --太陽神の拷問具－バイサー・デス・ショック
 local s,id,o=GetID()
 function s.initial_effect(c)
-	aux.AddCodeList(c,101307051)
+	aux.AddCodeList(c,58406693)
 	--spsummon
 	local e1=Effect.CreateEffect(c)
 	e1:SetDescription(aux.Stringid(id,0))
@@ -66,7 +68,7 @@ function s.initial_effect(c)
 	end
 end
 function s.checkfilter(c,tp)
-	return c:IsCode(101307051) and c:IsControler(tp)
+	return c:IsCode(58406693) and c:IsControler(tp)
 end
 function s.checkop(e,tp,eg,ep,ev,re,r,rp)
 	for p=0,1 do
@@ -80,7 +82,7 @@ function s.spcon(e,tp,eg,ep,ev,re,r,rp)
 	return eg:IsExists(s.cfilter,1,nil,tp)
 end
 function s.trfilter(c)
-	return c:IsSetCard(0x2ef) and c:IsFaceup()
+	return c:IsSetCard(0x1ef) and c:IsFaceup()
 end
 function s.thfiltr(c)
 	return c:IsAbleToHand() or c:IsAbleToExtra()

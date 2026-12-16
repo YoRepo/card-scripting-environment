@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Rikka Moonlit Waters  (ID: 101307064)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Rikka Moonlit Waters  (ID: 81611932)
 -- Type: Spell
 -- Setcode: 0x141
 -- Scope: OCG
@@ -9,10 +9,12 @@
 -- Effect Text:
 -- When you activate this card, you can also Tribute 1 Plant monster; take 2 "Rikka" monsters with the
 -- same Level but different names from your Deck, add 1 of them to your hand, and send the other to the
--- GY. If you Tributed a monster at activation, your opponent cannot target "Rikka" monsters you
--- control with card effects this turn. For the rest of this turn after this card resolves, you cannot
--- Special Summon from the Extra Deck, except Plant Xyz Monsters. You can only activate 1 "Rikka
--- Moonlit Waters" per turn.
+-- GY.
+-- If you Tributed a monster at activation, your opponent cannot target "Rikka" monsters you control
+-- with card effects this turn.
+-- For the rest of this turn after this card resolves, you cannot Special Summon from the Extra Deck,
+-- except Plant Xyz Monsters.
+-- You can only activate 1 "Rikka Moonlit Waters" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --六花水月

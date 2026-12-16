@@ -1,9 +1,9 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Splendor of the Winter Raven Witch  (ID: 101307077)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Splendor of the Winter Raven Witch  (ID: 5837376)
 -- Type: Trap / Continuous
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
@@ -39,14 +39,14 @@ function s.initial_effect(c)
 	c:RegisterEffect(e2)
 end
 function s.spfilter(c,e,tp)
-	return c:IsSetCard(0x2f2) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return c:IsSetCard(0x1f1) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.mfilter1(c,e)
-	return c:IsSetCard(0x2f2) and c:IsType(TYPE_MONSTER)
+	return c:IsSetCard(0x1f1) and c:IsType(TYPE_MONSTER)
 		and not c:IsImmuneToEffect(e)
 end
 function s.mfilter2(c)
-	return c:IsSetCard(0x2f2) and c:IsType(TYPE_MONSTER) and c:IsCanBeFusionMaterial() and c:IsAbleToGrave()
+	return c:IsSetCard(0x1f1) and c:IsType(TYPE_MONSTER) and c:IsCanBeFusionMaterial() and c:IsAbleToGrave()
 end
 function s.fspfilter(c,e,tp,m,f,chkf)
 	return c:IsType(TYPE_FUSION) and c:IsSetCard(0x19b) and (not f or f(c))

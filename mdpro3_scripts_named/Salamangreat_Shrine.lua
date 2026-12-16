@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Salamangreat Shrine  (ID: 101307062)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Salamangreat Shrine  (ID: 19832229)
 -- Type: Spell / Field
 -- Setcode: 0x119
 -- Alias of: 1295111
@@ -10,10 +10,12 @@
 -- Effect Text:
 -- (This card is always treated as "Salamangreat Sanctuary".)
 -- "Salamangreat" monsters you control are unaffected by your opponent's activated FIRE monsters'
--- effects. You can only use each of the following effects of "Salamangreat Shrine" once per turn. If
--- you Link Summon a "Salamangreat" Link Monster, you can use 1 "Salamangreat" Link Monster you control
--- with its same name as the entire material. During your Main Phase: You can shuffle any number of
--- "Salamangreat" cards from your hand into the Deck, then draw the same number of cards.
+-- effects.
+-- You can only use each of the following effects of "Salamangreat Shrine" once per turn.
+-- If you Link Summon a "Salamangreat" Link Monster, you can use 1 "Salamangreat" Link Monster you
+-- control with its same name as the entire material.
+-- During your Main Phase: You can shuffle any number of "Salamangreat" cards from your hand into the
+-- Deck, then draw the same number of cards.
 --[[ __CARD_HEADER_END__ ]]
 
 --転生炎獣の神域

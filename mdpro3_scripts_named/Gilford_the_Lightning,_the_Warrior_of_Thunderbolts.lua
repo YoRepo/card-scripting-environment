@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Gilford the Lightning, the Warrior of Thunderbolts  (ID: 100268008)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Gilford the Lightning, the Warrior of Thunderbolts  (ID: 26633847)
 -- Type: Monster / Effect
 -- Attribute: LIGHT
 -- Race: Warrior
@@ -12,10 +12,11 @@
 -- Effect Text:
 -- You can Special Summon this card (from your hand) by Tributing 3 monsters, and if you Tributed a
 -- monster(s) that is owned by your opponent, your opponent cannot activate cards or effects when this
--- card is Special Summoned this way. If Summoned this way: Your opponent must send all monsters they
--- control to the GY. If this card is sent to the GY: You can activate this effect; during the End
--- Phase of this turn, add 1 Warrior monster from your Deck to your hand. You can only use this effect
--- of "Gilford the Lightning, the Warrior of Thunderbolts" once per turn.
+-- card is Special Summoned this way.
+-- If Summoned this way: Your opponent must send all monsters they control to the GY.
+-- If this card is sent to the GY: You can activate this effect; during the End Phase of this turn, add
+-- 1 Warrior monster from your Deck to your hand.
+-- You can only use this effect of "Gilford the Lightning, the Warrior of Thunderbolts" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --稲妻の戦士－ギルフォード・ザ・ライトニング

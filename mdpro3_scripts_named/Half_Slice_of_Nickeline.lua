@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Half Slice of Nickeline  (ID: 101306088)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Half Slice of Nickeline  (ID: 87395095)
 -- Type: Monster / Effect
 -- Attribute: WATER
 -- Race: Rock
@@ -11,9 +11,10 @@
 --
 -- Effect Text:
 -- If this card is Special Summoned from the Deck: You can add 1 Level 4 or lower Rock monster from
--- your Deck to your hand, except "Half Slice of Nickeline". If this card is sent to the GY as Synchro
--- Material, you can (except during the Damage Step): Immediately after this effect resolves, Normal
--- Summon 1 Rock monster. You can only use each effect of "Half Slice of Nickeline" once per turn.
+-- your Deck to your hand, except "Half Slice of Nickeline".
+-- If this card is sent to the GY as Synchro Material, you can (except during the Damage Step):
+-- Immediately after this effect resolves, Normal Summon 1 Rock monster.
+-- You can only use each effect of "Half Slice of Nickeline" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Half Slice of Nickeline

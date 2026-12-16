@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Ghostrick Yoko  (ID: 100272051)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Ghostrick Yoko  (ID: 28095622)
 -- Type: Monster / Effect / Xyz
 -- Attribute: DARK
 -- Race: Spellcaster
@@ -12,11 +12,12 @@
 --
 -- Effect Text:
 -- 2 Level 2 "Ghostrick" monsters
--- You can only Special Summon "Ghostrick Yoko(s)" from the Extra Deck once per turn. You can also Xyz
--- Summon this card by using 1 face-down Defense Position "Ghostrick" monster you control that has a
--- Level. Cannot be destroyed by your opponent's card effects. Once per turn: You can detach 1 material
--- from this card; Special Summon 1 "Ghostrick" monster from your Deck, also you cannot Special Summon
--- for the rest of this turn, except DARK monsters.
+-- You can only Special Summon "Ghostrick Yoko(s)" from the Extra Deck once per turn.
+-- You can also Xyz Summon this card by using 1 face-down Defense Position "Ghostrick" monster you
+-- control that has a Level.
+-- Cannot be destroyed by your opponent's card effects.
+-- Once per turn: You can detach 1 material from this card; Special Summon 1 "Ghostrick" monster from
+-- your Deck, also you cannot Special Summon for the rest of this turn, except DARK monsters.
 --[[ __CARD_HEADER_END__ ]]
 
 --ゴーストリックの妖狐
@@ -78,7 +79,7 @@ function s.mfilter(c)
 	return c:IsSetCard(0x8d)
 end
 function s.smfilter(c)
-	return c:IsSetCard(0x8d) and c:IsFacedown() and c:IsLevelAbove(1)
+	return c:IsSetCard(0x8d) and c:IsPosition(POS_FACEDOWN_DEFENSE) and c:IsLevelAbove(1)
 end
 function s.spcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return e:GetHandler():CheckRemoveOverlayCard(tp,1,REASON_COST) end

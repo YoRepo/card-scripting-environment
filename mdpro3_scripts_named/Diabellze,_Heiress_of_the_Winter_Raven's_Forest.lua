@@ -1,22 +1,23 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Diabellze, Heiress of the Winter Raven's Forest  (ID: 101307034)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Diabellze, Heiress of the Winter Raven's Forest  (ID: 63928793)
 -- Type: Monster / Effect / Fusion
 -- Attribute: LIGHT
 -- Race: Illusion
 -- Level: 8
 -- ATK 2500 | DEF 2100
--- Setcode: 0x2f2, 0x19b
+-- Setcode: 0x1f1, 0x19b
 -- Scope: OCG
 --
 -- Effect Text:
 -- 1 Fusion or Synchro Monster + 1 Spellcaster or Illusion monster
+-- This face-up Fusion Summoned card cannot be used as Fusion Material.
+-- Gains 700 ATK/DEF for each Spell/Trap on the field.
 -- If this card is Special Summoned: You can place any number of monsters you control face-up in their
--- owners' Spell & Trap Zones as Continuous Spells, then you can return cards on the field to the hand
--- up to the number of Spells/Traps you control. You can only use this effect of "Diabellze, Heiress of
--- the Winter Raven's Forest" once per turn. Gains 700 ATK/DEF for each Spell/Trap on the field. This
--- face-up Fusion Summoned card cannot be used as Fusion Material.
+-- owners' Spell & Trap Zones as Continuous Spells, then you can return cards from the field to the
+-- hand, up to the number of Spells/Traps you control.
+-- You can only use this effect of "Diabellze, Heiress of the Winter Raven's Forest" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --白鴉の森の女主人ディアベルゼ

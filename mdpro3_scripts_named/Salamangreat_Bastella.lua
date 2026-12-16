@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Salamangreat Bastella  (ID: 101307014)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Salamangreat Bastella  (ID: 5266584)
 -- Type: Monster / Effect / Tuner
 -- Attribute: FIRE
 -- Race: Cyberse
@@ -13,9 +13,10 @@
 -- Effect Text:
 -- If you control no monsters, or all monsters you control are "Salamangreat" monsters: You can Special
 -- Summon this card from your hand, then you can increase or decrease the Level of 1 monster on the
--- field by 1. If you Link Summon a Link-3 or higher FIRE Link Monster while this card is in your GY:
--- You can banish this card; Set 1 "Salamangreat" Trap from your Deck. You can only use each effect of
--- "Salamangreat Bastella" once per turn.
+-- field by 1.
+-- If you Link Summon a Link-3 or higher FIRE Link Monster while this card is in your GY: You can
+-- banish this card; Set 1 "Salamangreat" Trap from your Deck.
+-- You can only use each effect of "Salamangreat Bastella" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --転生炎獣バステラ

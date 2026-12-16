@@ -1,15 +1,15 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Penalty Game "GREED, the Illusion of Avarice"  (ID: 100268011)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Penalty Game "GREED, the Illusion of Avarice"  (ID: 26511269)
 -- Type: Trap
 -- Scope: OCG
 --
 -- Effect Text:
 -- If your opponent added a card(s) from the Deck to the hand this turn, except during the Draw Phase:
 -- Inflict 400 damage to your opponent for each card in their hand, then if the total number of cards
--- in their hand, field, and GY is 20 or more, you can banish their entire hand. You can only activate
--- 1 "Penalty Game "GREED, the Illusion of Avarice"" per turn.
+-- in their hand, field, and GY is 20 or more, you can banish their entire hand.
+-- You can only activate 1 "Penalty Game "GREED, the Illusion of Avarice"" per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --罰ゲーム「GREED－欲望の幻像－」

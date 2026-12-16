@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Harpie Lady - Alluring Dance  (ID: 101307008)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Harpie Lady - Alluring Dance  (ID: 17101624)
 -- Type: Monster / Effect
 -- Attribute: WIND
 -- Race: Winged Beast
@@ -11,11 +11,12 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- This card's name becomes "Harpie Lady" while on the field or in the GY. You can only use each of the
--- following effects of "Harpie Lady - Alluring Dance" once per turn. During the Main Phase, if this
--- card is in your hand (Quick Effect): You can target 1 EARTH or WIND monster you control; return it
--- to the hand/Extra Deck, and if you do, Special Summon this card. If this card is Normal or Special
--- Summoned: You can add 1 Spell/Trap from your Deck to your hand that mentions "Harpie Lady".
+-- This card's name becomes "Harpie Lady" while on the field or in the GY.
+-- You can only use each of the following effects of "Harpie Lady - Alluring Dance" once per turn.
+-- During the Main Phase, if this card is in your hand (Quick Effect): You can target 1 EARTH or WIND
+-- monster you control; return it to the hand/Extra Deck, and if you do, Special Summon this card.
+-- If this card is Normal or Special Summoned: You can add 1 Spell/Trap from your Deck to your hand
+-- that mentions "Harpie Lady".
 --[[ __CARD_HEADER_END__ ]]
 
 --ハーピィ・レディ－魅惑の舞い－

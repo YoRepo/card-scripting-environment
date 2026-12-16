@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:46
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Blue-Eyes Alternative Ultimate Dragon  (ID: 43228023)
 -- Type: Monster / Effect / Fusion
@@ -21,6 +21,7 @@
 
 --青眼の究極亜竜
 function c43228023.initial_effect(c)
+	aux.AddCodeList(c,38517737)
 	--fusion material
 	c:EnableReviveLimit()
 	aux.AddFusionProcCodeRep(c,89631139,3,true,true)

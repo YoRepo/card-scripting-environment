@@ -1,20 +1,20 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Aitvaras, Knight of the Winter Raven  (ID: 101307038)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Aitvaras, Knight of the Winter Raven  (ID: 95294854)
 -- Type: Monster / Effect / Synchro
 -- Attribute: FIRE
 -- Race: Illusion
 -- Level: 5
 -- ATK 900 | DEF 2600
--- Setcode: 0x2f2
+-- Setcode: 0x1f1
 -- Scope: OCG
 --
 -- Effect Text:
 -- 1 Illusion Tuner + 1+ non-Tuners
 -- If this card is Special Summoned: You can target 1 card you control and 1 card your opponent
--- controls; return them to the hand. If this card is sent to the GY: You can activate this effect
--- based on where it was sent from;
+-- controls; return them to the hand.
+-- If this card is sent to the GY: You can activate this effect based on where it was sent from;
 -- ● Field: Target 1 card on the field; shuffle it into the Deck.
 -- ● Extra Deck: Special Summon 1 "Winter Raven" monster from your GY.
 -- You can only use each effect of "Aitvaras, Knight of the Winter Raven" once per turn.
@@ -100,7 +100,7 @@ function s.spcon(e)
 	return e:GetHandler():IsPreviousLocation(LOCATION_EXTRA)
 end
 function s.spfilter(c,e,tp)
-	return c:IsSetCard(0x2f2) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
+	return c:IsSetCard(0x1f1) and c:IsCanBeSpecialSummoned(e,0,tp,false,false)
 end
 function s.sptg(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return Duel.GetLocationCount(tp,LOCATION_MZONE)>0

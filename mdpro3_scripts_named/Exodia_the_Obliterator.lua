@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Exodia the Obliterator  (ID: 100268001)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Exodia the Obliterator  (ID: 91583378)
 -- Type: Monster / Effect
 -- Attribute: DARK
 -- Race: Spellcaster
@@ -11,12 +11,13 @@
 -- Scope: OCG
 --
 -- Effect Text:
--- When you draw this card during your turn: You can reveal it; Special Summon it. If this card is
--- Special Summoned during your turn: You can activate this effect; for the rest of this turn, neither
--- player can activate cards or effects, except "Exodia the Obliterator", also you cannot Normal or
--- Special Summon monsters. At the start of the Damage Step, if this card battles: You can destroy as
--- many monsters your opponent controls as possible, and if you do, inflict damage to your opponent
--- equal to the total original ATK of those destroyed monsters.
+-- When you draw this card during your turn: You can reveal it; Special Summon it.
+-- If this card is Special Summoned during your turn: You can activate this effect; for the rest of
+-- this turn, neither player can activate cards or effects, except "Exodia the Obliterator", also you
+-- cannot Normal or Special Summon monsters.
+-- At the start of the Damage Step, if this card battles: You can destroy as many monsters your
+-- opponent controls as possible, and if you do, inflict damage to your opponent equal to the total
+-- original ATK of those destroyed monsters.
 --[[ __CARD_HEADER_END__ ]]
 
 --業火の魔神エクゾディア

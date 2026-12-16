@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:52
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Gouki Octostretch  (ID: 85008676)
 -- Type: Monster / Effect
@@ -57,7 +57,7 @@ function c85008676.initial_effect(c)
 	c:RegisterEffect(e3)
 end
 function c85008676.damcon(e,tp,eg,ep,ev,re,r,rp)
-	return Duel.GetBattleDamage(tp)>0 and Duel.GetAttacker()~=tp
+	return Duel.GetBattleDamage(tp)>0 and Duel.GetAttacker():IsControler(1-tp)
 end
 function c85008676.damcost(e,tp,eg,ep,ev,re,r,rp,chk)
 	if chk==0 then return e:GetHandler():IsDiscardable() end

@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Angelechy Verdict  (ID: 101306096)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Angelechy Verdict  (ID: 48340269)
 -- Type: Trap
 -- Setcode: 0x1e2
 -- Scope: TCG
@@ -12,8 +12,8 @@
 -- ● 5+: Banish all cards your opponent controls.
 -- You can banish this card from your GY; send 1 "Angelechy" card from your hand or face-up field to
 -- the GY, then you can place 1 "Angelechy" monster with a different name than the cards in your Spell
--- & Trap Zone, from your Extra Deck in your Spell & Trap Zone as a face-up Continuous Spell. You can
--- only use each effect of "Angelechy Verdict" once per turn.
+-- & Trap Zone, from your Extra Deck in your Spell & Trap Zone as a face-up Continuous Spell.
+-- You can only use each effect of "Angelechy Verdict" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --Angelechy Verdict

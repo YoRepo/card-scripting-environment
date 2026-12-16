@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:50
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Amazoness Call  (ID: 57312333)
 -- Type: Spell / Quick-Play
@@ -33,6 +33,7 @@ function c57312333.initial_effect(c)
 	e2:SetType(EFFECT_TYPE_IGNITION)
 	e2:SetRange(LOCATION_GRAVE)
 	e2:SetProperty(EFFECT_FLAG_CARD_TARGET)
+	e2:SetCondition(aux.bpcon)
 	e2:SetCost(c57312333.atkcost)
 	e2:SetTarget(c57312333.atktg)
 	e2:SetOperation(c57312333.atkop)

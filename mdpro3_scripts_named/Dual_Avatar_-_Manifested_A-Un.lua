@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:44
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Dual Avatar - Manifested A-Un  (ID: 28798938)
 -- Type: Monster / Effect / Fusion
@@ -25,6 +25,7 @@
 
 --双天の獅使－阿吽
 function c28798938.initial_effect(c)
+	aux.AddCodeList(c,33026283,284224,85360035,11759079)
 	--fusion summon
 	c:EnableReviveLimit()
 	aux.AddFusionProcFunRep(c,aux.FilterBoolFunction(Card.IsFusionSetCard,0x14f),2,true)

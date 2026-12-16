@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:42
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Neo-Spacian Twinkle Moss  (ID: 13857930)
 -- Type: Monster / Effect / Fusion
@@ -23,6 +23,7 @@
 
 --N・ティンクル・モス
 function c13857930.initial_effect(c)
+	aux.AddCodeList(c,17732278)
 	c:EnableReviveLimit()
 	--cannot special summon
 	local e1=Effect.CreateEffect(c)

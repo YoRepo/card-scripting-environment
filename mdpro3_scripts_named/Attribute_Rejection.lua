@@ -1,7 +1,7 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Attribute Rejection  (ID: 100268019)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Attribute Rejection  (ID: 87465873)
 -- Type: Spell / Quick-Play
 -- Scope: OCG
 --
@@ -9,9 +9,10 @@
 -- Target 1 face-up monster your opponent controls that was Special Summoned from the Extra Deck; send
 -- 1 DARK or Zombie monster from your hand, Deck, or face-up field to the GY, and if you do, the
 -- targeted monster loses ATK equal to the sent monster's original ATK, then if the targeted monster is
--- LIGHT, negate its effects. You can only activate 1 "Attribute Rejection" per turn. If this card was
--- activated as Chain Link 3 or higher, your opponent cannot activate cards or effects in response to
--- this card's activation.
+-- LIGHT, negate its effects.
+-- You can only activate 1 "Attribute Rejection" per turn.
+-- If this card was activated as Chain Link 3 or higher, your opponent cannot activate cards or effects
+-- in response to this card's activation.
 --[[ __CARD_HEADER_END__ ]]
 
 --属性反発作用

@@ -1,22 +1,23 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-11-19T23:32:31
--- Source DB: test-release.cdb
--- Card: Sinful Spoils of the Winter Raven's Forest  (ID: 101307012)
+-- Generated: 2026-12-16T16:19:17
+-- Source DB: cards.cdb
+-- Card: Sinful Spoils of the Winter Raven's Forest  (ID: 42373771)
 -- Type: Monster / Effect / Tuner
 -- Attribute: FIRE
 -- Race: Spellcaster
 -- Level: 7
 -- ATK 2500 | DEF 2000
--- Setcode: 0x2f2, 0x19e
+-- Setcode: 0x1f1, 0x19e
 -- Scope: OCG
 --
 -- Effect Text:
 -- You can Special Summon this card (from your hand) by placing 1 Level 1 FIRE Monster Card from your
--- face-up field or GY on the bottom of the Deck. You can only Special Summon "Sinful Spoils of the
--- Winter Raven's Forest" once per turn this way. When your opponent activates a card or effect (Quick
--- Effect): You can return this card from the field to the hand, then target 1 face-up monster on the
--- field or in either GY; place it face-up in its owner's Spell & Trap Zone as a Continuous Spell. You
--- can only use this effect of "Sinful Spoils of the Winter Raven's Forest" once per turn.
+-- face-up field or GY on the bottom of the Deck.
+-- You can only Special Summon "Sinful Spoils of the Winter Raven's Forest" once per turn this way.
+-- When your opponent activates a card or effect (Quick Effect): You can return this card from the
+-- field to the hand, then target 1 face-up monster on the field or in either GY; place it face-up in
+-- its owner's Spell & Trap Zone as a Continuous Spell.
+-- You can only use this effect of "Sinful Spoils of the Winter Raven's Forest" once per turn.
 --[[ __CARD_HEADER_END__ ]]
 
 --白鴉の森の罪宝

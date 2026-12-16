@@ -1,5 +1,5 @@
 --[[ __CARD_HEADER_START__ ]]
--- Generated: 2026-07-12T02:17:53
+-- Generated: 2026-12-16T16:19:17
 -- Source DB: cards.cdb
 -- Card: Necroquip Princess  (ID: 93860227)
 -- Type: Monster / Effect / Fusion
@@ -62,7 +62,7 @@ end
 function s.tscon(e,tp,eg,ep,ev,re,r,rp)
 	if not re then return false end
 	local rc=re:GetHandler()
-	return r&REASON_COST~=0 and eg:IsExists(s.tgfilter,1,nil)
+	return r&REASON_COST~=0 and eg:IsExists(s.tgfilter,1,nil) and re:IsActivated()
 end
 function s.eqfilter(c)
 	return c:IsPreviousLocation(LOCATION_HAND) and c:IsType(TYPE_MONSTER) and not c:IsForbidden()
