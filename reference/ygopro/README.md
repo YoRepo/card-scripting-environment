@@ -104,7 +104,18 @@ the scripts to `b83db1cc`: five new `Card.*` functions (`GetCardType`,
 `aux.RegisterMergedDelayedEvent_ToSingleCard_AddOperation` and `aux.covcheck`,
 the three `EFFECT_*_CARD_TYPE` constants, and `HINTMSG_NUMBER` /
 `HINTMSG_LVRANK` spelled correctly (the `HINGMSG_*` typos kept as deprecated
-aliases).
+aliases). Refreshed 2026-12-16, with the corpus update that moved the scripts
+to `d9b3e876` (core `ba5fb41c`): `aux.RegisterSynchroMaterialRequire` and the
+`SynchroRequire*` family behind it (`SynchroRequireState`, `…SummonLimit`,
+`…TunerLimit`, `…MaterialLimit`, `…Check`) now on master, replacing the
+hard-coded `8173184` case in `aux.SynMixCondition`, `aux.SynMixTarget`,
+`aux.SynMixCheckGoal` and `aux.MustMaterialCheck`; three new constants
+(`EFFECT_OPPO_SELECT_SPSUMMON_ZONE`, `EFFECT_SYNCHRO_MATERIAL_REQUIRE`,
+`CATEGORY_DECK_SPSUMMON`) — so the two names the paragraph above gives as
+the 2026-11 pack's own are master's now; `EFFECT_CANNOT_CHANGE_POS_E`
+re-commented from "not changed to Defense Position" to "battle position not
+changed" by card effects; in the core, include lines only, no Lua-facing
+function changed.
 
 ## What's here (only the API-defining files, not the whole engine)
 
